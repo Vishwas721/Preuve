@@ -1,0 +1,2469 @@
+{
+ "meta": {
+  "schema_version": "1.2",
+  "method_version": "3",
+  "idea_id": "4f89f870-aac8-4fcf-a610-348b961fc972",
+  "researcher": "claude-code",
+  "started_at": "2026-12-05T09:00:00+05:30",
+  "finished_at": "2026-12-05T13:30:00+05:30",
+  "queries": [
+   "quantity surveyor salary Bangalore per month",
+   "quantity takeoff outsourcing services India pricing per hour estimating",
+   "Togal.AI pricing per month",
+   "AI quantity takeoff BOQ startup India drawings",
+   "Kreo takeoff pricing plans per user month",
+   "instaboq AI BOQ from drawings India",
+   "contractors India BOQ provided by client tender contractor only quotes rates item rate contract",
+   "construction cost per sq ft Bangalore 2026 contractor rate estimate",
+   "\"quantity surveyor\" OR \"estimation engineer\" job Bangalore BOQ preparation from drawings interior fit-out",
+   "automated takeoff scanned drawings accuracy problems estimators don't trust AI takeoff",
+   "PlanSwift price license cost",
+   "CostX India users quantity surveying firms Bangalore RIB CostX",
+   "site:reddit.com India civil engineer BOQ estimation excel autocad quantity takeoff manual",
+   "makemyboq SiteSetu AI BOQ pricing",
+   "Bangalore quantity takeoff estimation services company US contractors outsourcing",
+   "quantity surveying consultants Bangalore BOQ preparation services interior civil",
+   "India construction estimating software adoption survey contractors still use Excel manual estimation",
+   "architect prepares BOQ tender private project India contractors quote rates against BOQ",
+   "office interior fit-out cost per sq ft Bangalore contractor quote",
+   "Beam AI takeoff pricing outsourced takeoff India team",
+   "Newton India AutoScan AutoSteel BOQ software price",
+   "Karnataka PWD schedule of rates 2025-26 published SR rates civil works",
+   "how long does it take to prepare BOQ for a building project days estimator India tender preparation time",
+   "contractors turn down bids lack of estimating capacity survey estimators shortage bid volume",
+   "thumb rule steel cement quantity per sq ft building estimate India contractors use thumb rule instead of detailed estimate",
+   "AI takeoff hand-drawn or scanned drawings limitation scanned PDF vector requirement",
+   "reddit india quantity surveyor job BOQ tender work pressure billing engineer",
+   "civil contractors Bangalore commercial industrial building construction company",
+   "corporate office interior fit-out company Bengaluru design and build turnkey",
+   "quantity surveying cost consultancy firm Bengaluru office QS services"
+  ],
+  "notes": "Focus: willingness to pay. Salary figures come from job postings (several expired), outsourcing prices from IndiaMART listings and vendor pages, and software prices from vendor pricing pages plus one Indian estimating blog. No Indian survey on bids missed for lack of estimating capacity was found; the UK Gleeds survey is used as context only. Payscale, AmbitionBox, foundit, Capterra, ProductHunt and G2 were unfetchable (robots/403) and are not cited. No personal names are recorded; contacts left empty by instruction. Prospect facts come from each company's own site or its directory listing."
+ },
+ "evidence": [
+  {
+   "ref": "ev-01",
+   "url": "https://www.simplyhired.co.in/job/OWOPDPmp4911ShSg0rVg2yl-7KEl0FsMO-S7cmOcBlr7aXfEpBxsyQ",
+   "title": "Senior Quantity Surveyor – Civil (Bangalore)",
+   "source_type": "job_posting",
+   "published_at": null,
+   "quote": "Location: Bangalore … Prepare detailed BOQs, quantity take-offs, and cost estimates for Civil. … Pay: ₹40,000.00 - ₹60,000.00 per month",
+   "statement": "A Bangalore civil QS role (4–12 yrs) that includes BOQs and quantity take-offs pays ₹40,000–60,000 per month.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "high",
+   "unknown_ids": [
+    "02a8165b-d9b4-4575-a9a8-6769f4ba1a91",
+    "2a96b61b-743b-4e70-bb04-87da55fe9f0f"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-02",
+   "url": "https://app.qureos.com/jobs/senior-quantity-surveyor-1769219017121",
+   "title": "The Horizon – Senior Quantity Surveyor (Bangalore)",
+   "source_type": "job_posting",
+   "published_at": null,
+   "quote": "Location: Bangalore … Ability to read and quantify from architectural and interior drawings … Pay: ₹45,000.00 - ₹70,000.00 per month",
+   "statement": "A Bangalore design-and-build firm pays a senior QS who quantifies from architectural and interior drawings ₹45,000–70,000 per month.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "high",
+   "unknown_ids": [
+    "02a8165b-d9b4-4575-a9a8-6769f4ba1a91",
+    "25aa92c6-0d3d-4f2f-aa24-e58354465866"
+   ],
+   "company_name": "The Horizon"
+  },
+  {
+   "ref": "ev-03",
+   "url": "https://internshala.com/job/detail/senior-quantity-surveyor-job-in-bangalore-at-the-unique-story1715583077",
+   "title": "Senior Quantity Surveyor at The Unique Story (Bangalore)",
+   "source_type": "job_posting",
+   "published_at": null,
+   "quote": "Conduct detailed quantity take-offs and prepare accurate cost estimates for interior projects … Annual CTC: ₹ 5,00,000 - 5,00,001 /year",
+   "statement": "A Bangalore interior firm hired a senior QS for take-offs and estimates at ₹5 lakh per year (about ₹42,000/month).",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "high",
+   "unknown_ids": [
+    "02a8165b-d9b4-4575-a9a8-6769f4ba1a91",
+    "25aa92c6-0d3d-4f2f-aa24-e58354465866"
+   ],
+   "company_name": "The Unique Story"
+  },
+  {
+   "ref": "ev-04",
+   "url": "https://www.placementindia.com/job-detail/quantity-surveyor-jobs-in-bangalore-for-kyra-careers-pvt-ltd-1169578.htm",
+   "title": "Quantity Surveyor – Bangalore (placementindia)",
+   "source_type": "job_posting",
+   "published_at": null,
+   "quote": "3.0 - 5.0 Lac/Yr … Understanding drawings, Preparing BOQs, cost estimates, Taking of Quantities.",
+   "statement": "A Bangalore QS role (3–5 yrs) taking quantities from drawings pays ₹3–5 lakh per year.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "02a8165b-d9b4-4575-a9a8-6769f4ba1a91"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-05",
+   "url": "https://www.placementindia.com/job-search/quantity-estimation-jobs-in-bangalore.htm",
+   "title": "Quantity Estimation Job Vacancies in Bangalore",
+   "source_type": "job_posting",
+   "published_at": null,
+   "quote": "17  Quantity Estimation Job Vacancies in Bangalore … 6.0 Lac/Yr … We are seeking a skilled Quantity Surveyor with 2 to 4 years of experience to join our team in Koramangala, Bangalore.",
+   "statement": "A job board lists 17 quantity-estimation vacancies in Bangalore; an interiors firm in Koramangala offers ₹6 lakh/yr for a 2–4 year QS.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "02a8165b-d9b4-4575-a9a8-6769f4ba1a91",
+    "2a96b61b-743b-4e70-bb04-87da55fe9f0f"
+   ],
+   "company_name": "Centrix Interiors"
+  },
+  {
+   "ref": "ev-06",
+   "url": "https://app.qureos.com/jobs/quantity-surveyor-1759238186049",
+   "title": "Acme Designers – Project Quantity Surveyor (Bengaluru)",
+   "source_type": "job_posting",
+   "published_at": null,
+   "quote": "This is a full-time on-site role for a Project Quantity Surveyor at ACME DESIGNERS in Bengaluru. The Project Quantity Surveyor will be responsible for cost control, BOQ preparation, cost management, cost planning, and cost reporting on various design projects. … Pay: ₹15,072.39 - ₹48,165.86 per month",
+   "statement": "A Bengaluru design firm advertised a project QS role covering BOQ preparation at ₹15,000–48,000 per month.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "02a8165b-d9b4-4575-a9a8-6769f4ba1a91"
+   ],
+   "company_name": "Acme Designers"
+  },
+  {
+   "ref": "ev-07",
+   "url": "https://www.placementindia.com/job-detail/quantity-surveyor-jobs-in-bangalore-for-featherlite-1164487.htm",
+   "title": "Quantity Surveyor – Featherlite (Bangalore, real estate)",
+   "source_type": "job_posting",
+   "published_at": null,
+   "quote": "2. Preparing updating and maintaining Basic Schedule of Rates document. … Checking BOOS shared by Consultants, aligning contractors to our BOQs specifications … Preparing rate analysis of civil finishes and interior works, (gathering ongoing market rates",
+   "statement": "On the owner/developer side, the QS keeps its own schedule of rates, gathers market rates, and makes contractors align to BOQs prepared by the owner or consultants — so on such jobs the contractor does not do the take-off.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "high",
+   "unknown_ids": [
+    "25aa92c6-0d3d-4f2f-aa24-e58354465866",
+    "cdc8b1ca-cbb2-4540-a829-1b065d64ddc6"
+   ],
+   "company_name": "Featherlite"
+  },
+  {
+   "ref": "ev-08",
+   "url": "https://www.studiomatrx.org/students/build-your-own-house-india/tendering-comparing-quotes-boq-india",
+   "title": "Tendering & comparing quotes (BOQ) — Build Your Own House in India",
+   "source_type": "industry_publication",
+   "published_at": "2026-06-01",
+   "quote": "Your architect or a quantity surveyor prepares it from the working drawings. … Give the same BOQ to every contractor and ask each to fill in only the rate against each line.",
+   "statement": "Guidance for Indian owners: the architect or QS prepares the BOQ and contractors only fill in rates — where this is followed, the contractor's need for take-off shrinks to checking.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "high",
+   "unknown_ids": [
+    "25aa92c6-0d3d-4f2f-aa24-e58354465866"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-09",
+   "url": "https://m.indiamart.com/wintech-construction-estimationservices/estimation-services.html",
+   "title": "Wintech Construction – Estimation Services (IndiaMART)",
+   "source_type": "directory",
+   "published_at": null,
+   "quote": "Boq Preparation Service ₹ 1/sq ft … Quantity Takeoff Services ₹ 2/sq ft",
+   "statement": "An Indian estimation provider lists BOQ preparation at ₹1/sq ft and quantity take-off at ₹2/sq ft — e.g. ₹50,000–1,00,000 for a 50,000 sq ft project (our arithmetic).",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "high",
+   "unknown_ids": [
+    "02a8165b-d9b4-4575-a9a8-6769f4ba1a91",
+    "2a96b61b-743b-4e70-bb04-87da55fe9f0f"
+   ],
+   "company_name": "Wintech Construction"
+  },
+  {
+   "ref": "ev-10",
+   "url": "https://m.indiamart.com/maniyar-consulyancy-services/",
+   "title": "Maniyar Consultancy Services – Estimation Services (IndiaMART)",
+   "source_type": "directory",
+   "published_at": null,
+   "quote": "Quantity Surveying Finishing Estimation Services ₹ 0.40 / sq ft … Bill Of Quantities Preparation ₹ 1.70 / sq ft",
+   "statement": "A Pune QS consultancy offering pan-India service lists BOQ preparation at ₹1.70/sq ft and finishing estimation at ₹0.40/sq ft.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "high",
+   "unknown_ids": [
+    "02a8165b-d9b4-4575-a9a8-6769f4ba1a91",
+    "2a96b61b-743b-4e70-bb04-87da55fe9f0f"
+   ],
+   "company_name": "Maniyar Consultancy Services"
+  },
+  {
+   "ref": "ev-11",
+   "url": "https://www.indiacadworks.com/pricing.php",
+   "title": "IndiaCADworks Pricing",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Takeoff and Estimation – starts at $16/hour … Bangalore, India",
+   "statement": "An Indian outsourcing firm (delivery centre in Bangalore) sells take-off and estimation from $16/hour, mainly to overseas clients.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [
+    "2a96b61b-743b-4e70-bb04-87da55fe9f0f",
+    "89ccedc7-6b18-4703-9d22-7b3fa5a8709f"
+   ],
+   "company_name": "IndiaCADworks"
+  },
+  {
+   "ref": "ev-12",
+   "url": "https://www.flatworldsolutions.com/construction/construction-quantity-takeoff.php",
+   "title": "Outsource Construction Quantity Takeoff Services - FWS",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "With two decades of experience, Flatworld Solutions delivers estimator-led takeoffs, where specialists interpret plans and derive material requirements. … The agent-in-the-loop setup supports first-pass tasks, while specialists finalize outputs and ensure validation.",
+   "statement": "An established Indian take-off outsourcer already sells AI-assisted, estimator-checked take-offs — a competitor and a sign that a human check stays in the loop.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [
+    "96e69b9b-7c35-452b-8e0d-b7be0551461f",
+    "89ccedc7-6b18-4703-9d22-7b3fa5a8709f"
+   ],
+   "company_name": "Flatworld Solutions"
+  },
+  {
+   "ref": "ev-13",
+   "url": "https://togal.ai/pricing",
+   "title": "Pricing - Togal",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Growth $ 299 / mo per user, billed yearly Includes: Unlimited automated takeoffs",
+   "statement": "Togal.AI charges $299 per user per month billed yearly (about ₹25,000/month, more than half a Bangalore QS salary).",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "high",
+   "unknown_ids": [
+    "89ccedc7-6b18-4703-9d22-7b3fa5a8709f",
+    "2a96b61b-743b-4e70-bb04-87da55fe9f0f"
+   ],
+   "company_name": "Togal.AI"
+  },
+  {
+   "ref": "ev-14",
+   "url": "https://www.kreo.net/pricing",
+   "title": "Pricing Plans — Kreo Software",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Essential Professional takeoff and estimating — without AI $ 100 per user per month billed annually … Pro AI-powered takeoff for estimators who need to move faster $ 175 per user per month billed annually",
+   "statement": "Kreo charges $100/user/month without AI and $175/user/month with AI take-off, billed annually; it lists GBP, USD and EUR only.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "high",
+   "unknown_ids": [
+    "89ccedc7-6b18-4703-9d22-7b3fa5a8709f",
+    "2a96b61b-743b-4e70-bb04-87da55fe9f0f"
+   ],
+   "company_name": "Kreo"
+  },
+  {
+   "ref": "ev-15",
+   "url": "https://constructionestimatorindia.com/top-rated-construction-estimating-software/",
+   "title": "Top-Rated Construction Estimating Software in India 2026",
+   "source_type": "industry_publication",
+   "published_at": null,
+   "quote": "Pricing: Approximately $2,000 (₹1.65 Lakh) flat-rate per user/year. … Pricing: ₹14,900 – ₹25,000 per user/year in India through resellers.",
+   "statement": "An Indian estimating blog puts PlanSwift at about ₹1.65 lakh per user/year and Bluebeam Revu at ₹14,900–25,000 per user/year through Indian resellers.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [
+    "89ccedc7-6b18-4703-9d22-7b3fa5a8709f",
+    "2a96b61b-743b-4e70-bb04-87da55fe9f0f"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-16",
+   "url": "https://constructionestimatorindia.com/top-rated-construction-estimating-software/",
+   "title": "Top-Rated Construction Estimating Software in India 2026",
+   "source_type": "industry_publication",
+   "published_at": null,
+   "quote": "Cons: High cost (₹15L – ₹40L+ for enterprise configurations); very high learning curve. … Best Suited For: Large QS firms, EPC projects, and infrastructure giants (e.g., L&T, Tata Projects).",
+   "statement": "The same blog positions RIB CostX as expensive and for large QS/EPC firms, not mid-size contractors.",
+   "kind": "inference",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [
+    "89ccedc7-6b18-4703-9d22-7b3fa5a8709f"
+   ],
+   "company_name": "RIB CostX"
+  },
+  {
+   "ref": "ev-17",
+   "url": "https://constructionestimatorindia.com/how-to-prepare-boq-in-civil-engineering/",
+   "title": "How to Prepare a BOQ in Civil Engineering: Step-by-Step (2026)",
+   "source_type": "industry_publication",
+   "published_at": null,
+   "quote": "Excel/Google Sheets — still the most widely used tool for small to mid-size projects because of its flexibility and ease of sharing with clients and contractors … For a standard residential project, BOQ preparation can take anywhere from a few days to over a week",
+   "statement": "An Indian estimating vendor says Excel remains the most-used BOQ tool for small/mid projects and a residential BOQ takes a few days to over a week.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "high",
+   "unknown_ids": [
+    "25aa92c6-0d3d-4f2f-aa24-e58354465866",
+    "02a8165b-d9b4-4575-a9a8-6769f4ba1a91"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-18",
+   "url": "https://www.rib-software.com/en/blogs/costx-cost-management-india",
+   "title": "How CostX Improves Construction Cost Management in India",
+   "source_type": "company_site",
+   "published_at": "2026-06-23",
+   "quote": "Many Indian construction projects still rely heavily on Bills of Quantities (BOQs) prepared manually. This entails a cumbersome process of time-consuming updates, prone to inconsistencies.",
+   "statement": "A takeoff vendor (RIB) states that many Indian projects still rely on manually prepared BOQs.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "25aa92c6-0d3d-4f2f-aa24-e58354465866"
+   ],
+   "company_name": "RIB CostX"
+  },
+  {
+   "ref": "ev-19",
+   "url": "https://www.constructionworld.in/articles/feature/See-what-is-driving-demand-for-Construction-Software/19022",
+   "title": "See what is driving demand for Construction Software (Construction World)",
+   "source_type": "industry_publication",
+   "published_at": null,
+   "quote": "Autoscan and Autosteel from Newton India can read working drawings and RCC drawings and schedules, and generate a BOQ estimation in excel format, steel quantities defined as bar cutting lengths and the bar bending schedule",
+   "statement": "Indian software (Newton AutoScan/AutoSteel) already generates BOQs and bar bending schedules from AutoCAD drawings — the CAD-based version of this idea is not new in India.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "high",
+   "unknown_ids": [
+    "89ccedc7-6b18-4703-9d22-7b3fa5a8709f"
+   ],
+   "company_name": "Newton India"
+  },
+  {
+   "ref": "ev-20",
+   "url": "https://www.constructionworld.in/articles/feature/See-what-is-driving-demand-for-Construction-Software/19022",
+   "title": "See what is driving demand for Construction Software (Construction World)",
+   "source_type": "industry_publication",
+   "published_at": null,
+   "quote": "Estimation software such as Candy helps to take off the BOQ from Autocad drawings (also from 2D, 3D, PDF and image files), making it a key tool for quantity survey engineers engaged in preparing tenders",
+   "statement": "Large Indian contractors already use estimating software such as Candy for take-off from drawings when preparing tenders.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [
+    "89ccedc7-6b18-4703-9d22-7b3fa5a8709f",
+    "25aa92c6-0d3d-4f2f-aa24-e58354465866"
+   ],
+   "company_name": "Candy (RIB)"
+  },
+  {
+   "ref": "ev-21",
+   "url": "https://makemyboq.com",
+   "title": "MakeMyBOQ – AI BOQ agent",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "MakeMyBOQ is an AI BOQ agent. It reads your PDF or DWG drawings and builds an item-wise bill of quantities in Excel, with the measurement behind every line. … Measured to IS 1200, in metric or feet. … You pay as you go, with credits.",
+   "statement": "An Indian product (by SiteSetu) already reads PDF/DWG drawings and produces IS 1200 BOQs in Excel, pay-as-you-go — a direct competitor on the exact pitch.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "high",
+   "unknown_ids": [
+    "89ccedc7-6b18-4703-9d22-7b3fa5a8709f"
+   ],
+   "company_name": "MakeMyBOQ (SiteSetu)"
+  },
+  {
+   "ref": "ev-22",
+   "url": "https://www.instaboq.com/",
+   "title": "InstaBOQ — BOQ from drawings, material rates and estimating tools",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "The AI reads rooms, walls, doors, windows and schedules from your drawings. You check every number before it goes into your BOQ. … Yes. Making a BOQ, the tools and the templates are free, and your first drawing set is read free.",
+   "statement": "Another Indian product reads drawings into a BOQ and gives the BOQ tool free with the first drawing set free — strong price pressure on a paid tool.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "high",
+   "unknown_ids": [
+    "89ccedc7-6b18-4703-9d22-7b3fa5a8709f",
+    "2a96b61b-743b-4e70-bb04-87da55fe9f0f"
+   ],
+   "company_name": "InstaBOQ"
+  },
+  {
+   "ref": "ev-23",
+   "url": "https://devpost.com/software/autobom",
+   "title": "AutoBOM (Devpost)",
+   "source_type": "forum",
+   "published_at": null,
+   "quote": "AI makes up engineering data. I assumed Gemini would read a drawing the way a human does. It doesn't. It hallucinates dimensions, merges beams on different floors into one entry, and misreads scale bars.",
+   "statement": "A builder of an Indian drawing-to-BOQ prototype found a vision-language model hallucinated dimensions and misread scales, needing a manual-review layer.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "high",
+   "unknown_ids": [
+    "96e69b9b-7c35-452b-8e0d-b7be0551461f"
+   ],
+   "company_name": "AutoBOM"
+  },
+  {
+   "ref": "ev-24",
+   "url": "https://devpost.com/software/autobom",
+   "title": "AutoBOM (Devpost)",
+   "source_type": "forum",
+   "published_at": null,
+   "quote": "What actually mattered to them was being able to see the math, see the rates, and edit numbers themselves. Not automation. Control. … Contractors photograph drawings with their phones at odd angles and OCR fails completely.",
+   "statement": "Small Tamil Nadu contractors send phone photos of drawings, and when they tested the tool what they valued was seeing and editing the math, not automation.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "high",
+   "unknown_ids": [
+    "96e69b9b-7c35-452b-8e0d-b7be0551461f",
+    "25aa92c6-0d3d-4f2f-aa24-e58354465866"
+   ],
+   "company_name": "AutoBOM"
+  },
+  {
+   "ref": "ev-25",
+   "url": "https://devpost.com/software/autobom",
+   "title": "AutoBOM (Devpost)",
+   "source_type": "forum",
+   "published_at": null,
+   "quote": "My first paying customer was a dairy farmer near Perundurai who paid ₹199 for a cattle shed BOQ.",
+   "statement": "The one observed price for an AI-made BOQ in this segment was ₹199 for a small rural job — a signal of low willingness to pay at the small end.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [
+    "2a96b61b-743b-4e70-bb04-87da55fe9f0f"
+   ],
+   "company_name": "AutoBOM"
+  },
+  {
+   "ref": "ev-26",
+   "url": "https://www.constructconnect.com/blog/are-ai-takeoffs-accurate-in-2026",
+   "title": "Are AI Takeoffs Accurate in 2026? (ConstructConnect)",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "AI can remove much of the counting and measuring time, but it can never replace an estimator's expertise when it comes to understanding the scope, checking the output, pricing the work, or reviewing risk. … A clean, repetitive plan set may save more time than a low-quality scan, a marked-up set, or a project with complex geometry.",
+   "statement": "A takeoff vendor says AI output still needs estimator review and saves less on low-quality scans and marked-up sets.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "high",
+   "unknown_ids": [
+    "96e69b9b-7c35-452b-8e0d-b7be0551461f"
+   ],
+   "company_name": "ConstructConnect"
+  },
+  {
+   "ref": "ev-27",
+   "url": "https://docs.buildvisionai.com/takeoff/ai-detection",
+   "title": "AI Takeoff | BuildVision AI Docs",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "AI takeoff works best on clean, high-resolution drawings with standard symbols and legends. Hand-drawn sketches or low-quality scans may require more manual work.",
+   "statement": "Vendor docs: hand-drawn sketches and low-quality scans reduce AI take-off quality.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "medium",
+   "unknown_ids": [
+    "96e69b9b-7c35-452b-8e0d-b7be0551461f"
+   ],
+   "company_name": "BuildVision AI"
+  },
+  {
+   "ref": "ev-28",
+   "url": "https://www.trimble.com/en/blog/construction/article/actual-results-mep-estimators-ai-assisted-takeoff",
+   "title": "Actual results MEP estimators are getting with AI-assisted takeoff (Trimble)",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "AI capabilities let these contractors add to their bid volume without adding headcount. … Nothing gets into a bid without a qualified person putting eyes on it.",
+   "statement": "Trimble reports US contractors use AI take-off to raise bid volume without hiring, but every AI result is reviewed by an estimator.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "96e69b9b-7c35-452b-8e0d-b7be0551461f",
+    "547e2f40-5835-4e45-b655-e768fc9003ef"
+   ],
+   "company_name": "Trimble"
+  },
+  {
+   "ref": "ev-29",
+   "url": "https://contractortoolstack.com/software/beam-ai/",
+   "title": "Beam AI Review 2026 (Contractor Tool Stack)",
+   "source_type": "review",
+   "published_at": null,
+   "quote": "Attentive.ai — Beam AI’s parent company — closed a $30.5 million Series B in November 2025 … Multi-trade GCs needing GC + Concrete + Steel + HVAC + Plumbing licenses are looking at $25K + $25K + $25K + $8K + $18K = $101,000/year in license fees.",
+   "statement": "Beam AI (by Attentive.ai) is well funded and prices per trade at $8K–25K/year per license — far beyond Indian mid-size contractor budgets.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "high",
+   "unknown_ids": [
+    "89ccedc7-6b18-4703-9d22-7b3fa5a8709f",
+    "2a96b61b-743b-4e70-bb04-87da55fe9f0f"
+   ],
+   "company_name": "Beam AI (Attentive.ai)"
+  },
+  {
+   "ref": "ev-30",
+   "url": "https://contractortoolstack.com/software/beam-ai/",
+   "title": "Beam AI Review 2026 (Contractor Tool Stack)",
+   "source_type": "review",
+   "published_at": null,
+   "quote": "±1% accuracy versus in-house estimates — human QA reviewer verifies every takeoff before delivery … The DIY mode skips the human QA step in exchange for 10-minute turnaround. The 90% feature capture accuracy is honest: 10% of features will need contractor cleanup",
+   "statement": "The leading AI take-off vendor's bid-ready output relies on a human QA reviewer; unreviewed AI mode reaches ~90% feature capture.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "high",
+   "unknown_ids": [
+    "96e69b9b-7c35-452b-8e0d-b7be0551461f"
+   ],
+   "company_name": "Beam AI (Attentive.ai)"
+  },
+  {
+   "ref": "ev-31",
+   "url": "https://attentive.ai/about-us",
+   "title": "About Attentive.ai",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "AI trusted by leading construction & field service businesses across US & Canada",
+   "statement": "Attentive.ai (Beam AI) sells to the US and Canada, not to Indian contractors.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "low",
+   "unknown_ids": [
+    "89ccedc7-6b18-4703-9d22-7b3fa5a8709f"
+   ],
+   "company_name": "Beam AI (Attentive.ai)"
+  },
+  {
+   "ref": "ev-32",
+   "url": "https://www.theconstructionindex.co.uk/news/view/projects-struggle-to-attract-bidders-gleeds-reports?amp=1",
+   "title": "Projects struggle to attract bidders, Gleeds reports",
+   "source_type": "news",
+   "published_at": null,
+   "quote": "Nine out of 10 contractors quizzed by Gleeds said that they or their supply chain had declined a tender in the past three months due to onerous contract conditions and lack of capacity.",
+   "statement": "UK survey (not India): most contractors declined tenders, citing contract terms and lack of capacity — capacity is only part of the reason.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [
+    "547e2f40-5835-4e45-b655-e768fc9003ef"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-33",
+   "url": "https://infralens.in/sor/karnataka",
+   "title": "Karnataka Schedule of Rates (Infralens)",
+   "source_type": "directory",
+   "published_at": null,
+   "quote": "Engineers preparing BOQs for Bengaluru, Mysuru, Mangaluru and rural Karnataka work off these volumes. Quarterly issue-rate amendments adjust market-driven items (cement, steel, bitumen) without reissuing the full SR. … Private developers and consultants reference it for benchmarking but are not bound by it.",
+   "statement": "Karnataka BOQs are priced off the KPWD Schedule of Rates with quarterly material-rate updates; private projects use it only as a benchmark.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "high",
+   "unknown_ids": [
+    "cdc8b1ca-cbb2-4540-a829-1b065d64ddc6"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-34",
+   "url": "https://www.bricknbolt.com/blogs-and-articles/construction-guide/how-much-does-it-cost-to-build-a-house-in-bangalore-in-2026-a-complete-guide",
+   "title": "Cost to Build a House in Bangalore in 2026 (Brick & Bolt)",
+   "source_type": "company_site",
+   "published_at": "2026-09-01",
+   "quote": "Brick & Bolt’s Bengaluru residential package brochure lists Standard at ₹1,995 per sq ft, Classic at ₹2,145, Premium at ₹2,495 and Royale at ₹2,750, including GST.",
+   "statement": "A large Bengaluru home builder sells by per-sq-ft packages rather than item-wise BOQs at the quote stage.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "medium",
+   "unknown_ids": [
+    "25aa92c6-0d3d-4f2f-aa24-e58354465866"
+   ],
+   "company_name": "Brick & Bolt"
+  },
+  {
+   "ref": "ev-35",
+   "url": "https://m.indiamart.com/jkengineeringconstruction/construction-service.html",
+   "title": "J K Engineering And Construction (IndiaMART, Bengaluru)",
+   "source_type": "directory",
+   "published_at": null,
+   "quote": "Civil Construction Service ₹ 1,680/sq ft … Commercial Building Construction Service ₹ 1,680/sq ft",
+   "statement": "A small Bengaluru contractor quotes one flat per-sq-ft rate for houses, commercial and school buildings — rule-of-thumb pricing, not a take-off.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "medium",
+   "unknown_ids": [
+    "25aa92c6-0d3d-4f2f-aa24-e58354465866"
+   ],
+   "company_name": "J K Engineering And Construction"
+  },
+  {
+   "ref": "ev-36",
+   "url": "https://www.houseyog.com/blog/steel-required-for-2-storey-house/",
+   "title": "Steel Required for 2 Storey House (HouseYog)",
+   "source_type": "industry_publication",
+   "published_at": null,
+   "quote": "One contractor may say 3 kg per sq ft is enough. Another may insist on 5 kg per sq ft. On a typical G+1 house, that difference can mean a Rs. 2–4 lakh swing in your construction budget.",
+   "statement": "Contractors use per-sq-ft thumb rules for steel, and the spread between thumb rules is worth ₹2–4 lakh on one house.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "25aa92c6-0d3d-4f2f-aa24-e58354465866",
+    "96e69b9b-7c35-452b-8e0d-b7be0551461f"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-37",
+   "url": "https://www.forceinfrastructure.com/",
+   "title": "Force Infrastructure – what",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Civil, electrical, plumbing and sanitary works under one contract, for residential, commercial, industrial and institutional buildings. Send your drawings or BOQ for a quote.",
+   "statement": "Force Infrastructure (civil contractor) — what it does, from its own page.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Force Infrastructure"
+  },
+  {
+   "ref": "ev-38",
+   "url": "https://www.forceinfrastructure.com/",
+   "title": "Force Infrastructure – location",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "We build independent houses and apartment blocks, commercial, industrial and institutional buildings across Bangalore and the surrounding districts, from our office in Vijayanagar.",
+   "statement": "Force Infrastructure is located in Bengaluru/Karnataka.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Force Infrastructure"
+  },
+  {
+   "ref": "ev-39",
+   "url": "https://www.forceinfrastructure.com/",
+   "title": "Force Infrastructure – boq",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Yes. Attach the BOQ, drawings or tender documents to the enquiry form",
+   "statement": "Force Infrastructure prepares or works with BOQs/itemised estimates for clients, so take-off is part of its pre-bid work.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "25aa92c6-0d3d-4f2f-aa24-e58354465866"
+   ],
+   "company_name": "Force Infrastructure"
+  },
+  {
+   "ref": "ev-40",
+   "url": "https://neelachandra.com/",
+   "title": "Neelachandra Construction and Interiors – what",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "From office buildings on Tumkur Road to industrial sheds up to 45,000 sq ft in and around Bengaluru, Neelachandra delivers commercial and industrial construction for developers, manufacturers and institutional clients.",
+   "statement": "Neelachandra Construction and Interiors (civil contractor) — what it does, from its own page.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Neelachandra Construction and Interiors"
+  },
+  {
+   "ref": "ev-41",
+   "url": "https://neelachandra.com/",
+   "title": "Neelachandra Construction and Interiors – boq",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "We will conduct a site visit and provide an initial cost estimate and timeline at no charge before you commit.",
+   "statement": "Neelachandra Construction and Interiors prepares or works with BOQs/itemised estimates for clients, so take-off is part of its pre-bid work.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "25aa92c6-0d3d-4f2f-aa24-e58354465866"
+   ],
+   "company_name": "Neelachandra Construction and Interiors"
+  },
+  {
+   "ref": "ev-42",
+   "url": "https://divyakushconstructions.com/civil-construction-in-bengaluru/",
+   "title": "Divyakush Constructions – what",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Our portfolio spans across industries and scales, including commercial spaces, residential properties, institutional structures, industrial buildings, and turnkey infrastructure projects.",
+   "statement": "Divyakush Constructions (civil contractor) — what it does, from its own page.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Divyakush Constructions"
+  },
+  {
+   "ref": "ev-43",
+   "url": "https://divyakushconstructions.com/civil-construction-in-bengaluru/",
+   "title": "Divyakush Constructions – location",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Divyakush Constructions is a Bengaluru-based civil construction company known for delivering world-class infrastructure with a focus on quality, innovation, and customer satisfaction.",
+   "statement": "Divyakush Constructions is located in Bengaluru/Karnataka.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Divyakush Constructions"
+  },
+  {
+   "ref": "ev-44",
+   "url": "https://www.aaraainfrastructure.com/location/bengaluru/commercial-building-contractors",
+   "title": "AARAA Infrastructure – what",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "AARAA Infrastructure is Bengaluru's most trusted name for premium Commercial Building Contractors.",
+   "statement": "AARAA Infrastructure (civil contractor) — what it does, from its own page.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "AARAA Infrastructure"
+  },
+  {
+   "ref": "ev-45",
+   "url": "https://www.aaraainfrastructure.com/location/bengaluru/commercial-building-contractors",
+   "title": "AARAA Infrastructure – boq",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "AARAA offers transparent pricing with a detailed BOQ.",
+   "statement": "AARAA Infrastructure prepares or works with BOQs/itemised estimates for clients, so take-off is part of its pre-bid work.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "25aa92c6-0d3d-4f2f-aa24-e58354465866"
+   ],
+   "company_name": "AARAA Infrastructure"
+  },
+  {
+   "ref": "ev-46",
+   "url": "https://smartspaceconstructions.com/services/turnkey-constructions/",
+   "title": "Smart Space Constructions – what",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Smart Space Constructions delivers complete turnkey constructions in Bangalore - office, villa, commercial and residential - under one contract, one team, one point of accountability.",
+   "statement": "Smart Space Constructions (civil contractor) — what it does, from its own page.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Smart Space Constructions"
+  },
+  {
+   "ref": "ev-47",
+   "url": "https://smartspaceconstructions.com/services/turnkey-constructions/",
+   "title": "Smart Space Constructions – boq",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Architectural drawings, 3D renders and a fully itemised cost estimate - before you commit to a single rupee.",
+   "statement": "Smart Space Constructions prepares or works with BOQs/itemised estimates for clients, so take-off is part of its pre-bid work.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "25aa92c6-0d3d-4f2f-aa24-e58354465866"
+   ],
+   "company_name": "Smart Space Constructions"
+  },
+  {
+   "ref": "ev-48",
+   "url": "https://vinragroup.com/construction-company-in-bangalore/",
+   "title": "Vinra Group – what",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "As a leading construction company in Bangalore, we provide residential, commercial, and industrial construction services.",
+   "statement": "Vinra Group (civil contractor) — what it does, from its own page.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Vinra Group"
+  },
+  {
+   "ref": "ev-49",
+   "url": "https://skyengineers.co.in/",
+   "title": "Sky Engineers – what",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Sky Engineers has a long history of successfully delivering projects in their entirety from the design, build and commissioning to running a fully operational facility.",
+   "statement": "Sky Engineers (civil contractor) — what it does, from its own page.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Sky Engineers"
+  },
+  {
+   "ref": "ev-50",
+   "url": "https://skyengineers.co.in/",
+   "title": "Sky Engineers – location",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Commercial & Industrial Building Contractors in Bangalore | Turnkey Construction Experts",
+   "statement": "Sky Engineers is located in Bengaluru/Karnataka.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Sky Engineers"
+  },
+  {
+   "ref": "ev-51",
+   "url": "https://www.squireengineers.com/",
+   "title": "Squire Engineers – what",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Squire Engineers Private Limited delivers pre-engineered buildings and high-performance industrial infrastructure.",
+   "statement": "Squire Engineers (civil contractor (PEB/industrial)) — what it does, from its own page.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Squire Engineers"
+  },
+  {
+   "ref": "ev-52",
+   "url": "https://www.squireengineers.com/",
+   "title": "Squire Engineers – location",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Mahadevapura, Next to KR Puram, Bengaluru – 560016.",
+   "statement": "Squire Engineers is located in Bengaluru/Karnataka.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Squire Engineers"
+  },
+  {
+   "ref": "ev-53",
+   "url": "https://www.squireengineers.com/",
+   "title": "Squire Engineers – boq",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Concept development, structural design, analysis, BOQ preparation and cost optimization",
+   "statement": "Squire Engineers prepares or works with BOQs/itemised estimates for clients, so take-off is part of its pre-bid work.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "25aa92c6-0d3d-4f2f-aa24-e58354465866"
+   ],
+   "company_name": "Squire Engineers"
+  },
+  {
+   "ref": "ev-54",
+   "url": "https://www.bricknbolt.com/",
+   "title": "Brick&Bolt – what",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Commercial construction company building offices, retail spaces, warehouses, industrial buildings, hospitality projects and healthcare facilities",
+   "statement": "Brick&Bolt (civil contractor) — what it does, from its own page.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Brick&Bolt"
+  },
+  {
+   "ref": "ev-55",
+   "url": "https://www.bricknbolt.com/",
+   "title": "Brick&Bolt – location",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Brick&Bolt Launched in Bangalore",
+   "statement": "Brick&Bolt is located in Bengaluru/Karnataka.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Brick&Bolt"
+  },
+  {
+   "ref": "ev-56",
+   "url": "https://www.bricknbolt.com/",
+   "title": "Brick&Bolt – boq",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "We provide detailed BOQs, clear fixed-price contracts and milestone payments",
+   "statement": "Brick&Bolt prepares or works with BOQs/itemised estimates for clients, so take-off is part of its pre-bid work.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "25aa92c6-0d3d-4f2f-aa24-e58354465866"
+   ],
+   "company_name": "Brick&Bolt"
+  },
+  {
+   "ref": "ev-57",
+   "url": "https://designarcinteriors.com/",
+   "title": "Design Arc Interiors – what",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "we design and build high performance commercial and office interiors using the latest AI technology, 3D visualization, modular systems, and space optimization tools.",
+   "statement": "Design Arc Interiors (interior fit-out) — what it does, from its own page.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Design Arc Interiors"
+  },
+  {
+   "ref": "ev-58",
+   "url": "https://designarcinteriors.com/contact/",
+   "title": "Design Arc Interiors – location",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Design Arc Interiors is a Bangalore based office and commercial interior design company serving clients across India since 2012",
+   "statement": "Design Arc Interiors is located in Bengaluru/Karnataka.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Design Arc Interiors"
+  },
+  {
+   "ref": "ev-59",
+   "url": "https://designarcinteriors.com/about-us/",
+   "title": "Design Arc Interiors – size",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Team: 200+ members projects completed: 500+",
+   "statement": "Design Arc Interiors states its headcount.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Design Arc Interiors"
+  },
+  {
+   "ref": "ev-60",
+   "url": "https://www.blucap.in/",
+   "title": "Blucap – what",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Blucap is an interior design and build company based in Bangalore, creating workplaces, hospitality spaces, healthcare environments, homes and heritage interiors across South India.",
+   "statement": "Blucap (interior fit-out) — what it does, from its own page.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Blucap"
+  },
+  {
+   "ref": "ev-61",
+   "url": "https://www.integraofficesolutions.com/",
+   "title": "Integra Office Solutions – what",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Integra Office Solutions | Corporate Interior Fit-Outs & Turnkey Workplace Solutions, Bengaluru",
+   "statement": "Integra Office Solutions (interior fit-out) — what it does, from its own page.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Integra Office Solutions"
+  },
+  {
+   "ref": "ev-62",
+   "url": "https://www.turnkey5.com/commercial-design/",
+   "title": "Turnkey5.0 – what",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Turnkey5.0 is an office interior contractor and turnkey fit-out company in Bangalore, delivering end-to-end commercial workspace solutions for businesses, corporate offices, startups, co-working spaces and other commercial environments",
+   "statement": "Turnkey5.0 (interior fit-out) — what it does, from its own page.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Turnkey5.0"
+  },
+  {
+   "ref": "ev-63",
+   "url": "https://www.designconceptsworld.com/",
+   "title": "L&S Design Concepts – what",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "We provide total integrated solutions for the complete services requirements for a corporate and residential Design, Fit-out and Refurbishment.",
+   "statement": "L&S Design Concepts (interior fit-out) — what it does, from its own page.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "L&S Design Concepts"
+  },
+  {
+   "ref": "ev-64",
+   "url": "https://www.designconceptsworld.com/",
+   "title": "L&S Design Concepts – location",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "As the top Interior Design Company in Bangalore, we’ve worked alongside many SMEs and blue chip companies in creating and fitting-out their corporate office interiors for more than 12 years now.",
+   "statement": "L&S Design Concepts is located in Bengaluru/Karnataka.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "L&S Design Concepts"
+  },
+  {
+   "ref": "ev-65",
+   "url": "https://voomet.com/office-interior-designers-bangalore",
+   "title": "Voomet – what",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Design, fit-out, MEP and furniture from our own Doddaballapura factory, with one project manager. Itemised quotes usually within 48 hours.",
+   "statement": "Voomet (interior fit-out) — what it does, from its own page.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Voomet"
+  },
+  {
+   "ref": "ev-66",
+   "url": "https://voomet.com/office-interior-designers-bangalore",
+   "title": "Voomet – location",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "5,000 sq.ft. minimum, Bangalore offices.",
+   "statement": "Voomet is located in Bengaluru/Karnataka.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Voomet"
+  },
+  {
+   "ref": "ev-67",
+   "url": "https://voomet.com/office-interior-designers-bangalore",
+   "title": "Voomet – boq",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Itemised commercial scope covering fit-out, MEP and furniture.",
+   "statement": "Voomet prepares or works with BOQs/itemised estimates for clients, so take-off is part of its pre-bid work.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "25aa92c6-0d3d-4f2f-aa24-e58354465866"
+   ],
+   "company_name": "Voomet"
+  },
+  {
+   "ref": "ev-68",
+   "url": "https://www.elevaredesigns.co.in/",
+   "title": "Elevare Designs – what",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Elevare Designs is Bangalore's premier corporate interior design company, delivering 22 specialised services — from office space planning and turnkey fit-outs to modular furniture manufacturing",
+   "statement": "Elevare Designs (interior fit-out) — what it does, from its own page.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Elevare Designs"
+  },
+  {
+   "ref": "ev-69",
+   "url": "https://www.elevaredesigns.co.in/",
+   "title": "Elevare Designs – boq",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Technical drawings, MEP coordination, material specs, BOQ — full cost certainty before site mobilisation.",
+   "statement": "Elevare Designs prepares or works with BOQs/itemised estimates for clients, so take-off is part of its pre-bid work.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "25aa92c6-0d3d-4f2f-aa24-e58354465866"
+   ],
+   "company_name": "Elevare Designs"
+  },
+  {
+   "ref": "ev-70",
+   "url": "https://www.veadik.com/",
+   "title": "Veadik Consulting Solutions – what",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Our team offers a comprehensive range of cost consultancy services that span the entire building and project lifecycle - from feasibility to completion.",
+   "statement": "Veadik Consulting Solutions (QS consultancy) — what it does, from its own page.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Veadik Consulting Solutions"
+  },
+  {
+   "ref": "ev-71",
+   "url": "https://www.veadik.com/about-us",
+   "title": "Veadik Consulting Solutions – location",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Veadik Consulting Solutions Pvt Ltd is a Bangalore-based, independent professional services company specializing in cost management and consulting across the property and construction industry.",
+   "statement": "Veadik Consulting Solutions is located in Bengaluru/Karnataka.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Veadik Consulting Solutions"
+  },
+  {
+   "ref": "ev-72",
+   "url": "https://gcaconsultants.in/cost_management_quantity_surveyor.php",
+   "title": "GCA Cost Consultants – what",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Preparing and assembling form and content of the tender documents based on firm Bill of Quantities, Contractual arrangements. … Rajajinagar, Bangalore- 560 021",
+   "statement": "GCA Cost Consultants (QS consultancy) — what it does, from its own page.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "GCA Cost Consultants"
+  },
+  {
+   "ref": "ev-73",
+   "url": "https://theestimationcompany.in/",
+   "title": "The Estimation Company – what",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Accurate construction estimation, BOQ and cost management services for residential, commercial and industrial projects.",
+   "statement": "The Estimation Company (QS / estimation firm) — what it does, from its own page.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "The Estimation Company"
+  },
+  {
+   "ref": "ev-74",
+   "url": "https://theestimationcompany.in/",
+   "title": "The Estimation Company – location",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Bangalore & PAN India",
+   "statement": "The Estimation Company is located in Bengaluru/Karnataka.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "The Estimation Company"
+  },
+  {
+   "ref": "ev-75",
+   "url": "https://www.scondesign.in/civil-engineering/bim/quantity-survey.php",
+   "title": "Scon Design India – what",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Our services include material quantity take-off, estimating, scheduling, cost control, value engineering, project management and contract administration services.",
+   "statement": "Scon Design India (QS / estimation firm) — what it does, from its own page.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Scon Design India"
+  },
+  {
+   "ref": "ev-76",
+   "url": "https://www.scondesign.in/",
+   "title": "Scon Design India – location",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Scon Design India Pvt Ltd is one of the top drafting companies in bangalore.",
+   "statement": "Scon Design India is located in Bengaluru/Karnataka.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Scon Design India"
+  }
+ ],
+ "unknown_findings": [
+  {
+   "unknown_id": "25aa92c6-0d3d-4f2f-aa24-e58354465866",
+   "status": "partially_answered",
+   "summary": [
+    {
+     "statement": "Bengaluru QS job postings describe preparing BOQs and taking quantities from architectural, interior and civil drawings, with AutoCAD and MS Excel as the listed tools.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-01",
+      "ev-02",
+      "ev-03",
+      "ev-04"
+     ]
+    },
+    {
+     "statement": "Indian sources say Excel remains the most-used BOQ tool for small and mid-size projects and that many projects still rely on manually prepared BOQs.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-17",
+      "ev-18"
+     ]
+    },
+    {
+     "statement": "On many private jobs the owner's architect or QS prepares the BOQ and contractors only fill in rates; small contractors and home builders also quote flat per-sq-ft rates.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-08",
+      "ev-07",
+      "ev-35",
+      "ev-34"
+     ]
+    },
+    {
+     "statement": "No first-hand account from a Bengaluru contractor of their own take-off workflow was found.",
+     "kind": "assumption",
+     "evidence_ids": []
+    }
+   ]
+  },
+  {
+   "unknown_id": "96e69b9b-7c35-452b-8e0d-b7be0551461f",
+   "status": "partially_answered",
+   "summary": [
+    {
+     "statement": "All AI take-off vendors examined keep a human reviewer in the loop for bid-ready output; Beam AI's unreviewed mode claims about 90% feature capture.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-30",
+      "ev-28",
+      "ev-26",
+      "ev-12"
+     ]
+    },
+    {
+     "statement": "Low-quality scans, hand-drawn sketches and marked-up sets reduce AI take-off quality, and an Indian prototype found the model hallucinated dimensions and misread scales.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-27",
+      "ev-26",
+      "ev-23"
+     ]
+    },
+    {
+     "statement": "Small Indian contractors who tested a prototype valued seeing and editing the math over automation.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-24"
+     ]
+    },
+    {
+     "statement": "No Indian data on what accuracy level an owner needs before bidding on software output was found.",
+     "kind": "assumption",
+     "evidence_ids": []
+    }
+   ]
+  },
+  {
+   "unknown_id": "547e2f40-5835-4e45-b655-e768fc9003ef",
+   "status": "no_evidence_found",
+   "summary": [
+    {
+     "statement": "Only UK survey data was found: most contractors declined tenders, citing contract terms and lack of capacity together; nothing measures this for Indian contractors.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-32"
+     ]
+    }
+   ]
+  },
+  {
+   "unknown_id": "02a8165b-d9b4-4575-a9a8-6769f4ba1a91",
+   "status": "partially_answered",
+   "summary": [
+    {
+     "statement": "Bengaluru QS/estimator roles advertise roughly ₹3–7 lakh per year (₹15,000–70,000 per month), below the idea's ₹40–80k/month assumption at the lower end.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-01",
+      "ev-02",
+      "ev-03",
+      "ev-04",
+      "ev-05",
+      "ev-06"
+     ]
+    },
+    {
+     "statement": "Outsourced Indian BOQ/take-off work is advertised at about ₹1–2 per sq ft.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-09",
+      "ev-10"
+     ]
+    },
+    {
+     "statement": "An Indian estimating vendor says a residential BOQ takes from a few days to over a week.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-17"
+     ]
+    }
+   ]
+  },
+  {
+   "unknown_id": "cdc8b1ca-cbb2-4540-a829-1b065d64ddc6",
+   "status": "partially_answered",
+   "summary": [
+    {
+     "statement": "Karnataka BOQs are priced off the KPWD Schedule of Rates with quarterly issue-rate updates for cement and steel; private projects use it only as a benchmark.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-33"
+     ]
+    },
+    {
+     "statement": "Owner-side QS roles maintain their own schedule of rates and gather ongoing market rates for rate analysis.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-07"
+     ]
+    }
+   ]
+  },
+  {
+   "unknown_id": "89ccedc7-6b18-4703-9d22-7b3fa5a8709f",
+   "status": "partially_answered",
+   "summary": [
+    {
+     "statement": "Indian drawing-to-BOQ tools already exist: Newton AutoScan/AutoSteel for AutoCAD drawings, and the AI products MakeMyBOQ and InstaBOQ, which read PDF/DWG drawings into IS 1200-style BOQs.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-19",
+      "ev-21",
+      "ev-22"
+     ]
+    },
+    {
+     "statement": "Global AI take-off tools cost $100–299 per user per month (Kreo, Togal) or $8K–25K per trade per year (Beam AI); PlanSwift is put at about ₹1.65 lakh per user per year in India.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-13",
+      "ev-14",
+      "ev-29",
+      "ev-15"
+     ]
+    },
+    {
+     "statement": "No evidence was found of mid-size Bengaluru contractors buying Togal, Kreo or Beam, or of why they rejected them.",
+     "kind": "assumption",
+     "evidence_ids": []
+    }
+   ]
+  },
+  {
+   "unknown_id": "2a96b61b-743b-4e70-bb04-87da55fe9f0f",
+   "status": "partially_answered",
+   "summary": [
+    {
+     "statement": "Today's money for this work goes to QS salaries (₹3–7 lakh per year) or per-sq-ft outsourcing (₹1–2 per sq ft); these are the budgets a tool would replace.",
+     "kind": "inference",
+     "evidence_ids": [
+      "ev-01",
+      "ev-09",
+      "ev-10"
+     ]
+    },
+    {
+     "statement": "Competing Indian AI tools give away the BOQ editor and first drawing set free or charge per job in credits, and one prototype's first sale was ₹199.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-22",
+      "ev-21",
+      "ev-25"
+     ]
+    },
+    {
+     "statement": "No evidence was found on who inside a contracting firm evaluates software.",
+     "kind": "assumption",
+     "evidence_ids": []
+    }
+   ]
+  }
+ ],
+ "hypothesis_update": null,
+ "new_unknowns": [
+  {
+   "question": "On private Bengaluru projects, what share of bids come with a client-supplied BOQ versus drawings only, where the contractor must do the take-off?",
+   "category": "current_solution",
+   "priority": "high"
+  },
+  {
+   "question": "Would mid-size contractors pay per project (e.g. per sq ft, like outsourced QS at Rs1-2/sq ft) rather than a monthly subscription, and how much?",
+   "category": "budget",
+   "priority": "high"
+  }
+ ],
+ "competitors": [
+  {
+   "ref": "comp-01",
+   "name": "MakeMyBOQ (SiteSetu)",
+   "url": "https://makemyboq.com",
+   "kind": "direct",
+   "description": "Indian AI BOQ agent: reads PDF/DWG drawings, measures to IS 1200, outputs an Excel BOQ with measurement sheet; pay-as-you-go credits.",
+   "pricing_note": "Pay as you go with credits (amount not published)",
+   "evidence_refs": [
+    "ev-21"
+   ],
+   "sentiment": []
+  },
+  {
+   "ref": "comp-02",
+   "name": "InstaBOQ",
+   "url": "https://www.instaboq.com",
+   "kind": "direct",
+   "description": "Indian online BOQ maker with AI reading of PDF drawings (rooms, walls, doors, windows, schedules); Excel export.",
+   "pricing_note": "BOQ tool free; first drawing set read free",
+   "evidence_refs": [
+    "ev-22"
+   ],
+   "sentiment": []
+  },
+  {
+   "ref": "comp-03",
+   "name": "Newton AutoScan / AutoSteel",
+   "url": "https://www.newtonindia.com",
+   "kind": "direct",
+   "description": "Long-standing Indian software that generates BOQs and bar bending schedules from AutoCAD/RCC drawings.",
+   "pricing_note": null,
+   "evidence_refs": [
+    "ev-19"
+   ],
+   "sentiment": []
+  },
+  {
+   "ref": "comp-04",
+   "name": "Togal.AI",
+   "url": "https://togal.ai",
+   "kind": "direct",
+   "description": "US AI take-off tool for automated area/count take-offs on plan sets.",
+   "pricing_note": "Growth $299/user/month billed yearly",
+   "evidence_refs": [
+    "ev-13"
+   ],
+   "sentiment": []
+  },
+  {
+   "ref": "comp-05",
+   "name": "Kreo",
+   "url": "https://www.kreo.net",
+   "kind": "direct",
+   "description": "UK AI take-off and estimating platform; priced in GBP/USD/EUR.",
+   "pricing_note": "Essential $100, Pro (AI) $175 per user/month billed annually",
+   "evidence_refs": [
+    "ev-14"
+   ],
+   "sentiment": []
+  },
+  {
+   "ref": "comp-06",
+   "name": "Beam AI (Attentive.ai)",
+   "url": "https://www.ibeam.ai",
+   "kind": "service",
+   "description": "AI take-off with human QA review (done-for-you), sold to US and Canadian contractors; Series B funded.",
+   "pricing_note": "$8K–25K per trade license per year (third-party review)",
+   "evidence_refs": [
+    "ev-29",
+    "ev-30",
+    "ev-31"
+   ],
+   "sentiment": [
+    {
+     "statement": "A reviewer notes multi-trade licence stacking gets expensive and quotes a customer wishing it were cheaper.",
+     "kind": "inference",
+     "evidence_ids": [
+      "ev-29"
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "comp-07",
+   "name": "PlanSwift",
+   "url": "https://www.planswift.com",
+   "kind": "indirect",
+   "description": "Desktop on-screen take-off tool, used with Excel; DSR rates need manual setup.",
+   "pricing_note": "About ₹1.65 lakh per user/year (Indian blog estimate)",
+   "evidence_refs": [
+    "ev-15"
+   ],
+   "sentiment": []
+  },
+  {
+   "ref": "comp-08",
+   "name": "Bluebeam Revu",
+   "url": "https://www.bluebeam.com",
+   "kind": "indirect",
+   "description": "PDF markup with basic length/area/count measurement; rates entered in Excel.",
+   "pricing_note": "₹14,900–25,000 per user/year via Indian resellers (Indian blog)",
+   "evidence_refs": [
+    "ev-15"
+   ],
+   "sentiment": []
+  },
+  {
+   "ref": "comp-09",
+   "name": "RIB CostX / Candy",
+   "url": "https://www.rib-software.com",
+   "kind": "indirect",
+   "description": "Professional QS take-off and estimating from CAD/BIM/PDF, used by large Indian contractors and QS firms.",
+   "pricing_note": null,
+   "evidence_refs": [
+    "ev-18",
+    "ev-16",
+    "ev-20"
+   ],
+   "sentiment": []
+  },
+  {
+   "ref": "comp-10",
+   "name": "Excel + AutoCAD (in-house QS)",
+   "url": null,
+   "kind": "manual",
+   "description": "Salaried QS/estimators measuring from drawings in AutoCAD and building BOQs in Excel.",
+   "pricing_note": null,
+   "evidence_refs": [
+    "ev-17",
+    "ev-01",
+    "ev-03"
+   ],
+   "sentiment": []
+  },
+  {
+   "ref": "comp-11",
+   "name": "Per-sq-ft BOQ/take-off services (IndiaMART providers)",
+   "url": null,
+   "kind": "service",
+   "description": "Indian estimation consultancies selling BOQ preparation and take-off per square foot.",
+   "pricing_note": "₹1–2 per sq ft (Wintech); ₹1.70 per sq ft BOQ (Maniyar)",
+   "evidence_refs": [
+    "ev-09",
+    "ev-10"
+   ],
+   "sentiment": []
+  },
+  {
+   "ref": "comp-12",
+   "name": "Flatworld Solutions / IndiaCADworks",
+   "url": "https://www.flatworldsolutions.com",
+   "kind": "service",
+   "description": "Indian outsourcer (Bangalore delivery centre) selling AI-assisted, estimator-led take-offs mostly to overseas contractors.",
+   "pricing_note": "Take-off and estimation from $16/hour",
+   "evidence_refs": [
+    "ev-12",
+    "ev-11"
+   ],
+   "sentiment": []
+  },
+  {
+   "ref": "comp-13",
+   "name": "Rule-of-thumb per-sq-ft pricing",
+   "url": null,
+   "kind": "manual",
+   "description": "Contractors quoting flat per-sq-ft rates and thumb-rule material quantities instead of item-wise take-off.",
+   "pricing_note": null,
+   "evidence_refs": [
+    "ev-35",
+    "ev-34",
+    "ev-36"
+   ],
+   "sentiment": []
+  }
+ ],
+ "current_solutions": [
+  {
+   "statement": "In-house QS staff measure from drawings in AutoCAD and build BOQs in Excel; Bengaluru postings pay roughly ₹15,000–70,000 per month.",
+   "kind": "fact",
+   "evidence_ids": [
+    "ev-01",
+    "ev-02",
+    "ev-17"
+   ]
+  },
+  {
+   "statement": "Firms outsource BOQs and take-off to Indian consultancies at about ₹1–2 per sq ft.",
+   "kind": "fact",
+   "evidence_ids": [
+    "ev-09",
+    "ev-10"
+   ]
+  },
+  {
+   "statement": "On many private jobs the owner's architect or QS supplies the BOQ and contractors only price it; small contractors often quote flat per-sq-ft rates.",
+   "kind": "fact",
+   "evidence_ids": [
+    "ev-08",
+    "ev-07",
+    "ev-35"
+   ]
+  },
+  {
+   "statement": "Indian drawing-to-BOQ software already exists (Newton AutoScan, MakeMyBOQ, InstaBOQ), and global AI take-off tools are priced in dollars at $100–299 per user per month.",
+   "kind": "fact",
+   "evidence_ids": [
+    "ev-19",
+    "ev-21",
+    "ev-22",
+    "ev-13",
+    "ev-14"
+   ]
+  }
+ ],
+ "companies": [
+  {
+   "ref": "co-01",
+   "name": "Force Infrastructure",
+   "website": "https://www.forceinfrastructure.com",
+   "icp_id": null,
+   "location": "Bengaluru, Karnataka",
+   "industry": "Civil / general contracting",
+   "description": "Bengaluru civil contractor — matches the TakeOff ICP as a firm that prices projects from drawings.",
+   "size_estimate": null,
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-38"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-37",
+    "ev-38",
+    "ev-39"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Bengaluru civil contractor; the segment that prepares or prices BOQs.",
+     "evidence_refs": [
+      "ev-37",
+      "ev-38"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence of the estimating software it uses.",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 3,
+     "rationale": "Its own page mentions BOQs or itemised estimates, so measuring from drawings is part of how it wins work.",
+     "evidence_refs": [
+      "ev-39"
+     ]
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-02",
+   "name": "Neelachandra Construction and Interiors",
+   "website": "https://neelachandra.com",
+   "icp_id": null,
+   "location": "Bengaluru, Karnataka",
+   "industry": "Civil / general contracting",
+   "description": "Bengaluru civil contractor — matches the TakeOff ICP as a firm that prices projects from drawings.",
+   "size_estimate": null,
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-40"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-40",
+    "ev-41"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Bengaluru civil contractor; the segment that prepares or prices BOQs.",
+     "evidence_refs": [
+      "ev-40"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence of the estimating software it uses.",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 3,
+     "rationale": "Its own page mentions BOQs or itemised estimates, so measuring from drawings is part of how it wins work.",
+     "evidence_refs": [
+      "ev-41"
+     ]
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-03",
+   "name": "Divyakush Constructions",
+   "website": "https://divyakushconstructions.com",
+   "icp_id": null,
+   "location": "Bengaluru, Karnataka",
+   "industry": "Civil / general contracting",
+   "description": "Bengaluru civil contractor — matches the TakeOff ICP as a firm that prices projects from drawings.",
+   "size_estimate": null,
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-43"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-42",
+    "ev-43"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Bengaluru civil contractor; the segment that prepares or prices BOQs.",
+     "evidence_refs": [
+      "ev-42",
+      "ev-43"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence of the estimating software it uses.",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 0,
+     "rationale": "No public signal about its estimating workload.",
+     "evidence_refs": []
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-04",
+   "name": "AARAA Infrastructure",
+   "website": "https://www.aaraainfrastructure.com",
+   "icp_id": null,
+   "location": "Bengaluru, Karnataka",
+   "industry": "Civil / general contracting",
+   "description": "Bengaluru civil contractor — matches the TakeOff ICP as a firm that prices projects from drawings.",
+   "size_estimate": null,
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-44"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-44",
+    "ev-45"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Bengaluru civil contractor; the segment that prepares or prices BOQs.",
+     "evidence_refs": [
+      "ev-44"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence of the estimating software it uses.",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 3,
+     "rationale": "Its own page mentions BOQs or itemised estimates, so measuring from drawings is part of how it wins work.",
+     "evidence_refs": [
+      "ev-45"
+     ]
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-05",
+   "name": "Smart Space Constructions",
+   "website": "https://smartspaceconstructions.com",
+   "icp_id": null,
+   "location": "Bengaluru, Karnataka",
+   "industry": "Civil / general contracting",
+   "description": "Bengaluru civil contractor — matches the TakeOff ICP as a firm that prices projects from drawings.",
+   "size_estimate": null,
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-46"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-46",
+    "ev-47"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Bengaluru civil contractor; the segment that prepares or prices BOQs.",
+     "evidence_refs": [
+      "ev-46"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence of the estimating software it uses.",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 3,
+     "rationale": "Its own page mentions BOQs or itemised estimates, so measuring from drawings is part of how it wins work.",
+     "evidence_refs": [
+      "ev-47"
+     ]
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-06",
+   "name": "Vinra Group",
+   "website": "https://vinragroup.com",
+   "icp_id": null,
+   "location": "Bengaluru, Karnataka",
+   "industry": "Civil / general contracting",
+   "description": "Bengaluru civil contractor — matches the TakeOff ICP as a firm that prices projects from drawings.",
+   "size_estimate": null,
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-48"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-48"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Bengaluru civil contractor; the segment that prepares or prices BOQs.",
+     "evidence_refs": [
+      "ev-48"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence of the estimating software it uses.",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 0,
+     "rationale": "No public signal about its estimating workload.",
+     "evidence_refs": []
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-07",
+   "name": "Sky Engineers",
+   "website": "https://skyengineers.co.in",
+   "icp_id": null,
+   "location": "Bengaluru, Karnataka",
+   "industry": "Civil / general contracting",
+   "description": "Bengaluru civil contractor — matches the TakeOff ICP as a firm that prices projects from drawings.",
+   "size_estimate": null,
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-50"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-49",
+    "ev-50"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Bengaluru civil contractor; the segment that prepares or prices BOQs.",
+     "evidence_refs": [
+      "ev-49",
+      "ev-50"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence of the estimating software it uses.",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 0,
+     "rationale": "No public signal about its estimating workload.",
+     "evidence_refs": []
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-08",
+   "name": "Squire Engineers",
+   "website": "https://www.squireengineers.com",
+   "icp_id": null,
+   "location": "Bengaluru, Karnataka",
+   "industry": "Civil / general contracting",
+   "description": "Bengaluru civil contractor (PEB/industrial) — matches the TakeOff ICP as a firm that prices projects from drawings.",
+   "size_estimate": null,
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-52"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-51",
+    "ev-52",
+    "ev-53"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Bengaluru civil contractor (PEB/industrial); the segment that prepares or prices BOQs.",
+     "evidence_refs": [
+      "ev-51",
+      "ev-52"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence of the estimating software it uses.",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 3,
+     "rationale": "Its own page mentions BOQs or itemised estimates, so measuring from drawings is part of how it wins work.",
+     "evidence_refs": [
+      "ev-53"
+     ]
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-09",
+   "name": "Brick&Bolt",
+   "website": "https://www.bricknbolt.com",
+   "icp_id": null,
+   "location": "Bengaluru, Karnataka",
+   "industry": "Civil / general contracting",
+   "description": "Bengaluru civil contractor — matches the TakeOff ICP as a firm that prices projects from drawings.",
+   "size_estimate": null,
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-55"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-54",
+    "ev-55",
+    "ev-56"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 2,
+     "rationale": "Bengaluru civil contractor; the segment that prepares or prices BOQs.",
+     "evidence_refs": [
+      "ev-54",
+      "ev-55"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence of the estimating software it uses.",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 3,
+     "rationale": "Its own page mentions BOQs or itemised estimates, so measuring from drawings is part of how it wins work.",
+     "evidence_refs": [
+      "ev-56"
+     ]
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-10",
+   "name": "Design Arc Interiors",
+   "website": "https://designarcinteriors.com",
+   "icp_id": null,
+   "location": "Bengaluru, Karnataka",
+   "industry": "Commercial interior fit-out",
+   "description": "Bengaluru interior fit-out — matches the TakeOff ICP as a firm that prices projects from drawings.",
+   "size_estimate": {
+    "min": 200,
+    "max": null,
+    "signal": "Own site: 200+ people",
+    "evidence_ref": "ev-59"
+   },
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-58"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-57",
+    "ev-58",
+    "ev-59"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 2,
+     "rationale": "Bengaluru interior fit-out; the segment that prepares or prices BOQs.",
+     "evidence_refs": [
+      "ev-57",
+      "ev-58"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence of the estimating software it uses.",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 0,
+     "rationale": "No public signal about its estimating workload.",
+     "evidence_refs": []
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-11",
+   "name": "Blucap",
+   "website": "https://www.blucap.in",
+   "icp_id": null,
+   "location": "Bengaluru, Karnataka",
+   "industry": "Commercial interior fit-out",
+   "description": "Bengaluru interior fit-out — matches the TakeOff ICP as a firm that prices projects from drawings.",
+   "size_estimate": null,
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-60"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-60"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Bengaluru interior fit-out; the segment that prepares or prices BOQs.",
+     "evidence_refs": [
+      "ev-60"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence of the estimating software it uses.",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 0,
+     "rationale": "No public signal about its estimating workload.",
+     "evidence_refs": []
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-12",
+   "name": "Integra Office Solutions",
+   "website": "https://www.integraofficesolutions.com",
+   "icp_id": null,
+   "location": "Bengaluru, Karnataka",
+   "industry": "Commercial interior fit-out",
+   "description": "Bengaluru interior fit-out — matches the TakeOff ICP as a firm that prices projects from drawings.",
+   "size_estimate": null,
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-61"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-61"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Bengaluru interior fit-out; the segment that prepares or prices BOQs.",
+     "evidence_refs": [
+      "ev-61"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence of the estimating software it uses.",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 0,
+     "rationale": "No public signal about its estimating workload.",
+     "evidence_refs": []
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-13",
+   "name": "Turnkey5.0",
+   "website": "https://www.turnkey5.com",
+   "icp_id": null,
+   "location": "Bengaluru, Karnataka",
+   "industry": "Commercial interior fit-out",
+   "description": "Bengaluru interior fit-out — matches the TakeOff ICP as a firm that prices projects from drawings.",
+   "size_estimate": null,
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-62"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-62"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Bengaluru interior fit-out; the segment that prepares or prices BOQs.",
+     "evidence_refs": [
+      "ev-62"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence of the estimating software it uses.",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 0,
+     "rationale": "No public signal about its estimating workload.",
+     "evidence_refs": []
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-14",
+   "name": "L&S Design Concepts",
+   "website": "https://www.designconceptsworld.com",
+   "icp_id": null,
+   "location": "Bengaluru, Karnataka",
+   "industry": "Commercial interior fit-out",
+   "description": "Bengaluru interior fit-out — matches the TakeOff ICP as a firm that prices projects from drawings.",
+   "size_estimate": null,
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-64"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-63",
+    "ev-64"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Bengaluru interior fit-out; the segment that prepares or prices BOQs.",
+     "evidence_refs": [
+      "ev-63",
+      "ev-64"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence of the estimating software it uses.",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 0,
+     "rationale": "No public signal about its estimating workload.",
+     "evidence_refs": []
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-15",
+   "name": "Voomet",
+   "website": "https://voomet.com",
+   "icp_id": null,
+   "location": "Bengaluru, Karnataka",
+   "industry": "Commercial interior fit-out",
+   "description": "Bengaluru interior fit-out — matches the TakeOff ICP as a firm that prices projects from drawings.",
+   "size_estimate": null,
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-66"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-65",
+    "ev-66",
+    "ev-67"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Bengaluru interior fit-out; the segment that prepares or prices BOQs.",
+     "evidence_refs": [
+      "ev-65",
+      "ev-66"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence of the estimating software it uses.",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 3,
+     "rationale": "Its own page mentions BOQs or itemised estimates, so measuring from drawings is part of how it wins work.",
+     "evidence_refs": [
+      "ev-67"
+     ]
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-16",
+   "name": "Elevare Designs",
+   "website": "https://www.elevaredesigns.co.in",
+   "icp_id": null,
+   "location": "Bengaluru, Karnataka",
+   "industry": "Commercial interior fit-out",
+   "description": "Bengaluru interior fit-out — matches the TakeOff ICP as a firm that prices projects from drawings.",
+   "size_estimate": null,
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-68"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-68",
+    "ev-69"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Bengaluru interior fit-out; the segment that prepares or prices BOQs.",
+     "evidence_refs": [
+      "ev-68"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence of the estimating software it uses.",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 3,
+     "rationale": "Its own page mentions BOQs or itemised estimates, so measuring from drawings is part of how it wins work.",
+     "evidence_refs": [
+      "ev-69"
+     ]
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-17",
+   "name": "Veadik Consulting Solutions",
+   "website": "https://www.veadik.com",
+   "icp_id": null,
+   "location": "Bengaluru, Karnataka",
+   "industry": "Quantity surveying / cost consultancy",
+   "description": "Bengaluru QS consultancy — matches the TakeOff ICP as a firm that prices projects from drawings.",
+   "size_estimate": null,
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-71"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-70",
+    "ev-71"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Bengaluru QS consultancy; the segment that prepares or prices BOQs.",
+     "evidence_refs": [
+      "ev-70",
+      "ev-71"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence of the estimating software it uses.",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 3,
+     "rationale": "BOQ/quantity take-off is a core paid service of this firm.",
+     "evidence_refs": [
+      "ev-70"
+     ]
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-18",
+   "name": "GCA Cost Consultants",
+   "website": "https://gcaconsultants.in",
+   "icp_id": null,
+   "location": "Bengaluru, Karnataka",
+   "industry": "Quantity surveying / cost consultancy",
+   "description": "Bengaluru QS consultancy — matches the TakeOff ICP as a firm that prices projects from drawings.",
+   "size_estimate": null,
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-72"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-72"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Bengaluru QS consultancy; the segment that prepares or prices BOQs.",
+     "evidence_refs": [
+      "ev-72"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence of the estimating software it uses.",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 3,
+     "rationale": "BOQ/quantity take-off is a core paid service of this firm.",
+     "evidence_refs": [
+      "ev-72"
+     ]
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-19",
+   "name": "The Estimation Company",
+   "website": "https://theestimationcompany.in",
+   "icp_id": null,
+   "location": "Bengaluru, Karnataka",
+   "industry": "Quantity surveying / cost consultancy",
+   "description": "Bengaluru QS / estimation firm — matches the TakeOff ICP as a firm that prices projects from drawings.",
+   "size_estimate": null,
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-74"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-73",
+    "ev-74"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Bengaluru QS / estimation firm; the segment that prepares or prices BOQs.",
+     "evidence_refs": [
+      "ev-73",
+      "ev-74"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence of the estimating software it uses.",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 3,
+     "rationale": "BOQ/quantity take-off is a core paid service of this firm.",
+     "evidence_refs": [
+      "ev-73"
+     ]
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-20",
+   "name": "Scon Design India",
+   "website": "https://www.scondesign.in",
+   "icp_id": null,
+   "location": "Bengaluru, Karnataka",
+   "industry": "Quantity surveying / cost consultancy",
+   "description": "Bengaluru QS / estimation firm — matches the TakeOff ICP as a firm that prices projects from drawings.",
+   "size_estimate": null,
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-76"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-75",
+    "ev-76"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Bengaluru QS / estimation firm; the segment that prepares or prices BOQs.",
+     "evidence_refs": [
+      "ev-75",
+      "ev-76"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence of the estimating software it uses.",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 3,
+     "rationale": "BOQ/quantity take-off is a core paid service of this firm.",
+     "evidence_refs": [
+      "ev-75"
+     ]
+    }
+   },
+   "contacts": []
+  }
+ ]
+}
