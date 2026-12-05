@@ -1,0 +1,2774 @@
+{
+  "meta": {
+    "schema_version": "1.2",
+    "method_version": "3",
+    "idea_id": "5d3457ae-0306-422b-988e-f1be62f9b6b9",
+    "researcher": "claude-code",
+    "started_at": "2026-12-05T09:00:00+05:30",
+    "finished_at": "2026-12-05T13:00:00+05:30",
+    "queries": [
+      "rework cost Indian construction projects study percentage",
+      "steel wastage theft construction site India reconciliation",
+      "Powerplay construction app pricing India",
+      "lender's independent engineer fees real estate project India bank progress monitoring",
+      "Buildots India deployment developer",
+      "low technology adoption Indian construction industry software resistance survey",
+      "PMC fees percentage of project cost India residential project management consultancy",
+      "third party quality audit construction Bengaluru residential QA QC audit services builders",
+      "Onsite construction app India pricing plans per user",
+      "OpenSpace pricing per square foot 360 capture cost",
+      "Karnataka RERA Form 1 architect certificate Form 2 engineer certificate withdrawal percentage completion",
+      "360 video reality capture limitations accuracy progress tracking construction drawbacks",
+      "Bengaluru construction site steel rods theft police arrested apartment",
+      "India startup 360 camera construction progress monitoring AI real estate developers site walk",
+      "RDash construction software India developers pricing",
+      "concealed conduit missed before slab casting chipping rework apartment India electrical",
+      "Indian builders reluctant to pay for construction software price sensitive contractors WhatsApp Excel",
+      "Buildots pricing cost per project",
+      "mid-size residential apartment builders Bangalore list developers RERA projects Sarjapur Whitefield Hennur",
+      "QA/QC engineer salary Bangalore real estate construction per annum",
+      "lender's engineer LIE fees real estate project India per visit monthly fee builder pays",
+      "causes of rework residential building construction India survey Kerala study cost",
+      "reinforcement steel wastage study India construction sites percentage survey journal",
+      "360 site capture compliance superintendents don't walk consistently reality capture adoption challenge",
+      "onsiteteams.com pricing construction ERP India",
+      "OpticVyu construction monitoring India 360 progress material tracking clients"
+    ],
+    "notes": "Focus: willingness to pay. Quotes copied from Preuve fetch output and checked by script before import. Several key pages (Springer/AIJR rework studies, AmbitionBox, Foundit, GoodFirms, OpenSpace pricing) were unfetchable and left out. Rework-cost and steel-wastage percentages come from vendors, blogs and templates, not peer-reviewed Indian studies. No Indian deployment of Buildots/OpenSpace at a named developer was found. Doxel: no fetchable evidence. Some company location quotes come from --full page text (footer addresses). No personal names; contacts left empty."
+  },
+  "evidence": [
+    {
+      "ref": "ev-01",
+      "url": "https://analyticsindiamag.com/ai-startups/building-an-ai-operating-system-for-indias-construction-sector",
+      "title": "Building an AI Operating System for India’s Construction Sector",
+      "source_type": "news",
+      "published_at": "2026-01-01",
+      "quote": "For years and still, India’s construction sites have run on registers, WhatsApp groups, and fragmented spreadsheets. Daily records of material usage, labour attendance, machinery deployment, and project progress often remain scattered across notebooks and photos shared between site managers.",
+      "statement": "Indian site records (material usage, progress) are still largely kept in registers, WhatsApp groups and spreadsheets.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "8dbcf19c-fe49-4809-89ce-571452cb6d0c",
+        "f2550987-5a4e-469c-9180-9669d363f671"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-02",
+      "url": "https://analyticsindiamag.com/ai-startups/building-an-ai-operating-system-for-indias-construction-sector",
+      "title": "Building an AI Operating System for India’s Construction Sector",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Instead of charging heavily upfront, the company distributed the app for free to drive adoption.",
+      "statement": "Powerplay, an Indian construction app for mid-sized contractors, had to give its app away free to get adoption.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5"
+      ],
+      "company_name": "Powerplay"
+    },
+    {
+      "ref": "ev-03",
+      "url": "https://analyticsindiamag.com/ai-startups/building-an-ai-operating-system-for-indias-construction-sector",
+      "title": "Building an AI Operating System for India’s Construction Sector",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "He believes Indian customers are significantly more outcome-driven and cost-sensitive than their global counterparts, pushing startups to rethink traditional AI pricing strategies. … Instead of relying purely on SaaS-style pricing, Powerplay combines subscription models with outcome-linked commissions.",
+      "statement": "An Indian construction-software founder reports that Indian customers are more cost-sensitive and outcome-driven, pushing vendors toward outcome-linked pricing instead of pure SaaS.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5"
+      ],
+      "company_name": "Powerplay"
+    },
+    {
+      "ref": "ev-04",
+      "url": "https://analyticsindiamag.com/ai-startups/building-an-ai-operating-system-for-indias-construction-sector",
+      "title": "Building an AI Operating System for India’s Construction Sector",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "the startup focused on the middle layer of contractors handling projects worth ₹10–20 crore and above and companies managing multiple sites with lean back-office teams. … Currently, around 40,000 businesses use Powerplay’s app ecosystem every month.",
+      "statement": "Mid-size Indian contractors with lean back offices do adopt site apps at scale (about 40,000 businesses a month on Powerplay).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5"
+      ],
+      "company_name": "Powerplay"
+    },
+    {
+      "ref": "ev-05",
+      "url": "https://www.getpowerplay.in/generic/",
+      "title": "Generic - PowerPlay",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Forget Pen and paper. Update daily progress, labour attendance, and material requirements on the mobile app",
+      "statement": "Powerplay positions its app as the replacement for pen-and-paper daily progress and material records.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "8dbcf19c-fe49-4809-89ce-571452cb6d0c",
+        "f2550987-5a4e-469c-9180-9669d363f671"
+      ],
+      "company_name": "Powerplay"
+    },
+    {
+      "ref": "ev-06",
+      "url": "https://onsiteteams.com/onsite-pricing/",
+      "title": "Onsite ERP Pricing | Construction Management Software Plans",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "₹12,000 + GST /User/Year (Billed Annually) Min. Billed ₹60,000/Year for 5 Users … Custom Pricing Starting from ₹12L+ / Year + GST Unlimited Users",
+      "statement": "Onsite, an Indian construction ERP, publicly prices at ₹12,000 + GST per user per year (minimum ₹60,000/year) and enterprise plans from ₹12 lakh/year.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5"
+      ],
+      "company_name": "Onsite Teams"
+    },
+    {
+      "ref": "ev-07",
+      "url": "https://rdash.ai/pricing/",
+      "title": "RDash Pricing and Plans",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "PRICING $1,000 per user per year, annual advance. * Implementation and onboarding are priced separately.",
+      "statement": "RDash, an Indian construction management platform, lists $1,000 per user per year plus separate onboarding.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5"
+      ],
+      "company_name": "RDash"
+    },
+    {
+      "ref": "ev-08",
+      "url": "https://yourstory.com/2025/11/saas-startup-contineuai-automation-construction-site-intelligence-techsparks-2025-tech30",
+      "title": "Contineu.ai bringing automation to construction site intelligence",
+      "source_type": "news",
+      "published_at": "2025-11-01",
+      "quote": "The product works on a subscription model, priced between Rs 8 and Rs 10 per square foot per year, depending on the project size.",
+      "statement": "Contineu.ai, a Bengaluru 360-camera site-monitoring startup, prices at Rs 8–10 per sq ft per year.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5",
+        "99dd2dba-0fe4-4b4c-84b2-12963ad7141f"
+      ],
+      "company_name": "Contineu.ai"
+    },
+    {
+      "ref": "ev-09",
+      "url": "https://yourstory.com/2025/11/saas-startup-contineuai-automation-construction-site-intelligence-techsparks-2025-tech30",
+      "title": "Contineu.ai bringing automation to construction site intelligence",
+      "source_type": "news",
+      "published_at": "2025-11-01",
+      "quote": "traditional project management consultancies like JLL, CBRE, and Cushman & Wakefield, which charge between Rs 50 and Rs 75 per square foot per year for manual quality and inspection services.",
+      "statement": "A competitor claims large PMCs charge Rs 50–75 per sq ft per year for manual quality and inspection services (a claim reported by the press, not independently verified).",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5"
+      ],
+      "company_name": "Contineu.ai"
+    },
+    {
+      "ref": "ev-10",
+      "url": "https://yourstory.com/2025/11/saas-startup-contineuai-automation-construction-site-intelligence-techsparks-2025-tech30",
+      "title": "Contineu.ai bringing automation to construction site intelligence",
+      "source_type": "news",
+      "published_at": "2025-11-01",
+      "quote": "So far, Contineu.ai has partnered with nine enterprise clients, including MTM Smart World, Primark Projects, and CBRE, with several others under NDA. The company has generated revenue in the Rs 25 lakh range, primarily from proof-of-concept deployments.",
+      "statement": "The closest Bengaluru competitor had about Rs 25 lakh revenue, mostly from proofs of concept, after roughly a year in market: paid demand exists but is still small and pilot-heavy.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5",
+        "99dd2dba-0fe4-4b4c-84b2-12963ad7141f"
+      ],
+      "company_name": "Contineu.ai"
+    },
+    {
+      "ref": "ev-11",
+      "url": "https://yourstory.com/2025/11/saas-startup-contineuai-automation-construction-site-intelligence-techsparks-2025-tech30",
+      "title": "Contineu.ai bringing automation to construction site intelligence",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "decided to focus on commercial and residential buildings, where the problems were easier to solve and companies were more open to using new technology.",
+      "statement": "A competitor found residential and commercial building companies more open to new site technology than infrastructure.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "99dd2dba-0fe4-4b4c-84b2-12963ad7141f"
+      ],
+      "company_name": "Contineu.ai"
+    },
+    {
+      "ref": "ev-12",
+      "url": "https://yourstory.com/2025/09/contineu-ai-startup-construction-quality-checks-india",
+      "title": "Construction meets AI: This startup uses real-time data and analysis to streamline projects",
+      "source_type": "news",
+      "published_at": "2025-09-01",
+      "quote": "if an elevator's openings are off by just 5mm, a measurement easily missed by site managers, the misaligned walls can interfere with other elements of the building. These errors are often discovered only during or after pouring concrete and removing the formwork, necessitating demolition and rebuilding entire columns",
+      "statement": "Opening/dimension errors are often found only after concrete is poured and formwork removed, forcing demolition and rebuilding.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "91104d5c-9f0b-47de-9e85-517fa9da41e0",
+        "ce78c473-0577-41c1-9548-ae2fdc0c5e50"
+      ],
+      "company_name": "Contineu.ai"
+    },
+    {
+      "ref": "ev-13",
+      "url": "https://yourstory.com/2025/09/contineu-ai-startup-construction-quality-checks-india",
+      "title": "Construction meets AI: This startup uses real-time data and analysis to streamline projects",
+      "source_type": "news",
+      "published_at": "2025-09-01",
+      "quote": "rework costs usually account for 5–7% of a project’s total value. … Since typical developer margins are around 10–15%, saving even a part of these rework costs can represent 50% of total project profits",
+      "statement": "A Bengaluru vendor states rework typically costs 5–7% of project value against developer margins of 10–15% (vendor claim).",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "ce78c473-0577-41c1-9548-ae2fdc0c5e50"
+      ],
+      "company_name": "Contineu.ai"
+    },
+    {
+      "ref": "ev-14",
+      "url": "https://yourstory.com/2025/09/contineu-ai-startup-construction-quality-checks-india",
+      "title": "Construction meets AI: This startup uses real-time data and analysis to streamline projects",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "The construction AI brand works with Tier I developers building residential projects in Mumbai, Bengaluru, Kolkata, and Delhi-NCR.",
+      "statement": "The Bengaluru 360-capture competitor sells to Tier I residential developers, not mid-size builders.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "99dd2dba-0fe4-4b4c-84b2-12963ad7141f"
+      ],
+      "company_name": "Contineu.ai"
+    },
+    {
+      "ref": "ev-15",
+      "url": "https://yourstory.com/2025/09/contineu-ai-startup-construction-quality-checks-india",
+      "title": "Construction meets AI: This startup uses real-time data and analysis to streamline projects",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "On most construction sites, progress is still tracked the old-fashioned way: site engineers armed with clipboards, Excel sheets, and endless WhatsApp threads.",
+      "statement": "Progress and quality checks on Indian sites are mostly clipboards, Excel and WhatsApp.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "8dbcf19c-fe49-4809-89ce-571452cb6d0c"
+      ],
+      "company_name": "Contineu.ai"
+    },
+    {
+      "ref": "ev-16",
+      "url": "https://yourstory.com/2025/09/contineu-ai-startup-construction-quality-checks-india",
+      "title": "Construction meets AI: This startup uses real-time data and analysis to streamline projects",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "construction companies would only grant site access to a proven product, but data was needed to train the AI.",
+      "statement": "Builders would not give site access to an unproven product, a barrier for a new vision-AI entrant.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "99dd2dba-0fe4-4b4c-84b2-12963ad7141f"
+      ],
+      "company_name": "Contineu.ai"
+    },
+    {
+      "ref": "ev-17",
+      "url": "https://indianstartupnews.com/funding/sitepace-a-mumbai-based-startup-building-ai-powered-construction-monitoring-platforms-raises-funding-9019038",
+      "title": "SitePace, a Mumbai-based startup building AI-powered construction monitoring platforms, raises funding",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "In an industry still reliant on WhatsApp messages, CCTV blind spots, and sporadic photo updates, the startup offers an alternative—a helmet-mounted camera system that captures 360-degree visual data, which is then converted into AI-powered virtual walkthroughs.",
+      "statement": "SitePace (Mumbai) sells helmet-camera 360 walkthroughs as an alternative to WhatsApp, CCTV and sporadic photos.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "8dbcf19c-fe49-4809-89ce-571452cb6d0c",
+        "99dd2dba-0fe4-4b4c-84b2-12963ad7141f"
+      ],
+      "company_name": "SitePace"
+    },
+    {
+      "ref": "ev-18",
+      "url": "https://india.entrepreneur.com/news-and-trends/track3d-raises-usd-43-mn-funding-led-by-endiya-partners-to/479708",
+      "title": "Track3D Raises USD 4.3 Mn Funding Led by Endiya Partners to Revolutionise Construction Monitoring",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Track3D’s platform centralises visual data from various sources, including drones, 360-degree cameras, laser scanners, and mobile devices",
+      "statement": "Track3D (Bay Area with a Hyderabad team) offers progress monitoring from 360 cameras, drones and phones.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "99dd2dba-0fe4-4b4c-84b2-12963ad7141f"
+      ],
+      "company_name": "Track3D"
+    },
+    {
+      "ref": "ev-19",
+      "url": "https://www.opticvyu.com/",
+      "title": "Construction Camera India, Middle East | Time Lapse Camera - Opticvyu",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "OpticVyu enables efficient project tracking by periodically capturing 360° images and videos, overlaying them on layout drawings for real-time interior work progress monitoring. … BuildTrack is an AI-powered construction intelligence platform built for residential developers.",
+      "statement": "OpticVyu (India) already overlays 360 images and video on layout drawings for progress tracking and markets a product for residential developers.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "99dd2dba-0fe4-4b4c-84b2-12963ad7141f"
+      ],
+      "company_name": "OpticVyu"
+    },
+    {
+      "ref": "ev-20",
+      "url": "https://www.opticvyu.com/",
+      "title": "Construction Camera India, Middle East | Time Lapse Camera - Opticvyu",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "OpticVyu material tracking app enables the site team to capture images & material delivery information & upload it to the tracking dashboard.",
+      "statement": "OpticVyu also offers photo-based material delivery tracking.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "f2550987-5a4e-469c-9180-9669d363f671"
+      ],
+      "company_name": "OpticVyu"
+    },
+    {
+      "ref": "ev-21",
+      "url": "https://contractortoolstack.com/software/openspace/",
+      "title": "OpenSpace Review 2026: 360 Site Capture & Progress Tracking",
+      "source_type": "review",
+      "published_at": null,
+      "quote": "Third-party sources cite a $10,000 minimum for under-$40M-revenue companies — unverified by OpenSpace publicly. No free trial; sales-led pilots only.",
+      "statement": "OpenSpace is sales-led, with a reported (unverified) $10,000 minimum for smaller companies and no free trial.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "99dd2dba-0fe4-4b4c-84b2-12963ad7141f"
+      ],
+      "company_name": "OpenSpace"
+    },
+    {
+      "ref": "ev-22",
+      "url": "https://contractortoolstack.com/software/openspace/",
+      "title": "OpenSpace Review 2026: 360 Site Capture & Progress Tracking",
+      "source_type": "review",
+      "published_at": null,
+      "quote": "Mobile app reliability has documented complaint patterns (recording corruption, multi-recording Done-button bug) that persist into late 2025 reviews. The learning curve is steep enough that OpenSpace explicitly bundles “expert-led onboarding” as a stated Core feature.",
+      "statement": "Reviewers report OpenSpace mobile recording bugs and a steep learning curve.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "99dd2dba-0fe4-4b4c-84b2-12963ad7141f"
+      ],
+      "company_name": "OpenSpace"
+    },
+    {
+      "ref": "ev-23",
+      "url": "https://contractortoolstack.com/software/openspace/",
+      "title": "OpenSpace Review 2026: 360 Site Capture & Progress Tracking",
+      "source_type": "review",
+      "published_at": null,
+      "quote": "Hardware costs are real and worth budgeting separately. A 5-person commercial GC equipping the field team with Insta360 X4 cameras and hard-hat mounts is looking at roughly $3,000 in hardware before any subscription.",
+      "statement": "360-capture tools add separate camera hardware costs (about $3,000 for a small team).",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "99dd2dba-0fe4-4b4c-84b2-12963ad7141f"
+      ],
+      "company_name": "OpenSpace"
+    },
+    {
+      "ref": "ev-24",
+      "url": "https://contractortoolstack.com/software/openspace/",
+      "title": "OpenSpace Review 2026: 360 Site Capture & Progress Tracking",
+      "source_type": "review",
+      "published_at": null,
+      "quote": "DroneDeploy Progress AI is fully automated with claimed 95-percent accuracy across 80-plus trades and 2-hour reports.",
+      "statement": "DroneDeploy offers automated progress tracking with a claimed 95% accuracy.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "99dd2dba-0fe4-4b4c-84b2-12963ad7141f"
+      ],
+      "company_name": "DroneDeploy"
+    },
+    {
+      "ref": "ev-25",
+      "url": "https://b2bsalestools-com.pages.dev/tools/buildots/",
+      "title": "Buildots Review 2026: Pricing & Features | B2BSalesTools",
+      "source_type": "review",
+      "published_at": null,
+      "quote": "The buyer profile is large commercial GCs running data centers, healthcare, multifamily, and other complex commercial projects",
+      "statement": "Buildots targets large commercial general contractors.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "99dd2dba-0fe4-4b4c-84b2-12963ad7141f"
+      ],
+      "company_name": "Buildots"
+    },
+    {
+      "ref": "ev-26",
+      "url": "https://buildots.com/product/",
+      "title": "Construction Management Software | Buildots",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Capture footage of your site using 360 cameras, drones or laser scans. Do it yourself or use Buildots' fully managed service.",
+      "statement": "Buildots captures sites with 360 cameras, drones or laser scans, self-run or as a managed service.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "99dd2dba-0fe4-4b4c-84b2-12963ad7141f"
+      ],
+      "company_name": "Buildots"
+    },
+    {
+      "ref": "ev-27",
+      "url": "https://matterport.com/en-gb/blog/reality-capture-construction",
+      "title": "Reality Capture in Construction",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "While 360-degree cameras provide valuable visual context and speed, they may offer lower dimensional accuracy compared to photogrammetry or LiDAR. This makes them less useful where truly dimensionally accurate construction documentation is concerned.",
+      "statement": "A reality-capture vendor says 360 cameras have lower dimensional accuracy than photogrammetry or LiDAR, a limit for detecting small dimensional errors from phone/360 video.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "99dd2dba-0fe4-4b4c-84b2-12963ad7141f"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-28",
+      "url": "https://www.geoweeknews.com/articles/reality-capture-in-active-construction-environments-insights-from-the-field",
+      "title": "Reality Capture in Active Construction Environments: Insights from the Field | Geo Week News",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Owners largely just want the building built correctly and don’t ask many questions about which tools are being used. The harder sell is to field engineers and superintendents who are skeptical of new workflows and already stretched thin.",
+      "statement": "Practitioners say field engineers are the hard sell for reality capture: skeptical and stretched thin.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "99dd2dba-0fe4-4b4c-84b2-12963ad7141f",
+        "59d018f5-5b91-4a32-9a07-a36a390f9b60"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-29",
+      "url": "https://www.archdaily.com/1032759/barriers-to-bim-why-indias-construction-culture-slows-technology-adoption",
+      "title": "Barriers to BIM: Why India’s Construction Culture Slows Technology Adoption",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "BIM requires that every detail be finalized before construction begins, from electrical switch locations to final finishes. In India, we often break ground with just the shell resolved and spend the next several months value-engineering as we go.",
+      "statement": "An Indian developer says projects often start with only the shell resolved, so detailed drawings to compare against may not exist early.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "8dbcf19c-fe49-4809-89ce-571452cb6d0c",
+        "99dd2dba-0fe4-4b4c-84b2-12963ad7141f"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-30",
+      "url": "https://eprints.leedsbeckett.ac.uk/id/eprint/10947/",
+      "title": "An appraisal of barriers to digitalisation of construction industry in developing countries: perspective from India",
+      "source_type": "report",
+      "published_at": "2024-06-12",
+      "quote": "The survey reveals a willingness within the Indian construction sector to embrace digitalisation … Larger organizations exhibit greater proactivity, while smaller businesses face challenges in resources and knowledge, leading to slower adoption rates.",
+      "statement": "A 162-respondent Indian survey finds willingness to digitalise, but smaller firms adopt more slowly due to resources and knowledge.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5",
+        "99dd2dba-0fe4-4b4c-84b2-12963ad7141f"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-31",
+      "url": "https://yourstory.com/2019/07/nemmadi-home-inspection-startup-construction",
+      "title": "How this 30-year-old construction company is ensuring safer homes with its home inspection startup",
+      "source_type": "news",
+      "published_at": "2019-07-01",
+      "quote": "the field of civil engineering is technology averse",
+      "statement": "A Bengaluru construction-quality firm describes civil engineering as technology averse.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "99dd2dba-0fe4-4b4c-84b2-12963ad7141f"
+      ],
+      "company_name": "Nemmadi"
+    },
+    {
+      "ref": "ev-32",
+      "url": "https://yourstory.com/2019/07/nemmadi-home-inspection-startup-construction",
+      "title": "How this 30-year-old construction company is ensuring safer homes with its home inspection startup",
+      "source_type": "news",
+      "published_at": "2019-07-01",
+      "quote": "the builders and developers generally are keen on enhancing their brand by getting a third-party certification of their construction quality. … This is done for the entire construction life cycle beginning from foundation to completion.",
+      "statement": "Bengaluru builders buy third-party construction-quality certification and lifecycle quality monitoring from a local firm.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "8dbcf19c-fe49-4809-89ce-571452cb6d0c",
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5"
+      ],
+      "company_name": "Nemmadi"
+    },
+    {
+      "ref": "ev-33",
+      "url": "https://yourstory.com/2019/07/nemmadi-home-inspection-startup-construction",
+      "title": "How this 30-year-old construction company is ensuring safer homes with its home inspection startup",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "The bootstrapped company currently claims to have the likes of Sobha Builders, the Prestige Group, Salarpuria Sattva, and Puravankara as some of its major clients.",
+      "statement": "The paying clients of this quality service are large Bengaluru developers.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5"
+      ],
+      "company_name": "Nemmadi"
+    },
+    {
+      "ref": "ev-34",
+      "url": "https://www.simplyhired.co.in/job/TmwRoBJHH5d96Ypf41gZmhORemM53-GPBOI5UW12Vx_hxFMfvbssaA",
+      "title": "QA/QC Engineer- Real Estate",
+      "source_type": "job_posting",
+      "published_at": null,
+      "quote": "Conduct inspections of civil, structural, and finishing works to ensure compliance with approved drawings and specifications. … Pay: ₹500,000.00 - ₹600,000.00 per year",
+      "statement": "A Bengaluru real-estate QA/QC engineer job pays ₹5–6 lakh a year to inspect works against approved drawings.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "8dbcf19c-fe49-4809-89ce-571452cb6d0c",
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-35",
+      "url": "https://www.simplyhired.co.in/job/BHmiu4i3NwEiWoxYmXn2AEKOvRNES1NnMUWmef8je2eyn0qRh5jJwQ",
+      "title": "QC/QA Engineer (Quality Control / Quality Assurance)",
+      "source_type": "job_posting",
+      "published_at": null,
+      "quote": "Conduct pre-pour inspections, finishing inspections, snagging, and handover inspections. … Recommend process improvements to enhance construction quality and reduce rework. … Pay: ₹900,000.00 - ₹1,000,000.00 per year",
+      "statement": "A Bengaluru real-estate QC/QA engineer role pays ₹9–10 lakh a year for pre-pour inspections and rework reduction.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "8dbcf19c-fe49-4809-89ce-571452cb6d0c",
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-36",
+      "url": "https://www.dsmaxproperties.com/careers/",
+      "title": "DS-MAX Careers | Jobs in Bangalore’s Top Real Estate Company (2025)",
+      "source_type": "job_posting",
+      "published_at": null,
+      "quote": "Sr. QC ManagersExp - 15+ Years Location - Bangalore … QC EngineersExp - 0 - 5+ Years Location - Bangalore … GM QA/QCExp - 10 -20 Years Location - Bangalore",
+      "statement": "DS-MAX, a Bengaluru builder, hires a QA/QC hierarchy (QC engineers, senior QC managers, GM QA/QC).",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "8dbcf19c-fe49-4809-89ce-571452cb6d0c",
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5"
+      ],
+      "company_name": "DS-MAX Properties"
+    },
+    {
+      "ref": "ev-37",
+      "url": "https://www.dsmaxproperties.com/careers/",
+      "title": "DS-MAX Careers | Jobs in Bangalore’s Top Real Estate Company (2025)",
+      "source_type": "job_posting",
+      "published_at": null,
+      "quote": "Site QSExp - 5+ Years Location - Bangalore",
+      "statement": "DS-MAX hires site quantity surveyors, the role that reconciles quantities on site.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "f2550987-5a4e-469c-9180-9669d363f671"
+      ],
+      "company_name": "DS-MAX Properties"
+    },
+    {
+      "ref": "ev-38",
+      "url": "https://www.concorde.in/careers",
+      "title": "Careers at Concorde | Real Estate Jobs in Bangalore",
+      "source_type": "job_posting",
+      "published_at": null,
+      "quote": "Track project schedules and provide regular updates to the COO. … Oversee project coordination and submit a status tracker to the COO highlighting timeline delays,",
+      "statement": "Concorde, a Bengaluru developer, hires staff to compile project status trackers for the COO by hand.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "59d018f5-5b91-4a32-9a07-a36a390f9b60",
+        "8dbcf19c-fe49-4809-89ce-571452cb6d0c"
+      ],
+      "company_name": "Concorde"
+    },
+    {
+      "ref": "ev-39",
+      "url": "https://taxguru.in/corporate-law/rera-certificates-rerd-act-karnataka-rules.html",
+      "title": "RERA Certificates under RERD Act and Karnataka Rules",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "the amounts from the separate account shall be withdrawn by the promoter after it is certified by an engineer, an architect and a chartered accountant in practice that the withdrawal is in proportion to the percentage of completion of the project",
+      "statement": "RERA requires engineer, architect and CA certification of percentage completion before a promoter withdraws project funds.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-40",
+      "url": "https://taxguru.in/corporate-law/rera-certificates-rerd-act-karnataka-rules.html",
+      "title": "RERA Certificates under RERD Act and Karnataka Rules",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Architect certifies the % of the construction work completed. He may certify based on site visit (onsite physical progress) and using their expert in their field.",
+      "statement": "Percentage-completion certification under Karnataka RERA rests on site visits by the architect.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-41",
+      "url": "https://digiqt.com/blog/construction-finance-monitoring-for-lenders/",
+      "title": "Construction Finance Monitoring for Lenders Before Each Draw | Digiqt Blog",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Progress should be verified by the lender's own engineer, against the stage-wise schedule agreed at sanction.",
+      "statement": "Construction-finance lenders verify progress via their own engineer before each release.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-42",
+      "url": "https://en.wikipedia.org/wiki/Independent_engineer",
+      "title": "Independent engineer - Wikipedia",
+      "source_type": "other",
+      "published_at": null,
+      "quote": "To maintain independence, the independent engineer is typically selected by the lender but paid by the developer/owner.",
+      "statement": "The lender's independent engineer is typically paid by the developer.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-43",
+      "url": "https://m.indiamart.com/impcat/lenders-engineering-services.html",
+      "title": "Independent Engineer Services in India",
+      "source_type": "directory",
+      "published_at": null,
+      "quote": "Lenders Independent Engineers Services ₹ 40,000/Report",
+      "statement": "A directory listing prices a lender's independent engineer report at ₹40,000 (single listing, indicative).",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-44",
+      "url": "https://www.studiomatrx.org/guides/what-is-a-pmc-project-management-consultant-india",
+      "title": "What is a PMC (Project Management Consultant)? A Homeowner's Guide (India) (2026) — A plain-language explainer of the project management consultant role on a home build - what a PMC does, when hiring ",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "The fee is set as a share of the total construction cost, often in a low-single-digit to mid-single-digit per cent band depending on scope and project size.",
+      "statement": "PMC fees in India are commonly a low- to mid-single-digit percentage of construction cost (indicative guide).",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-45",
+      "url": "https://www.studiomatrx.org/guides/what-is-a-pmc-project-management-consultant-india",
+      "title": "What is a PMC (Project Management Consultant)? A Homeowner's Guide (India) (2026) — A plain-language explainer of the project management consultant role on a home build - what a PMC does, when hiring ",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "On a big, complex or remote project, that oversight and the bill certification behind it can easily save more than the fee.",
+      "statement": "Owners pay for independent oversight and bill certification because it can save more than its fee.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-46",
+      "url": "https://www.tuv-nord.com/in/en/services/construction-services-infrastructure-buildings/",
+      "title": "Construction Services (Infrastructure & Buildings)| TUV India",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "TUV India offers its customers expert construction supervision, project-specific customised services for successful completion of project, with the key objective of minimizing wastage, rework and problems associated with non-compliances.",
+      "statement": "TUV India sells third-party construction supervision aimed at reducing wastage and rework.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "8dbcf19c-fe49-4809-89ce-571452cb6d0c",
+        "99dd2dba-0fe4-4b4c-84b2-12963ad7141f"
+      ],
+      "company_name": "TUV India"
+    },
+    {
+      "ref": "ev-47",
+      "url": "https://www.infralens.in/formats/stores/steel-consumption-register",
+      "title": "Steel Consumption Register — Free Excel + PDF Format",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Wastage = (Issued - BBS theoretical) / BBS × 100 - Industry norm: 3% wastage - Above 5%: investigate cutting practice / theft / BBS errors",
+      "statement": "Indian practice reconciles steel issued vs bar-bending-schedule quantity; above 5% triggers investigation for cutting, theft or schedule errors.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "f2550987-5a4e-469c-9180-9669d363f671"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-48",
+      "url": "https://www.infralens.in/formats/stores/steel-consumption-register",
+      "title": "Steel Consumption Register — Free Excel + PDF Format",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Cutting list never matched — BBS prepared but no comparison with actual cutting + scrap; wastage actual = 7-12% but reported 3%. … No periodic physical stock-take — bin card vs physical stock not verified weekly; theft accumulates undetected.",
+      "statement": "A template publisher lists common failures: actual steel wastage of 7–12% reported as 3%, and theft going undetected without weekly stock-takes.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "f2550987-5a4e-469c-9180-9669d363f671"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-49",
+      "url": "https://www.infralens.in/pmc/procurement/material-reconciliation-register",
+      "title": "Material Reconciliation Register — PMC Template",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "TMT Steel: variance 4.2 % — investigation underway (possible site cutting + theft). … Steel: 2-3% (lowest tolerance due to high cost + theft potential)",
+      "statement": "PMC reconciliation registers treat steel as the lowest-tolerance material because of cost and theft potential.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "f2550987-5a4e-469c-9180-9669d363f671"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-50",
+      "url": "https://www.constructionworld.in/latest-construction-news/real-estate-news/it-can-reduce-waste-and-check-pilferage/20462",
+      "title": "IT can reduce waste and check pilferage",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "the steel wastage for projects is usually cut down to 1-2 per cent from the 5 per cent that typically happens by manual estimation, representing a significant saving",
+      "statement": "An Indian estimation-software vendor claims manual estimation typically leads to 5% steel wastage, reduced to 1–2% with software.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "f2550987-5a4e-469c-9180-9669d363f671",
+        "ce78c473-0577-41c1-9548-ae2fdc0c5e50"
+      ],
+      "company_name": "Newton Software"
+    },
+    {
+      "ref": "ev-51",
+      "url": "https://www.constructionworld.in/latest-construction-news/real-estate-news/it-can-reduce-waste-and-check-pilferage/20462",
+      "title": "IT can reduce waste and check pilferage",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Marathon Realty, Bakeri Group, Rohan Builders and Kolte-Patil are using Newton Software’s estimation module",
+      "statement": "Indian mid-to-large developers already pay for BOQ/bar-bending estimation software.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "f2550987-5a4e-469c-9180-9669d363f671",
+        "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5"
+      ],
+      "company_name": "Newton Software"
+    },
+    {
+      "ref": "ev-52",
+      "url": "https://civil4m.com/threads/how-to-control-reinforcement-steel-wastage-at-construction-projects.1075/",
+      "title": "How to Control Reinforcement Steel Wastage at Construction Projects",
+      "source_type": "forum",
+      "published_at": null,
+      "quote": "many do reconciliation of steel received and used at project but fails to show the wastage quantity physically and keep on thinking where that wastage steel gone",
+      "statement": "Practitioners describe reconciling steel received vs used but being unable to locate the missing quantity.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "f2550987-5a4e-469c-9180-9669d363f671"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-53",
+      "url": "https://civil4m.com/threads/how-to-control-reinforcement-steel-wastage-at-construction-projects.1075/",
+      "title": "How to Control Reinforcement Steel Wastage at Construction Projects",
+      "source_type": "forum",
+      "published_at": null,
+      "quote": "If you receive overweight steel from supplier and it is blindly accepted, You lost your wastage % limit at the time when you accepted such lot and this steel becomes unaccounted",
+      "statement": "Part of 'missing' steel is overweight supply within IS 1786 tolerances, a cause that site video cannot see.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "f2550987-5a4e-469c-9180-9669d363f671"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-54",
+      "url": "https://steeloncall.com/blog/steel-wastage-limits-construction",
+      "title": "Steel Wastage Percentage: Contractor Guide To Reduce Loss | SteelonCall Blog",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Most RCC projects operate within a 2 to 5% wastage range, while anything above six percent signals cutting inefficiencies, drawing changes, or supervision gaps.",
+      "statement": "Steel wastage on RCC projects is typically 2–5%; above 6% points to supervision gaps.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "f2550987-5a4e-469c-9180-9669d363f671",
+        "ce78c473-0577-41c1-9548-ae2fdc0c5e50"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-55",
+      "url": "https://www.deccanherald.com/india/karnataka/3-tonnes-of-iron-rods-stolen-from-construction-site-in-karnataka-1156732.html",
+      "title": "3 tonnes of iron rods stolen from construction site in Karnataka",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "The gang then picked up the iron rods worth about Rs 2 lakh and drove off in the same vehicles.",
+      "statement": "Iron rods worth about Rs 2 lakh were stolen by an armed gang from a Yelahanka (Bengaluru) construction site.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "f2550987-5a4e-469c-9180-9669d363f671"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-56",
+      "url": "https://www.deccanherald.com/amp/story/india/karnataka/engineer-booked-for-allegedly-stealing-construction-material-worth-rs-384-lakh-in-udupi-3649886",
+      "title": "Engineer booked for allegedly stealing construction material worth Rs 3.84 Lakh in Udupi",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "the theft was discovered during a stock check on June 12. … The materials had been delivered to the site in March and April.",
+      "statement": "In a Karnataka case, material theft was found only at a periodic stock check two to three months after delivery.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "f2550987-5a4e-469c-9180-9669d363f671"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-57",
+      "url": "https://civil4m.com/threads/work-checklist-electrical-conduit-and-accessories-pre-concrete-work.975",
+      "title": "Work Checklist - Electrical Conduit and Accessories Pre-Concrete Work",
+      "source_type": "forum",
+      "published_at": null,
+      "quote": "if its get misplaced or not jointed correctly can lead to rework and in some cases bad aesthetic looks. It is important to check this work as rework for it cost huge if many conduits chock or miss the connections.",
+      "statement": "Conduits concealed in slabs are checked before concreting because misplacement causes costly rework.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "8dbcf19c-fe49-4809-89ce-571452cb6d0c",
+        "91104d5c-9f0b-47de-9e85-517fa9da41e0",
+        "ce78c473-0577-41c1-9548-ae2fdc0c5e50"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-58",
+      "url": "https://civil4m.com/threads/work-checklist-electrical-conduit-and-accessories-pre-concrete-work.975",
+      "title": "Work Checklist - Electrical Conduit and Accessories Pre-Concrete Work",
+      "source_type": "forum",
+      "published_at": null,
+      "quote": "Checklist of Electrical Conduit and Accessories Pre-Concrete Work consist of following checkpoints in it;",
+      "statement": "Pre-concrete conduit verification today is done with paper/Excel checklists.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "8dbcf19c-fe49-4809-89ce-571452cb6d0c"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-59",
+      "url": "https://www.comaron.com/blog/common-construction-mistakes-house-building-india-2026",
+      "title": "Common Construction Mistakes to Avoid During House Building in India 2026",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Most of them cost a few thousand rupees if you do them right the first time, but explode into lakhs when you have to fix them later. … Fixing it later means chipping out plaster and re-plastering.",
+      "statement": "A builder blog says construction mistakes costing thousands up front become lakhs to fix later; wrong conduits mean chipping and re-plastering.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "ce78c473-0577-41c1-9548-ae2fdc0c5e50",
+        "91104d5c-9f0b-47de-9e85-517fa9da41e0"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-60",
+      "url": "https://abheeventures.com/about-us/",
+      "title": "About Abhee Ventures - Leading Builders & Developers in Bangalore",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Abhee Ventures is a leading real estate developer based in Bangalore, known for delivering high-quality residential spaces since 2009. All our projects are RERA-approved and backed by authorities like BMRDA, BDA, and BBMP. Headquartered in HSR Layout",
+      "statement": "Abhee Ventures is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Abhee Ventures"
+    },
+    {
+      "ref": "ev-61",
+      "url": "https://hoysalaprojects.com/about-us/",
+      "title": "About Us - hoysalaprojects.com",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "For over 25 years, we have shaped communities across Karnataka and Kerala, with a strong legacy in Bengaluru, delivering 40+ landmark projects, 30 lakh+ sq. ft. of development, and earning the trust of 4,000+ happy families.",
+      "statement": "Hoysala Projects is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Hoysala Projects"
+    },
+    {
+      "ref": "ev-62",
+      "url": "https://nambiarbuilders.com/about-us/",
+      "title": "About Nambiar Builders | Trusted Real Estate Developers in Bangalore",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "As a Leading Real Estate Developer in Bengaluru, known for delivering premium residential projects across South-East Bengaluru, especially in the thriving Sarjapur corridor.",
+      "statement": "Nambiar Builders is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Nambiar Builders"
+    },
+    {
+      "ref": "ev-63",
+      "url": "https://www.dsmaxproperties.com/about-us/",
+      "title": "About DS-MAX | Bangalore’s Leading Real Estate Brand for Luxury Homes",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "For over two decades, DS-MAX Properties has been dedicated to crafting contemporary living spaces and architectural excellence, primarily within Bengaluru’s evolving landscape.",
+      "statement": "DS-MAX Properties is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "DS-MAX Properties"
+    },
+    {
+      "ref": "ev-64",
+      "url": "https://www.vajramgroup.com/about.php",
+      "title": "About Vajram Group | Real Estate Company in Bangalore",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "VAJRAM GROUP 2nd floor, Vajram Esteva Marathahalli - Sarjapur Outer Ring Rd Devarabisanahalli, Bellandur Bengaluru, Karnataka - 560103",
+      "statement": "Vajram Group is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Vajram Group"
+    },
+    {
+      "ref": "ev-65",
+      "url": "https://snnrajcorp.com/about-us/",
+      "title": "About Us | SNN Raj Corp",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "which redefined Bengaluru’s skyline and gave us the honor of being listed among the top real estate property developers and builders in the city.",
+      "statement": "SNN Raj Corp is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "SNN Raj Corp"
+    },
+    {
+      "ref": "ev-66",
+      "url": "https://snnrajcorp.com/about-us/",
+      "title": "About Us | SNN Raj Corp",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Today we celebrate our 40 projects and 12 million sq. ft. of perfection delivered by our 300-strong team",
+      "statement": "SNN Raj Corp states its own headcount.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "SNN Raj Corp"
+    },
+    {
+      "ref": "ev-67",
+      "url": "https://sumadhuragroup.com/about-us",
+      "title": "About Sumadhura Group | 30 Years of Trusted Real Estate",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "56+ projects, 17 million square feet of considered, crafted space by 12,000+ families across Bengaluru and Hyderabad who call a Sumadhura address home.",
+      "statement": "Sumadhura Group is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Sumadhura Group"
+    },
+    {
+      "ref": "ev-68",
+      "url": "https://www.sowparnika.com/about-us",
+      "title": "About Sowparnika Projects: Real Estate Developer Since 2003",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Headquartered in Bengaluru, Sowparnika projects has a strong presence across Karnataka, Kerala, and Tamil Nadu.",
+      "statement": "Sowparnika Projects is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Sowparnika Projects"
+    },
+    {
+      "ref": "ev-69",
+      "url": "https://www.adarshdevelopers.com/about-us/",
+      "title": "Adarsh Developers | About Us",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Adarsh Group, founded in 1988, is a leading real estate developer in Bangalore",
+      "statement": "Adarsh Developers is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Adarsh Developers"
+    },
+    {
+      "ref": "ev-70",
+      "url": "https://www.adarshdevelopers.com/about-us/",
+      "title": "Adarsh Developers | About Us",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "supported by a workforce of over 2,000 professionals.",
+      "statement": "Adarsh Developers states its own headcount.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Adarsh Developers"
+    },
+    {
+      "ref": "ev-71",
+      "url": "https://hmconstructions.com/",
+      "title": "2 & 3 BHK luxury apartments for sale in Bangalore | HM Constructions",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "HM Constructions is one of Bangalore's largest and most accomplished real estate development companies.",
+      "statement": "HM Constructions is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "HM Constructions"
+    },
+    {
+      "ref": "ev-72",
+      "url": "https://www.concorde.in/",
+      "title": "Best Real Estate Builders & Developers in Bangalore",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "On Hennur Main Road, North Bengaluru",
+      "statement": "Concorde is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Concorde"
+    },
+    {
+      "ref": "ev-73",
+      "url": "https://ahadbuilders.com/",
+      "title": "Ahad Builders - Ahad Builders",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "5th Block, Koramangala Industrial layout, Bangalore-560095",
+      "statement": "Ahad Builders is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Ahad Builders"
+    },
+    {
+      "ref": "ev-74",
+      "url": "https://www.vaishnavigroup.com/",
+      "title": "Vaishnavi Builders Bangalore | Top Builders and Developers",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Corporate Office #2/2, Walton Road, Off Vittal Mallya Road, Bangalore, India - 560001",
+      "statement": "Vaishnavi Group is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Vaishnavi Group"
+    },
+    {
+      "ref": "ev-75",
+      "url": "https://www.assetzproperty.com/",
+      "title": "Assetz Property",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Assetz Property | Leading Real Estate Developer in Bangalore",
+      "statement": "Assetz Property is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Assetz Property"
+    },
+    {
+      "ref": "ev-76",
+      "url": "https://www.dsrinfra.com/",
+      "title": "Apartments for sale in Bangalore | Flats in Bangalore - DSR Infra",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "DSR Group is one of the top builders in South India namely, Bengaluru, Hyderabad and Chennai. It was established in 1988",
+      "statement": "DSR Infra is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "DSR Infra"
+    },
+    {
+      "ref": "ev-77",
+      "url": "https://www.centuryrealestate.in/about",
+      "title": "Century Real Estate Holdings- Reliable Developers Bangalore | Real Estate at Bangalore",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Based in Bengaluru, the company is one of the pioneers of residential real estate development in the city.",
+      "statement": "Century Real Estate is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Century Real Estate"
+    },
+    {
+      "ref": "ev-78",
+      "url": "https://ittinagroup.com",
+      "title": "Building Bengaluru. Since 1991.",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Ittina has grown alongside Bengaluru for over three decades. Our story is rooted in making well-designed homes accessible",
+      "statement": "Ittina Group is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Ittina Group"
+    },
+    {
+      "ref": "ev-79",
+      "url": "https://unishire.com/",
+      "title": "Home1",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "42, Castle Street, Ashok Nagar, Bangalore 560025",
+      "statement": "Unishire is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Unishire"
+    },
+    {
+      "ref": "ev-80",
+      "url": "https://sipaniproperties.com/",
+      "title": "Visionaries, Builders, Changemakers | Sipani",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Located between two of Bengaluru’s fastest-growing hubs, Sipani City is more than a township — this 70-acre master plan features sustainable homes",
+      "statement": "Sipani Properties is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Sipani Properties"
+    },
+    {
+      "ref": "ev-81",
+      "url": "https://www.pridegroup.net/about-us",
+      "title": "Pride Group | Most Trusted and Best Builders in Bangalore",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "consistently transforming cityscapes across Pune, Mumbai and Bangalore, since its inception in the mid-1990's.",
+      "statement": "Pride Group is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Pride Group"
+    },
+    {
+      "ref": "ev-82",
+      "url": "https://www.vbhc.com/",
+      "title": "VBHC – Affordable Homes & Premium Apartments in India",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Aurora is nestled in the vibrant locality of Yelahanka in Bangalore",
+      "statement": "VBHC is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "VBHC"
+    },
+    {
+      "ref": "ev-83",
+      "url": "https://ozonegroup.com/",
+      "title": "WELCOME TO THE FUTURE OF HABITATION",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Ozone Group is well known for premium housing, residential township developments, commercial developments, business parks, SEZs, retail mall and hospitality ventures across Bengaluru, Chennai, Mumbai and Goa.",
+      "statement": "Ozone Group is a residential developer in Bengaluru/Karnataka (own site).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Ozone Group"
+    }
+  ],
+  "unknown_findings": [
+    {
+      "unknown_id": "8dbcf19c-fe49-4809-89ce-571452cb6d0c",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "Pre-concrete checks of conduits and reinforcement are done by site or QA/QC engineers using paper or Excel checklists.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-58",
+            "ev-57"
+          ]
+        },
+        {
+          "statement": "Bengaluru real-estate QA/QC engineers are hired to inspect work against approved drawings and to run pre-pour inspections.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-34",
+            "ev-35",
+            "ev-36"
+          ]
+        },
+        {
+          "statement": "Progress and quality records on Indian sites are mostly clipboards, registers, Excel and WhatsApp photos.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-15",
+            "ev-01",
+            "ev-17"
+          ]
+        },
+        {
+          "statement": "Indian projects often start with only the shell resolved, so detailed drawings to compare video against may not exist early in the build.",
+          "kind": "inference",
+          "evidence_ids": [
+            "ev-29"
+          ]
+        },
+        {
+          "statement": "No source shows how often pre-pour photos are actually taken or kept as a record at mid-size builders.",
+          "kind": "assumption",
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "unknown_id": "f2550987-5a4e-469c-9180-9669d363f671",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "Steel is reconciled by comparing quantity issued against the bar-bending schedule, usually monthly or weekly; variance above about 5% triggers a check for cutting losses, theft or schedule errors.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-47",
+            "ev-49"
+          ]
+        },
+        {
+          "statement": "Practitioners report that reconciliation often shows a gap without finding where the steel went, and that reported wastage can understate actual wastage (7–12% reported as 3%).",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-52",
+            "ev-48"
+          ]
+        },
+        {
+          "statement": "Typical steel wastage is 2–5%; one vendor claims manual estimation leads to about 5%.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-54",
+            "ev-50"
+          ]
+        },
+        {
+          "statement": "Theft of iron rods from Bengaluru-area sites is reported, and in one Karnataka case theft was found only at a periodic stock check months after delivery.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-55",
+            "ev-56"
+          ]
+        },
+        {
+          "statement": "Part of 'missing' steel comes from overweight supply that is accepted within IS 1786 tolerances, which video cannot detect.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-53"
+          ]
+        }
+      ]
+    },
+    {
+      "unknown_id": "59d018f5-5b91-4a32-9a07-a36a390f9b60",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "At one Bengaluru developer, project status trackers and delay reports go to the COO, suggesting the COO or project head is the consumer of progress data.",
+          "kind": "inference",
+          "evidence_ids": [
+            "ev-38"
+          ]
+        },
+        {
+          "statement": "Practitioners say field engineers, not owners, are the hardest people to convince to use reality-capture tools.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-28"
+          ]
+        },
+        {
+          "statement": "No source names who signs off software budgets at mid-size Bengaluru builders; this needs interviews.",
+          "kind": "assumption",
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "unknown_id": "8ad82f8f-024b-4d76-9613-bebaa1d5b6f5",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "Builders already pay for in-house QA/QC staff (about ₹5–10 lakh a year per engineer in Bengaluru job ads) and for site quantity surveyors.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-34",
+            "ev-35",
+            "ev-36",
+            "ev-37"
+          ]
+        },
+        {
+          "statement": "Large Bengaluru developers pay third-party firms for quality certification and quality monitoring across the build.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-32",
+            "ev-33"
+          ]
+        },
+        {
+          "statement": "RERA progress certificates and lenders' engineers are mandatory costs tied to percentage completion; the lender's engineer is typically paid by the developer, and one listing prices a report at ₹40,000.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-39",
+            "ev-41",
+            "ev-42",
+            "ev-43"
+          ]
+        },
+        {
+          "statement": "PMC fees are commonly a low- to mid-single-digit percentage of construction cost; a competitor claims large PMCs charge Rs 50–75 per sq ft per year for manual quality inspection.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-44",
+            "ev-09"
+          ]
+        },
+        {
+          "statement": "Published Indian software price points: Onsite ₹12,000 + GST per user per year, RDash $1,000 per user per year, Contineu.ai Rs 8–10 per sq ft per year.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-06",
+            "ev-07",
+            "ev-08"
+          ]
+        },
+        {
+          "statement": "Willingness to pay for software is weak: Powerplay gave its app away free and moved to outcome-linked commissions, and the closest Bengaluru 360-capture competitor earned about Rs 25 lakh, mostly from proofs of concept.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-02",
+            "ev-03",
+            "ev-10"
+          ]
+        },
+        {
+          "statement": "For a 1 lakh sq ft project, the Contineu price would be Rs 8–10 lakh a year, comparable to one or two QA/QC engineer salaries; this is the likely ceiling for a mid-size builder.",
+          "kind": "inference",
+          "evidence_ids": [
+            "ev-08",
+            "ev-34",
+            "ev-35"
+          ]
+        }
+      ]
+    },
+    {
+      "unknown_id": "91104d5c-9f0b-47de-9e85-517fa9da41e0",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "Misplaced or disconnected concealed conduits and wrong openings are recognised causes of rework, and opening errors are often found only after formwork is removed.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-57",
+            "ev-12"
+          ]
+        },
+        {
+          "statement": "No source gives a frequency (e.g. incidents per floor or per project) for covered-up conduit or rebar errors on Indian sites.",
+          "kind": "assumption",
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "unknown_id": "ce78c473-0577-41c1-9548-ae2fdc0c5e50",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "A Bengaluru vendor claims rework costs 5–7% of project value against developer margins of 10–15%.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-13"
+          ]
+        },
+        {
+          "statement": "Errors found after concreting can require demolishing and rebuilding columns; wrong conduits mean chipping and re-plastering; mistakes that cost thousands up front become lakhs later.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-12",
+            "ev-59"
+          ]
+        },
+        {
+          "statement": "No independent Indian study with per-incident cost figures was found that Preuve could fetch; the rework figures here are vendor or blog claims.",
+          "kind": "assumption",
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "unknown_id": "99dd2dba-0fe4-4b4c-84b2-12963ad7141f",
+      "status": "answered",
+      "summary": [
+        {
+          "statement": "OpenSpace and Buildots are sales-led enterprise tools aimed at large commercial contractors; OpenSpace reportedly has a $10,000 minimum, plus separate camera hardware.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-21",
+            "ev-25",
+            "ev-23"
+          ]
+        },
+        {
+          "statement": "Reviewers report OpenSpace mobile recording bugs and a steep learning curve.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-22"
+          ]
+        },
+        {
+          "statement": "360-camera capture has lower dimensional accuracy than photogrammetry or LiDAR, which limits detection of small dimensional errors.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-27"
+          ]
+        },
+        {
+          "statement": "Indian 360-capture startups (Contineu.ai, SitePace, OpticVyu, Track3D) already exist; Contineu sells to Tier I developers and OpticVyu markets a product for residential developers.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-14",
+            "ev-17",
+            "ev-19",
+            "ev-18"
+          ]
+        },
+        {
+          "statement": "Smaller Indian firms adopt digital tools more slowly because of resources and knowledge, and field staff resist new workflows.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-30",
+            "ev-28",
+            "ev-31"
+          ]
+        }
+      ]
+    }
+  ],
+  "hypothesis_update": null,
+  "new_unknowns": [],
+  "competitors": [
+    {
+      "ref": "comp-01",
+      "name": "OpenSpace",
+      "url": "https://www.openspace.ai",
+      "kind": "direct",
+      "description": "360 site capture with AI progress tracking for enterprise commercial construction.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-21",
+        "ev-22",
+        "ev-23"
+      ],
+      "sentiment": [
+        {
+          "statement": "Reviewers report mobile recording bugs and a steep learning curve.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-22"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "comp-02",
+      "name": "Buildots",
+      "url": "https://buildots.com",
+      "kind": "direct",
+      "description": "Computer-vision progress tracking from 360 cameras, drones or laser scans, for large commercial contractors.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-25",
+        "ev-26"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-03",
+      "name": "DroneDeploy",
+      "url": "https://www.dronedeploy.com",
+      "kind": "direct",
+      "description": "Drone and ground capture with automated progress tracking.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-24"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-04",
+      "name": "Contineu.ai",
+      "url": null,
+      "kind": "direct",
+      "description": "Bengaluru startup: 360-camera site scans, AI quality defect detection, 3D models mapped to floor plans; selling to Tier I developers.",
+      "pricing_note": "Rs 8–10 per sq ft per year (press report)",
+      "evidence_refs": [
+        "ev-08",
+        "ev-10",
+        "ev-12",
+        "ev-14",
+        "ev-11"
+      ],
+      "sentiment": [
+        {
+          "statement": "Revenue was about Rs 25 lakh, mostly from proofs of concept.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-10"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "comp-05",
+      "name": "SitePace",
+      "url": null,
+      "kind": "direct",
+      "description": "Mumbai startup: helmet-mounted 360 camera walkthroughs for developers and PMCs.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-17"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-06",
+      "name": "OpticVyu",
+      "url": "https://www.opticvyu.com",
+      "kind": "direct",
+      "description": "Indian construction cameras, 360 progress overlaid on drawings, a residential-developer product and a material tracking app.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-19",
+        "ev-20"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-07",
+      "name": "Track3D",
+      "url": null,
+      "kind": "direct",
+      "description": "Reality-intelligence progress monitoring from drones, 360 cameras and phones; Hyderabad engineering team.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-18"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-08",
+      "name": "Powerplay",
+      "url": "https://www.getpowerplay.in",
+      "kind": "indirect",
+      "description": "Indian site app for mid-size contractors: daily progress, labour, material, procurement agents.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-04",
+        "ev-02",
+        "ev-03",
+        "ev-05"
+      ],
+      "sentiment": [
+        {
+          "statement": "Adoption came from giving the app away free; pricing moved toward outcome-linked commissions.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-02",
+            "ev-03"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "comp-09",
+      "name": "Onsite Teams",
+      "url": "https://onsiteteams.com",
+      "kind": "indirect",
+      "description": "Indian construction ERP covering site, procurement and finance.",
+      "pricing_note": "₹12,000 + GST per user per year (min ₹60,000/yr); enterprise from ₹12 lakh/yr",
+      "evidence_refs": [
+        "ev-06"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-10",
+      "name": "RDash",
+      "url": "https://rdash.ai",
+      "kind": "indirect",
+      "description": "Indian construction management platform: schedules, planned vs actual progress, procurement.",
+      "pricing_note": "$1,000 per user per year; onboarding extra",
+      "evidence_refs": [
+        "ev-07"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-11",
+      "name": "Newton Software",
+      "url": null,
+      "kind": "indirect",
+      "description": "Indian BOQ and bar-bending-schedule estimation software used by developers to cut steel wastage.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-50",
+        "ev-51"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-12",
+      "name": "Registers, Excel, WhatsApp and paper checklists",
+      "url": null,
+      "kind": "manual",
+      "description": "Default today: site registers, Excel, WhatsApp photos, paper pre-pour checklists and BBS-vs-issued steel registers.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-01",
+        "ev-15",
+        "ev-58",
+        "ev-47",
+        "ev-49"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-13",
+      "name": "In-house QA/QC engineers and site QS",
+      "url": null,
+      "kind": "manual",
+      "description": "Builders' own QA/QC engineers, QC managers and quantity surveyors doing inspections and reconciliation.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-34",
+        "ev-35",
+        "ev-36",
+        "ev-37"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-14",
+      "name": "Third-party quality firms (e.g. Nemmadi, TUV India)",
+      "url": null,
+      "kind": "service",
+      "description": "Third-party quality monitoring, certification and construction supervision for developers.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-32",
+        "ev-33",
+        "ev-46"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-15",
+      "name": "PMC firms (e.g. JLL, CBRE, Cushman & Wakefield)",
+      "url": null,
+      "kind": "service",
+      "description": "Project management consultancies doing progress, quality inspection and bill certification for owners.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-44",
+        "ev-45",
+        "ev-09"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-16",
+      "name": "Lender's independent engineers and RERA certifying professionals",
+      "url": null,
+      "kind": "service",
+      "description": "Mandatory progress certification for fund withdrawals (RERA) and loan releases (lenders).",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-39",
+        "ev-40",
+        "ev-41",
+        "ev-42",
+        "ev-43"
+      ],
+      "sentiment": []
+    }
+  ],
+  "current_solutions": [
+    {
+      "statement": "Most Indian sites track progress, material and quality in registers, Excel and WhatsApp photos.",
+      "kind": "fact",
+      "evidence_ids": [
+        "ev-01",
+        "ev-15",
+        "ev-17"
+      ]
+    },
+    {
+      "statement": "Pre-pour quality is checked by in-house QA/QC engineers using checklists; large developers add third-party quality firms or PMCs.",
+      "kind": "fact",
+      "evidence_ids": [
+        "ev-58",
+        "ev-35",
+        "ev-32",
+        "ev-46"
+      ]
+    },
+    {
+      "statement": "Steel is controlled through BBS-vs-issued reconciliation registers and periodic stock checks.",
+      "kind": "fact",
+      "evidence_ids": [
+        "ev-47",
+        "ev-49",
+        "ev-56"
+      ]
+    },
+    {
+      "statement": "Percentage completion is certified by architects, engineers and lenders' engineers for RERA withdrawals and loan releases.",
+      "kind": "fact",
+      "evidence_ids": [
+        "ev-39",
+        "ev-41"
+      ]
+    },
+    {
+      "statement": "360-capture progress tools exist both globally (OpenSpace, Buildots) and in India (Contineu.ai, SitePace, OpticVyu), mainly aimed at large firms.",
+      "kind": "fact",
+      "evidence_ids": [
+        "ev-25",
+        "ev-21",
+        "ev-14",
+        "ev-19"
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "ref": "co-01",
+      "name": "Abhee Ventures",
+      "website": "https://abheeventures.com",
+      "icp_id": null,
+      "location": "HSR Layout, Bengaluru",
+      "industry": "Residential real estate development",
+      "description": "Bengaluru-only residential developer since 2009; mid-size, RERA projects across the city.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-60"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-60"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Bengaluru-headquartered residential developer of mid-size apartment projects.",
+          "evidence_refs": [
+            "ev-60"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "None found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-02",
+      "name": "Hoysala Projects",
+      "website": "https://hoysalaprojects.com",
+      "icp_id": null,
+      "location": "Bengaluru",
+      "industry": "Residential real estate development",
+      "description": "Mid-size Karnataka/Kerala developer (40+ projects, 30 lakh+ sq ft) with a Bengaluru base.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-61"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-61"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 5,
+          "rationale": "Scale (30 lakh sq ft over 40+ projects) matches the mid-size builder ICP.",
+          "evidence_refs": [
+            "ev-61"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "None found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-03",
+      "name": "Nambiar Builders",
+      "website": "https://nambiarbuilders.com",
+      "icp_id": null,
+      "location": "Sarjapur corridor, Bengaluru",
+      "industry": "Residential real estate development",
+      "description": "Bengaluru developer focused on the Sarjapur corridor, apartments and townships.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-62"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-62"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Bengaluru residential developer with multi-phase apartment projects.",
+          "evidence_refs": [
+            "ev-62"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "None found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-04",
+      "name": "DS-MAX Properties",
+      "website": "https://www.dsmaxproperties.com",
+      "icp_id": null,
+      "location": "Bengaluru",
+      "industry": "Residential real estate development",
+      "description": "High-volume Bengaluru builder; hires an in-house QA/QC hierarchy and site QS, i.e. already pays for the work SiteTwin targets.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-63"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-63",
+        "ev-36",
+        "ev-37"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Bengaluru-focused residential builder with many concurrent projects.",
+          "evidence_refs": [
+            "ev-63"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 4,
+          "rationale": "Own careers page lists QC engineers, senior QC managers, GM QA/QC and site QS roles.",
+          "evidence_refs": [
+            "ev-36",
+            "ev-37"
+          ]
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-05",
+      "name": "Vajram Group",
+      "website": "https://www.vajramgroup.com",
+      "icp_id": null,
+      "location": "Bellandur, Bengaluru",
+      "industry": "Residential real estate development",
+      "description": "Bengaluru residential and commercial developer on the ORR/Sarjapur belt.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-64"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-64"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Bengaluru-headquartered developer of residential projects.",
+          "evidence_refs": [
+            "ev-64"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "None found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-06",
+      "name": "SNN Raj Corp",
+      "website": "https://snnrajcorp.com",
+      "icp_id": null,
+      "location": "Bengaluru",
+      "industry": "Residential real estate development",
+      "description": "Bengaluru developer (40 projects, 12 mn sq ft) with a 300-person team.",
+      "size_estimate": {
+        "min": 300,
+        "max": 300,
+        "signal": "About page: 300-strong team",
+        "evidence_ref": "ev-66"
+      },
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-65"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-65",
+        "ev-66"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Bengaluru builder of apartment towers; team size slightly above the 20–250 ICP band.",
+          "evidence_refs": [
+            "ev-65"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "None found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-07",
+      "name": "Sumadhura Group",
+      "website": "https://sumadhuragroup.com",
+      "icp_id": null,
+      "location": "Bengaluru and Hyderabad",
+      "industry": "Residential real estate development",
+      "description": "Bengaluru/Hyderabad developer (56+ projects); upper end of mid-size.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-67"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-67"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Bengaluru developer but larger than the core Rs 20–200 crore project ICP.",
+          "evidence_refs": [
+            "ev-67"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "None found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-08",
+      "name": "Sowparnika Projects",
+      "website": "https://www.sowparnika.com",
+      "icp_id": null,
+      "location": "Bengaluru",
+      "industry": "Residential real estate development",
+      "description": "Bengaluru-headquartered affordable-housing developer with in-house engineering and execution.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-68"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-68"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Many concurrent affordable projects executed in-house; multi-site visibility need.",
+          "evidence_refs": [
+            "ev-68"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 2,
+          "rationale": "States in-house execution with stringent quality control (own claim).",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-09",
+      "name": "Adarsh Developers",
+      "website": "https://www.adarshdevelopers.com",
+      "icp_id": null,
+      "location": "Bengaluru",
+      "industry": "Residential real estate development",
+      "description": "Large Bengaluru developer (2,000+ workforce); above ICP size, useful as a reference account.",
+      "size_estimate": {
+        "min": 2000,
+        "max": null,
+        "signal": "About page: workforce of over 2,000 professionals",
+        "evidence_ref": "ev-70"
+      },
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-69"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-69",
+        "ev-70"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 2,
+          "rationale": "Bengaluru developer but far above the mid-size ICP.",
+          "evidence_refs": [
+            "ev-69"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "None found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-10",
+      "name": "HM Constructions",
+      "website": "https://hmconstructions.com",
+      "icp_id": null,
+      "location": "Bengaluru",
+      "industry": "Residential real estate development",
+      "description": "Bengaluru residential and commercial developer with 60 completed projects.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-71"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-71"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Bengaluru developer of apartments and townships; size not stated.",
+          "evidence_refs": [
+            "ev-71"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "None found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-11",
+      "name": "Concorde",
+      "website": "https://www.concorde.in",
+      "icp_id": null,
+      "location": "Bengaluru",
+      "industry": "Residential real estate development",
+      "description": "Bengaluru developer (35 projects); hires staff to hand-compile project status trackers for the COO.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-72"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-72",
+        "ev-38"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Bengaluru residential developer with several ongoing towers.",
+          "evidence_refs": [
+            "ev-72"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 3,
+          "rationale": "Careers page shows manual status reporting to the COO, a progress-visibility pain signal.",
+          "evidence_refs": [
+            "ev-38"
+          ]
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-12",
+      "name": "Ahad Builders",
+      "website": "https://ahadbuilders.com",
+      "icp_id": null,
+      "location": "Koramangala, Bengaluru",
+      "industry": "Residential real estate development",
+      "description": "Long-running Bengaluru/Mysuru apartment builder; mid-size family firm.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-73"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-73"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Bengaluru apartment builder with RERA projects; mid-size.",
+          "evidence_refs": [
+            "ev-73"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "None found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-13",
+      "name": "Vaishnavi Group",
+      "website": "https://www.vaishnavigroup.com",
+      "icp_id": null,
+      "location": "Bengaluru",
+      "industry": "Residential real estate development",
+      "description": "Bengaluru residential, commercial and built-to-suit developer.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-74"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-74"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Bengaluru developer; residential mix.",
+          "evidence_refs": [
+            "ev-74"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "None found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-14",
+      "name": "Assetz Property",
+      "website": "https://www.assetzproperty.com",
+      "icp_id": null,
+      "location": "Bengaluru",
+      "industry": "Residential real estate development",
+      "description": "Bengaluru developer with several ongoing apartment projects (Yelahanka, Sarjapur, Hosa Road).",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-75"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-75"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Bengaluru developer with multiple concurrent residential sites.",
+          "evidence_refs": [
+            "ev-75"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "None found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-15",
+      "name": "DSR Infra",
+      "website": "https://www.dsrinfra.com",
+      "icp_id": null,
+      "location": "Bengaluru, Hyderabad, Chennai",
+      "industry": "Residential real estate development",
+      "description": "South-India developer with ongoing Bengaluru apartment projects (Whitefield, Sarjapur).",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-76"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-76"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Multi-city developer with several ongoing Bengaluru towers.",
+          "evidence_refs": [
+            "ev-76"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "None found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-16",
+      "name": "Century Real Estate",
+      "website": "https://www.centuryrealestate.in",
+      "icp_id": null,
+      "location": "Bengaluru",
+      "industry": "Residential real estate development",
+      "description": "Bengaluru developer with large land bank; larger than core ICP.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-77"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-77"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 2,
+          "rationale": "Bengaluru developer but 20 mn sq ft under construction, above ICP size.",
+          "evidence_refs": [
+            "ev-77"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "None found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-17",
+      "name": "Ittina Group",
+      "website": "https://ittinagroup.com",
+      "icp_id": null,
+      "location": "Bengaluru",
+      "industry": "Residential real estate development",
+      "description": "Bengaluru apartment developer since 1991 (Electronic City, Whitefield, Sarjapur Road).",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-78"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-78"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Bengaluru-only mid-segment apartment developer.",
+          "evidence_refs": [
+            "ev-78"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "None found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-18",
+      "name": "Unishire",
+      "website": "https://unishire.com",
+      "icp_id": null,
+      "location": "Ashok Nagar, Bengaluru",
+      "industry": "Residential real estate development",
+      "description": "Bengaluru residential developer.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-79"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-79"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Bengaluru residential developer; scale not stated.",
+          "evidence_refs": [
+            "ev-79"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "None found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-19",
+      "name": "Sipani Properties",
+      "website": "https://sipaniproperties.com",
+      "icp_id": null,
+      "location": "Bengaluru",
+      "industry": "Residential real estate development",
+      "description": "Family-led group developing a 70-acre township near Bengaluru.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-80"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-80"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Bengaluru township developer; single large site.",
+          "evidence_refs": [
+            "ev-80"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "None found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-20",
+      "name": "Pride Group",
+      "website": "https://www.pridegroup.net",
+      "icp_id": null,
+      "location": "Pune / Mumbai / Bengaluru",
+      "industry": "Residential real estate development",
+      "description": "Pune-headquartered developer with Bengaluru projects; claims formal construction management.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-81"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-81"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 2,
+          "rationale": "Has Bengaluru projects but is headquartered in Pune.",
+          "evidence_refs": [
+            "ev-81"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "None found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-21",
+      "name": "VBHC",
+      "website": "https://www.vbhc.com",
+      "icp_id": null,
+      "location": "Yelahanka, Bengaluru (project)",
+      "industry": "Residential real estate development",
+      "description": "Value/affordable housing developer with a current Bengaluru project.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-82"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-82"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Residential developer with an active Bengaluru project.",
+          "evidence_refs": [
+            "ev-82"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "None found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-22",
+      "name": "Ozone Group",
+      "website": "https://ozonegroup.com",
+      "icp_id": null,
+      "location": "Bengaluru",
+      "industry": "Residential real estate development",
+      "description": "Bengaluru-based developer of large townships; above ICP size.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-83"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-83"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 2,
+          "rationale": "Large multi-city developer; above ICP size.",
+          "evidence_refs": [
+            "ev-83"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No public evidence of their site software.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "None found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    }
+  ]
+}
