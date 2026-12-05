@@ -1,0 +1,1787 @@
+{
+  "meta": {
+    "schema_version": "1.2",
+    "method_version": "3",
+    "idea_id": "4f89f870-aac8-4fcf-a610-348b961fc972",
+    "researcher": "claude-code",
+    "started_at": "2026-12-05T00:00:00+05:30",
+    "finished_at": "2026-12-05T23:00:00+05:30",
+    "queries": [
+      "(none: hybrid verification of the URLs cited by a Gemini Deep Research report; no new searches)"
+    ],
+    "notes": "Supplemental pack. It verifies a Gemini Deep Research report against its cited sources. Every quote was copied from Preuve's own fetcher output; Gemini's quotes and its own calculations were not trusted. Claims whose passage was not on the fetched page, and pages Preuve cannot fetch (Reddit, Indeed job search, Naukri, Capterra, Tender247, Xpedeon, tender PDFs, constructionplacements.com), were dropped. Several sources are vendors (SiteSetu, Aginera, Onsite, CQRA) with an interest in the conclusions, and their figures are vendor claims. No personal names are recorded and contacts are empty."
+  },
+  "evidence": [
+    {
+      "ref": "ev-g01",
+      "url": "https://www.makeboq.com/tender-boq-bengaluru",
+      "title": "Tender BOQ Preparation in Bengaluru | MakeBOQ",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Manual BOQ preparation takes 2–4 days per project.",
+      "statement": "A Bengaluru BOQ service vendor states that manual BOQ preparation takes 2–4 days per project (vendor claim).",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "02a8165b-d9b4-4575-a9a8-6769f4ba1a91"
+      ],
+      "company_name": "MakeBOQ"
+    },
+    {
+      "ref": "ev-g02",
+      "url": "https://sitesetu.app/blog/how-to-prepare-boq-from-drawings-india",
+      "title": "BOQ Preparation from Drawings: Steps in India | SiteSetu",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Done properly, a full takeoff and BOQ for a 1,200–2,000 sqft residence takes an experienced engineer two to four full days; a mid-size commercial building takes one to two weeks.",
+      "statement": "An Indian BOQ vendor's guide puts a full take-off and BOQ at 2–4 engineer-days for a 1,200–2,000 sq ft house and 1–2 weeks for a mid-size commercial building.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "02a8165b-d9b4-4575-a9a8-6769f4ba1a91"
+      ],
+      "company_name": "SiteSetu"
+    },
+    {
+      "ref": "ev-g03",
+      "url": "https://aginera.ai/blog/mep-estimation-indian-contractors-tools-ai",
+      "title": "MEP Estimation for Indian Contractors: Tools, Templates, and AI | Aginera",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "The bottleneck is almost always step 4: the takeoff. It consumes 60–70% of the total estimation time and is entirely manual for most Indian firms.",
+      "statement": "An Indian MEP AI-estimation vendor says take-off is 60–70% of estimating time and entirely manual at most Indian firms (vendor claim, no data source given).",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "25aa92c6-0d3d-4f2f-aa24-e58354465866",
+        "02a8165b-d9b4-4575-a9a8-6769f4ba1a91"
+      ],
+      "company_name": "Aginera"
+    },
+    {
+      "ref": "ev-g04",
+      "url": "https://aginera.ai/blog/mep-estimation-indian-contractors-tools-ai",
+      "title": "MEP Estimation for Indian Contractors: Tools, Templates, and AI | Aginera",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Excel remains the default estimating tool for 80%+ of Indian MEP contractors.",
+      "statement": "The same vendor says Excel is the default estimating tool for 80%+ of Indian MEP contractors (vendor claim, no survey cited).",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "25aa92c6-0d3d-4f2f-aa24-e58354465866"
+      ],
+      "company_name": "Aginera"
+    },
+    {
+      "ref": "ev-g05",
+      "url": "https://aginera.ai/blog/mep-estimation-indian-contractors-tools-ai",
+      "title": "MEP Estimation for Indian Contractors: Tools, Templates, and AI | Aginera",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "At current capacity, firms leave 50–60% of viable tenders unbid. With AI takeoff, the same team can respond to 2–3x more opportunities.",
+      "statement": "An AI take-off vendor claims Indian MEP firms leave 50–60% of viable tenders unbid for lack of capacity; no source or survey is given.",
+      "kind": "inference",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "547e2f40-5835-4e45-b655-e768fc9003ef"
+      ],
+      "company_name": "Aginera"
+    },
+    {
+      "ref": "ev-g06",
+      "url": "https://aginera.ai/blog/mep-estimation-indian-contractors-tools-ai",
+      "title": "MEP Estimation for Indian Contractors: Tools, Templates, and AI | Aginera",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Indian projects frequently issue revised drawings after the initial tender. Corrigenda may add or modify dozens of sheets.",
+      "statement": "Revised drawings and corrigenda after the initial tender are common on Indian projects, forcing re-measurement.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "02a8165b-d9b4-4575-a9a8-6769f4ba1a91"
+      ],
+      "company_name": "Aginera"
+    },
+    {
+      "ref": "ev-g07",
+      "url": "https://onsiteteams.com/construction-tender-mistake-in-india/",
+      "title": "Construction Tender Mistakes in India | Onsite",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Most Indian tender windows run between 14 and 28 days for detailed BOQ-based submissions.",
+      "statement": "Indian BOQ-based tender windows typically run 14–28 days.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "02a8165b-d9b4-4575-a9a8-6769f4ba1a91"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g08",
+      "url": "https://onsiteteams.com/construction-tender-mistake-in-india/",
+      "title": "Construction Tender Mistakes in India | Onsite",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "The majority of Indian tenders issue changes to the scope, drawings, or BOQ after the documents have been released. This usually happens a few days before the submission deadline.",
+      "statement": "Most Indian tenders change scope, drawings or BOQ after release, often a few days before the deadline, so estimates are redone under time pressure.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "02a8165b-d9b4-4575-a9a8-6769f4ba1a91"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g09",
+      "url": "https://optimarprecon.com/why-contractors-lose-bids/",
+      "title": "Why Contractors Lose Bids | Optimar Precon",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "There are companies that turn down potentially profitable projects simply because they don’t have time to bid on them.",
+      "statement": "An estimating-services vendor (not India-specific) says some companies turn down profitable projects for lack of time to bid (vendor claim, no data).",
+      "kind": "inference",
+      "stance": "supports",
+      "relevance": "low",
+      "unknown_ids": [
+        "547e2f40-5835-4e45-b655-e768fc9003ef"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g10",
+      "url": "https://facadesketch.in/services/boq-quantity-surveying",
+      "title": "BOQ Preparation & Quantity Surveying India | Facade Sketch",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "BOQs are priced per square foot of total built-up area, with a minimum fee. For example, a basic civil BOQ is ₹1.50 per sq ft with a ₹1,999 minimum",
+      "statement": "An Indian BOQ service sells BOQs per sq ft: basic civil BOQ ₹1.50/sq ft with a ₹1,999 minimum (detailed ₹2.75, commercial ₹3.50 per sq ft on the same page).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "ba8ca00b-c418-401f-80ba-d3e5872382b9"
+      ],
+      "company_name": "FacadeSketch"
+    },
+    {
+      "ref": "ev-g11",
+      "url": "https://sitesetu.app/boq-from-drawing/cost",
+      "title": "BOQ Preparation Cost in India (2026) | SiteSetu",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "BOQ preparation costs from ₹2,500 for a simple house with SiteSetu, and from ₹10,000 for a luxury home or villa. Delivered in under 48 hours, depending on project complexity and scope.",
+      "statement": "An engineer-measured BOQ service charges per project: from ₹2,500 for a simple house and ₹10,000 for a villa, delivered in under 48 hours.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "ba8ca00b-c418-401f-80ba-d3e5872382b9"
+      ],
+      "company_name": "SiteSetu"
+    },
+    {
+      "ref": "ev-g12",
+      "url": "https://sitesetu.app/boq-from-drawing/cost",
+      "title": "BOQ Preparation Cost in India (2026) | SiteSetu",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "high-rise ₹25,000 (structure) or ₹50,000 (full BOQ); infra and bridges quoted at ₹25,000–₹1,00,000.",
+      "statement": "The same service prices a high-rise BOQ at ₹25,000 (structure) or ₹50,000 (full), and infra at ₹25,000–₹1,00,000.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "ba8ca00b-c418-401f-80ba-d3e5872382b9"
+      ],
+      "company_name": "SiteSetu"
+    },
+    {
+      "ref": "ev-g13",
+      "url": "https://www.wehouse.in/glossary/boq",
+      "title": "BOQ in Construction: Format, Units, Cost | WeHouse",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "A quantity surveyor typically charges Rs 5 to Rs 15 per sq ft for preparation, or 0.3 to 1 percent of project value.",
+      "statement": "An Indian construction company's glossary says a QS typically charges Rs 5–15 per sq ft, or 0.3–1% of project value, to prepare a BOQ.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "ba8ca00b-c418-401f-80ba-d3e5872382b9"
+      ],
+      "company_name": "WeHouse"
+    },
+    {
+      "ref": "ev-g14",
+      "url": "https://www.indiamart.com/proddetail/civil-boq-cost-estimation-service-2857028290533.html",
+      "title": "Civil BOQ Cost Estimation Service | IndiaMART",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Civil BOQ Cost Estimation Service … ₹ 10/sq ft",
+      "statement": "A Bengaluru provider on IndiaMART lists civil BOQ cost estimation at ₹10 per sq ft.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "ba8ca00b-c418-401f-80ba-d3e5872382b9"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g15",
+      "url": "https://www.freelancer.com/projects/autocad/boq-audit-quantity-takeoff",
+      "title": "BOQ Audit & Quantity Takeoff | Freelancer",
+      "source_type": "job_posting",
+      "published_at": null,
+      "quote": "22 freelancers are bidding on average ₹22,346 INR for this job",
+      "statement": "A BOQ audit and quantity take-off job on Freelancer drew 22 bids averaging ₹22,346.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "ba8ca00b-c418-401f-80ba-d3e5872382b9"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g16",
+      "url": "https://thetakeoffcompany.com/pricing/",
+      "title": "Pricing | The Takeoff Company",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Starts $9 per Hour: Our experienced takeoff specialists deliver accurate results at a competitive rate.",
+      "statement": "An outsourced take-off firm prices take-off from $9 per hour.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [
+        "ba8ca00b-c418-401f-80ba-d3e5872382b9"
+      ],
+      "company_name": "The Takeoff Company"
+    },
+    {
+      "ref": "ev-g17",
+      "url": "https://advanceestimating.com/",
+      "title": "Advance Estimating",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "100% Accurate Takeoffs Guaranteed @ just USD 12 per hour. … We offer our services to clients across the US, Canada, the UK, and Australia.",
+      "statement": "An outsourced estimating firm sells take-offs at USD 12/hour to clients in the US, Canada, UK and Australia, i.e. the export market, not Indian contractors.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [
+        "ba8ca00b-c418-401f-80ba-d3e5872382b9"
+      ],
+      "company_name": "Advance Estimating"
+    },
+    {
+      "ref": "ev-g18",
+      "url": "https://in.indeed.com/career/quantity-surveyor/salaries/Bengaluru--Karnataka",
+      "title": "Quantity surveyor salary in Bengaluru | Indeed",
+      "source_type": "job_posting",
+      "published_at": null,
+      "quote": "The average salary for a quantity surveyor is ₹38,250 per month in Bengaluru, Karnataka. 6 salaries reported, updated at 17 November 2025",
+      "statement": "Indeed puts the average Bengaluru QS salary at ₹38,250/month, but from only 6 salaries.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "2a96b61b-743b-4e70-bb04-87da55fe9f0f",
+        "ba8ca00b-c418-401f-80ba-d3e5872382b9"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g19",
+      "url": "https://quickboq.in/pricing",
+      "title": "QuickBOQ Pro Pricing",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Pro is ₹499 per month (down from ₹999 as a launch price), or ₹3,000 per year. There is no setup or onboarding fee.",
+      "statement": "QuickBOQ, an Indian CPWD-DSR estimating tool, costs ₹499/month or ₹3,000/year.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "89ccedc7-6b18-4703-9d22-7b3fa5a8709f",
+        "ba8ca00b-c418-401f-80ba-d3e5872382b9"
+      ],
+      "company_name": "QuickBOQ"
+    },
+    {
+      "ref": "ev-g20",
+      "url": "https://quickboq.in/pricing",
+      "title": "QuickBOQ Pro Pricing",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Pro exports BOQs, abstracts of cost and measurement sheets in submit-ready Excel and PDF formats built around CPWD conventions.",
+      "statement": "QuickBOQ exports BOQs, abstracts and measurement sheets in CPWD conventions.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "89ccedc7-6b18-4703-9d22-7b3fa5a8709f"
+      ],
+      "company_name": "QuickBOQ"
+    },
+    {
+      "ref": "ev-g21",
+      "url": "https://costimator.in/pricing/",
+      "title": "Pricing | Costimator",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "₹14,999 /year … + 18% GST … ₹24,999 /year",
+      "statement": "Costimator, an Indian DSR estimating tool, prices Pro at ₹14,999/year and Max at ₹24,999/year plus 18% GST.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "89ccedc7-6b18-4703-9d22-7b3fa5a8709f",
+        "ba8ca00b-c418-401f-80ba-d3e5872382b9"
+      ],
+      "company_name": "Costimator"
+    },
+    {
+      "ref": "ev-g22",
+      "url": "https://sitesetu.app/blog/best-ai-construction-software-india",
+      "title": "Best AI Construction Software in India (2026) | SiteSetu",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Costimator — best CPWD/DSR rate engine when you already have quantities",
+      "statement": "A competitor's review describes Costimator as a rate engine for users who already have quantities, i.e. no drawing take-off.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "89ccedc7-6b18-4703-9d22-7b3fa5a8709f"
+      ],
+      "company_name": "Costimator"
+    },
+    {
+      "ref": "ev-g23",
+      "url": "https://sitesetu.app/blog/best-ai-construction-software-india",
+      "title": "Best AI Construction Software in India (2026) | SiteSetu",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "no notion of DSR rates or IS 1200 deduction rules — you would rebuild the BOQ in Indian format after export.",
+      "statement": "An Indian vendor's review says Togal.AI has no notion of DSR rates or IS 1200 deductions, so the BOQ has to be rebuilt in Indian format.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "89ccedc7-6b18-4703-9d22-7b3fa5a8709f"
+      ],
+      "company_name": "Togal.AI"
+    },
+    {
+      "ref": "ev-g24",
+      "url": "https://civilos.in/",
+      "title": "CivilOS — All Civil Engineering Solutions at One Place",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Quantity Survey & BOQ — AI quantity takeoff from drawings, IS-code BOQ and estimation with CPWD / State PWD schedules of rates.",
+      "statement": "CivilOS advertises AI quantity take-off from drawings with IS-code BOQs priced against CPWD/State PWD schedules.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "89ccedc7-6b18-4703-9d22-7b3fa5a8709f"
+      ],
+      "company_name": "CivilOS"
+    },
+    {
+      "ref": "ev-g25",
+      "url": "https://civilos.in/",
+      "title": "CivilOS — All Civil Engineering Solutions at One Place",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "puts a complete civil-engineering toolkit in your browser, free",
+      "statement": "CivilOS says its toolkit is free in the browser.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "89ccedc7-6b18-4703-9d22-7b3fa5a8709f",
+        "ba8ca00b-c418-401f-80ba-d3e5872382b9"
+      ],
+      "company_name": "CivilOS"
+    },
+    {
+      "ref": "ev-g26",
+      "url": "https://designdrafter.com/contractors-solution/",
+      "title": "AI BOQ & Quantity Takeoff Software for EPC Contractors in India | DesignDrafter",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "DWG, PDF, Revit or IFC files in, an Excel BOQ by floor and discipline out. Apply your markups, check each line, then price.",
+      "statement": "DesignDrafter sells AI drawing-to-BOQ for Indian EPC contractors: DWG/PDF/Revit/IFC in, Excel BOQ out.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "89ccedc7-6b18-4703-9d22-7b3fa5a8709f"
+      ],
+      "company_name": "DesignDrafter"
+    },
+    {
+      "ref": "ev-g27",
+      "url": "https://designdrafter.com/contractors-solution/",
+      "title": "AI BOQ & Quantity Takeoff Software for EPC Contractors in India | DesignDrafter",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Upload the tender set and get a discipline-wise BOQ to price before the bid closes. Corrigendum changed the drawings? Re-run instead of re-measuring.",
+      "statement": "DesignDrafter pitches the same tender-set-to-BOQ and corrigendum re-run use case as TakeOff.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "89ccedc7-6b18-4703-9d22-7b3fa5a8709f"
+      ],
+      "company_name": "DesignDrafter"
+    },
+    {
+      "ref": "ev-g28",
+      "url": "https://www.moonproduct.tech/boqos/",
+      "title": "Boqos — BOQ, procurement and billing software for interior fit-out firms",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Upload your client's BOQ as Excel or PDF and Boqos reads it into estimate lines for you to review. … Building a BOQ from drawings is coming soon.",
+      "statement": "Boqos, built for Indian interior fit-out firms, starts from the client's BOQ rather than drawings; drawing-to-BOQ is only 'coming soon'.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "998587e1-1de2-4a77-b559-d5113795f2d9",
+        "89ccedc7-6b18-4703-9d22-7b3fa5a8709f"
+      ],
+      "company_name": "Boqos"
+    },
+    {
+      "ref": "ev-g29",
+      "url": "https://www.moonproduct.tech/boqos/",
+      "title": "Boqos — BOQ, procurement and billing software for interior fit-out firms",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Priced per firm, based on your team and projects. We'll quote after a short call.",
+      "statement": "Boqos does not publish prices; it quotes per firm.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [
+        "89ccedc7-6b18-4703-9d22-7b3fa5a8709f"
+      ],
+      "company_name": "Boqos"
+    },
+    {
+      "ref": "ev-g30",
+      "url": "https://www.urbanthekedaar.in/how-contractors-lose-money",
+      "title": "Urban Thekedaar | Construction Management Software India",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "AI-powered BOQ generation from drawings … Lite — ₹19,999/year (1 project, solo contractors) … Professional — ₹34,999/year (5 projects, growing firms)",
+      "statement": "Urban Thekedaar bundles AI BOQ generation from drawings into construction-management plans at ₹19,999–₹34,999 per year.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "89ccedc7-6b18-4703-9d22-7b3fa5a8709f",
+        "ba8ca00b-c418-401f-80ba-d3e5872382b9"
+      ],
+      "company_name": "Urban Thekedaar"
+    },
+    {
+      "ref": "ev-g31",
+      "url": "https://www.ibeam.ai/pricing",
+      "title": "Beam AI Pricing",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Do It Yourself - Construction plans Starts at $8K annual license per trade",
+      "statement": "Beam AI's self-serve plan starts at $8K per trade per year (Done-For-You from $25K).",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "89ccedc7-6b18-4703-9d22-7b3fa5a8709f",
+        "ba8ca00b-c418-401f-80ba-d3e5872382b9"
+      ],
+      "company_name": "Beam AI (Attentive.ai)"
+    },
+    {
+      "ref": "ev-g32",
+      "url": "https://settervc.com/company/attentive-ai",
+      "title": "Attentive.ai | SetterVC",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "the company serves 1,200+ customers across the US and Canada",
+      "statement": "Attentive.ai (Beam AI), though Indian-founded, serves 1,200+ customers in the US and Canada.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "89ccedc7-6b18-4703-9d22-7b3fa5a8709f"
+      ],
+      "company_name": "Beam AI (Attentive.ai)"
+    },
+    {
+      "ref": "ev-g33",
+      "url": "https://bidindia.co.in/glossary/item-rate-contract",
+      "title": "Item Rate Contract | Bid India",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "An Item Rate Contract is the dominant works procurement contract type in India where a contractor quotes fixed unit rates (price per cubic metre, per running metre, per piece) against each item in the Bill of Quantities",
+      "statement": "Item-rate contracts, where the contractor prices a given BOQ, are the dominant works procurement type in India.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "998587e1-1de2-4a77-b559-d5113795f2d9"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g34",
+      "url": "https://www.wehouse.in/glossary/boq",
+      "title": "BOQ in Construction: Format, Units, Cost | WeHouse",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "It should not be written by the contractor who will price it, for the same reason you would not let one bidder set the rules for the others.",
+      "statement": "Indian practice guidance says the owner's QS or cost consultant prepares the BOQ, not the bidding contractor.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "998587e1-1de2-4a77-b559-d5113795f2d9"
+      ],
+      "company_name": "WeHouse"
+    },
+    {
+      "ref": "ev-g35",
+      "url": "https://www.wehouse.in/glossary/boq",
+      "title": "BOQ in Construction: Format, Units, Cost | WeHouse",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Can you skip it? You can, and many small residential projects do, by awarding work on a lump sum rate per square foot.",
+      "statement": "Many small residential projects skip the BOQ and award on a lump-sum per-sq-ft rate.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "998587e1-1de2-4a77-b559-d5113795f2d9"
+      ],
+      "company_name": "WeHouse"
+    },
+    {
+      "ref": "ev-g36",
+      "url": "https://home-run.co/guides/house-construction-cost-in-bangalore",
+      "title": "House Construction Cost in Bangalore 2026 | HomeRun",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Those figures come from package rates that Bengaluru builders published or updated between September and October 2026.",
+      "statement": "Bengaluru house builders publish per-sq-ft package rates (₹1,800–3,000/sq ft), the market's quoting norm.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "998587e1-1de2-4a77-b559-d5113795f2d9"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g37",
+      "url": "https://www.buildahome.in/turnkey-house-construction-company-bangalore",
+      "title": "buildAhome | Turnkey House Construction Company in Bangalore",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "house construction packages in Bengaluru, starting from Rs. 1680/* Sq Ft to Rs. 2999/* Sq Ft based on design, materials, and client requirements.",
+      "statement": "A large Bengaluru turnkey builder sells fixed per-sq-ft packages (Rs 1,680–2,999/sq ft).",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "998587e1-1de2-4a77-b559-d5113795f2d9"
+      ],
+      "company_name": "buildAhome"
+    },
+    {
+      "ref": "ev-g38",
+      "url": "https://sevantayrealty.in/guides/office-fitout-cost-bengaluru/",
+      "title": "Office Fit-out Cost in Bengaluru — 2026 Per Sq Ft Guide",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Fit-out budgeting in Bengaluru is quoted per square foot of carpet area",
+      "statement": "Bengaluru office fit-out budgets are quoted per sq ft of carpet area.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "998587e1-1de2-4a77-b559-d5113795f2d9"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g39",
+      "url": "https://goldenhomesconstructions.com/blog/house-construction-cost-in-bangalore/",
+      "title": "House Construction Cost in Bangalore 2026 | Golden Homes Constructions",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "The final figure is fixed only after we study your plot, finalise the design and prepare a bill of quantities.",
+      "statement": "At least one Bengaluru builder fixes its final price only after preparing a BOQ itself, so some contractors do their own take-off.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "998587e1-1de2-4a77-b559-d5113795f2d9"
+      ],
+      "company_name": "Golden Homes Constructions"
+    },
+    {
+      "ref": "ev-g40",
+      "url": "https://ppmconsultants.in/services/cost-management",
+      "title": "Cost & Quantity Surveying, Bengaluru & India | PPMC",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Convert engineering drawings into rigorous, itemized Bills of Quantities based on standard measurement codes (IS 1200), establishing transparent cost baselines.",
+      "statement": "A Bengaluru owner-side cost consultancy turns drawings into IS 1200 BOQs for clients before tender.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "998587e1-1de2-4a77-b559-d5113795f2d9"
+      ],
+      "company_name": "PPMC"
+    },
+    {
+      "ref": "ev-g41",
+      "url": "https://ppmconsultants.in/services/cost-management",
+      "title": "Cost & Quantity Surveying, Bengaluru & India | PPMC",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Headquartered in Bengaluru, PPMC operates across India.",
+      "statement": "PPMC is headquartered in Bengaluru.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "PPMC"
+    },
+    {
+      "ref": "ev-g42",
+      "url": "https://www.rib-software.com/en/case-studies/afcons-infrastructure-ltd",
+      "title": "Afcons Infrastructure Limited | RIB Candy Case Study",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "the BOQ comes in excel format and Candy has the facility to directly upload the excel format into the system.",
+      "statement": "For a large Indian infrastructure contractor, the tender BOQ arrives from the client in Excel and is imported.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "998587e1-1de2-4a77-b559-d5113795f2d9"
+      ],
+      "company_name": "Afcons Infrastructure"
+    },
+    {
+      "ref": "ev-g43",
+      "url": "https://sitesetu.app/blog/ai-in-construction-industry-india",
+      "title": "AI in Construction Industry in India (2026) | SiteSetu",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "CPWD-pattern rules require named engineers to check-measure and certify quantities; an AI output is not a certified measurement.",
+      "statement": "On CPWD-pattern work, named engineers must check-measure and certify quantities; AI output cannot be the certified measurement.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "96e69b9b-7c35-452b-8e0d-b7be0551461f"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g44",
+      "url": "https://sitesetu.app/blog/ai-in-construction-industry-india",
+      "title": "AI in Construction Industry in India (2026) | SiteSetu",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Peer-reviewed benchmarks show LLMs scoring around 87% on text-based construction questions but only about 42% on image-based ones",
+      "statement": "Cited benchmarks put LLMs at about 42% on image-based construction questions versus 87% on text ones, which argues against the premise that models already read drawings well.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "96e69b9b-7c35-452b-8e0d-b7be0551461f"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g45",
+      "url": "https://sitesetu.app/blog/ai-in-construction-industry-india",
+      "title": "AI in Construction Industry in India (2026) | SiteSetu",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Here is the honest gap: no India-construction-specific AI adoption survey exists.",
+      "statement": "No India-specific survey of AI adoption in construction exists.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "89ccedc7-6b18-4703-9d22-7b3fa5a8709f"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g46",
+      "url": "https://onsiteteams.com/ai-in-construction-estimating/",
+      "title": "AI in Construction Estimating | Onsite",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Reinforcement, MEP, and complex 3D measurements usually still need manual takeoff.",
+      "statement": "An Indian construction-software vendor says reinforcement, MEP and complex 3D measurement still need manual take-off, and steel by bar diameter is in TakeOff's scope.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "96e69b9b-7c35-452b-8e0d-b7be0551461f"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g47",
+      "url": "https://onsiteteams.com/ai-in-construction-estimating/",
+      "title": "AI in Construction Estimating | Onsite",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "The AI-generated draft is faster to review than preparing a BOQ from scratch, but it is a draft, not a finished document.",
+      "statement": "AI BOQ output is treated as a draft that needs estimator review, though reviewing is faster than starting from scratch.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "96e69b9b-7c35-452b-8e0d-b7be0551461f"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g48",
+      "url": "https://quotr.ai/blog/rebar-estimating-and-takeoff-software/",
+      "title": "Top 7 Rebar Estimating & Takeoff Software in 2026 | Quotr",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Bends, hooks, and lap splices add length and fabrication cost that never shows up in a plain linear measurement, and standard lap lengths shift with bar diameter, concrete strength, and zone.",
+      "statement": "Rebar quantities need bends, hooks and laps that vary by diameter, concrete and zone, a known accuracy gap for generic take-off tools.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "96e69b9b-7c35-452b-8e0d-b7be0551461f"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g49",
+      "url": "https://www.trueqty.com/blog/take-off-from-difficult-drawings",
+      "title": "Take-off From Scanned, Flattened and No-Legend Drawings | TrueQty",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "A scan is a photograph of a drawing. Nothing in it is machine-readable unless it is put through text recognition, and recognition on small rotated drawing text is unreliable.",
+      "statement": "Scanned drawings are not machine-readable without OCR, which is unreliable on small rotated drawing text.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "96e69b9b-7c35-452b-8e0d-b7be0551461f"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g50",
+      "url": "https://blog.cqra.com/boq-manipulation-in-construction/",
+      "title": "BOQ Manipulation in Construction | CQRA",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Poor BOQ drafting creates 15–20% in variation claim exposure on an average project.",
+      "statement": "An Indian quantity-audit firm says poor BOQ drafting creates 15–20% variation-claim exposure on an average project (no method given).",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "96e69b9b-7c35-452b-8e0d-b7be0551461f"
+      ],
+      "company_name": "CQRA"
+    },
+    {
+      "ref": "ev-g51",
+      "url": "https://ginaengineering.com/careers/engineer-tenders-contracts/",
+      "title": "Engineer-Tenders & Contracts | Gina Engineering",
+      "source_type": "job_posting",
+      "published_at": null,
+      "quote": "Deriving the item rates for tender submission. … Good knowledge of MSP, AutoCAD, Power Point, MS excel and MS word",
+      "statement": "A Bengaluru civil contractor's tender-engineer role centres on deriving item rates for tenders, using AutoCAD and Excel.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "25aa92c6-0d3d-4f2f-aa24-e58354465866",
+        "998587e1-1de2-4a77-b559-d5113795f2d9"
+      ],
+      "company_name": "Gina Engineering Company"
+    },
+    {
+      "ref": "ev-g52",
+      "url": "https://www.shine.com/jobs/mep-civil-quantity-surveyor-immediate-joiner-bengaluru/johns-systems/19704338",
+      "title": "MEP, Civil Quantity Surveyor (Bengaluru) | Shine",
+      "source_type": "job_posting",
+      "published_at": null,
+      "quote": "Prepare detailed BOQs (Bill of Quantities) and quantity take-offs from construction drawings as per international standards. … Prepare Bar Bending Schedules (BBS) for Civil works.",
+      "statement": "A Bengaluru QS posting asks for take-offs, BOQs and BBS from drawings (skills: AutoCAD, Excel), to international standards.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "25aa92c6-0d3d-4f2f-aa24-e58354465866"
+      ],
+      "company_name": "Johns Systems"
+    },
+    {
+      "ref": "ev-g53",
+      "url": "https://ginaengineering.com/",
+      "title": "Gina Engineering Company",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Gina Engineering Company is a Private Limited Firm executing all types of civil engineering works in and around Bangalore, comprising Industrial, Commercial, Institutional, Hospitality, and Residential Complexes.",
+      "statement": "Gina Engineering is a Bangalore civil contractor across industrial, commercial, institutional and residential work.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Gina Engineering Company"
+    },
+    {
+      "ref": "ev-g54",
+      "url": "https://www.mfarconstructions.com/",
+      "title": "MFAR Constructions",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "with its Corporate Office at Bangalore … MFAR Constructions undertakes diverse construction contracts which includes IT parks, malls, commercial, institutional, industrial infra & high rise residential projects.",
+      "statement": "MFAR Constructions is a Bangalore-headquartered contractor for IT parks, malls, commercial and high-rise projects.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "MFAR Constructions"
+    },
+    {
+      "ref": "ev-g55",
+      "url": "https://ciconengineers.in/",
+      "title": "CICON Engineers",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Capable and competent in delivering complete package of Civil, fabrication and MEP services.",
+      "statement": "CICON Engineers delivers civil, fabrication and MEP packages.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "CICON Engineers"
+    },
+    {
+      "ref": "ev-g56",
+      "url": "https://ciconengineers.in/",
+      "title": "CICON Engineers",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Kanakpura Road, Bengaluru - 560 082, India.",
+      "statement": "CICON Engineers is based on Kanakapura Road, Bengaluru.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "CICON Engineers"
+    },
+    {
+      "ref": "ev-g57",
+      "url": "https://in.indeed.com/career/quantity-surveyor/salaries/Bengaluru--Karnataka",
+      "title": "Quantity surveyor salary in Bengaluru | Indeed",
+      "source_type": "job_posting",
+      "published_at": null,
+      "quote": "some of the top-paying companies for Quantity Surveyor in Bengaluru, Karnataka include Woodkraft India",
+      "statement": "Woodkraft hires quantity surveyors in Bengaluru per Indeed salary data.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "2a96b61b-743b-4e70-bb04-87da55fe9f0f"
+      ],
+      "company_name": "Woodkraft"
+    },
+    {
+      "ref": "ev-g58",
+      "url": "https://www.regalconstruction.co.in/",
+      "title": "Regal Construction",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "REGAL Construction is a Bengaluru-based company specializing in government and civil contracting.",
+      "statement": "Regal Construction is a Bengaluru government and civil contractor.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Regal Construction"
+    },
+    {
+      "ref": "ev-g59",
+      "url": "https://www.woodkraft.com/about/",
+      "title": "About | Woodkraft",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Established in Bengaluru in 1982, Woodkraft has evolved from specialist interior execution into an engineering-led DEPCTC company delivering complex infrastructure across India.",
+      "statement": "Woodkraft is a Bengaluru interior-execution firm grown into a design-engineer-procure-construct contractor.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Woodkraft"
+    },
+    {
+      "ref": "ev-g60",
+      "url": "https://icipl.org.in/",
+      "title": "ICIPL – Commercial Interior Fit-Out & Design Build",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Office interior fit-outs, design and build, and general contracting.",
+      "statement": "ICIPL does office interior fit-outs, design-and-build and general contracting.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Ingenious Contractors India"
+    },
+    {
+      "ref": "ev-g61",
+      "url": "https://icipl.org.in/",
+      "title": "ICIPL – Commercial Interior Fit-Out & Design Build",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "In-house design, MEP and QS, coordinated by one accountable project lead.",
+      "statement": "ICIPL keeps QS in-house, so it measures and prices work itself.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "25aa92c6-0d3d-4f2f-aa24-e58354465866"
+      ],
+      "company_name": "Ingenious Contractors India"
+    },
+    {
+      "ref": "ev-g62",
+      "url": "https://icipl.org.in/",
+      "title": "ICIPL – Commercial Interior Fit-Out & Design Build",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Jayanagar 4th 'T' Block, Bengaluru – 560 041, India.",
+      "statement": "ICIPL's registered office is in Jayanagar, Bengaluru.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Ingenious Contractors India"
+    },
+    {
+      "ref": "ev-g63",
+      "url": "https://crlinterior.com/",
+      "title": "CRL Interior",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Full end-to-end solution containing turnkey contracting, project management services, conceptualization, design, theme, material selection, drawings, renderings, and execution.",
+      "statement": "CRL Interior offers turnkey design-and-build interior contracting.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "CRL Interior"
+    },
+    {
+      "ref": "ev-g64",
+      "url": "https://crlinterior.com/",
+      "title": "CRL Interior",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "we are known as among the best interior designer in Bangalore.",
+      "statement": "CRL Interior is Bangalore-based.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "CRL Interior"
+    },
+    {
+      "ref": "ev-g65",
+      "url": "https://www.potentialpmc.com/Services/QuantitySurveyingCostConsultancy",
+      "title": "Quantity Surveying & Cost Consultancy | Potential Project Managers",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "We offer professional quantity surveying & cost consultancy practice as a separate service to clients requiring quantity surveying, estimation, cost management, cost control",
+      "statement": "Potential Project Managers sells quantity surveying and estimation as a separate service.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Potential Project Managers"
+    },
+    {
+      "ref": "ev-g66",
+      "url": "https://www.potentialpmc.com/Services/QuantitySurveyingCostConsultancy",
+      "title": "Quantity Surveying & Cost Consultancy | Potential Project Managers",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "3rd Phase J P Nagar, Bengaluru - 560 078, INDIA",
+      "statement": "Potential Project Managers is in J P Nagar, Bengaluru.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Potential Project Managers"
+    },
+    {
+      "ref": "ev-g67",
+      "url": "https://www.potentialpmc.com/Services/QuantitySurveyingCostConsultancy",
+      "title": "Quantity Surveying & Cost Consultancy | Potential Project Managers",
+      "source_type": "job_posting",
+      "published_at": null,
+      "quote": "Jr. QS Opening(s) : 2 Place : Bengaluru",
+      "statement": "Potential Project Managers is hiring two junior QS in Bengaluru.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "2a96b61b-743b-4e70-bb04-87da55fe9f0f"
+      ],
+      "company_name": "Potential Project Managers"
+    }
+  ],
+  "unknown_findings": [
+    {
+      "unknown_id": "02a8165b-d9b4-4575-a9a8-6769f4ba1a91",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "Indian BOQ vendors put a manual take-off and BOQ at 2–4 days for a house and 1–2 weeks for a mid-size commercial building.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g01",
+            "ev-g02"
+          ]
+        },
+        {
+          "statement": "An AI estimating vendor says take-off is 60–70% of estimating time; this is a vendor claim.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g03"
+          ]
+        },
+        {
+          "statement": "Tender windows run 14–28 days and drawings or BOQs often change a few days before the deadline, forcing re-measurement.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g07",
+            "ev-g08",
+            "ev-g06"
+          ]
+        },
+        {
+          "statement": "No independent time-and-motion data on Indian estimators was found.",
+          "kind": "assumption",
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "unknown_id": "547e2f40-5835-4e45-b655-e768fc9003ef",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "Only vendor claims say firms leave tenders unbid for lack of estimating capacity (50–60% for Indian MEP firms per one AI vendor).",
+          "kind": "inference",
+          "evidence_ids": [
+            "ev-g05",
+            "ev-g09"
+          ]
+        },
+        {
+          "statement": "No independent survey or contractor statement backs these figures.",
+          "kind": "assumption",
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "unknown_id": "998587e1-1de2-4a77-b559-d5113795f2d9",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "Item-rate contracts, where the contractor prices a client BOQ, are the dominant public works procurement type in India.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g33"
+          ]
+        },
+        {
+          "statement": "Indian practice guidance and Bengaluru owner-side consultancies place BOQ preparation with the owner's QS, not the bidder.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g34",
+            "ev-g40"
+          ]
+        },
+        {
+          "statement": "Small residential and office fit-out work in Bengaluru is commonly quoted per sq ft with no BOQ.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g35",
+            "ev-g36",
+            "ev-g37",
+            "ev-g38"
+          ]
+        },
+        {
+          "statement": "Some Bengaluru builders and interior firms still prepare BOQs themselves.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g39",
+            "ev-g61"
+          ]
+        },
+        {
+          "statement": "No figure for the share of private Bengaluru bids that arrive with a client BOQ was found.",
+          "kind": "assumption",
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "unknown_id": "ba8ca00b-c418-401f-80ba-d3e5872382b9",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "Per-sq-ft BOQ services in India charge ₹1.50–₹10 per sq ft, and QS guidance quotes Rs 5–15 per sq ft.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g10",
+            "ev-g13",
+            "ev-g14"
+          ]
+        },
+        {
+          "statement": "Per-project engineer-made BOQs cost from ₹2,500 for a house to ₹50,000 for a full high-rise BOQ, in under 48 hours.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g11",
+            "ev-g12"
+          ]
+        },
+        {
+          "statement": "Indian estimating and AI-BOQ subscriptions cost ₹3,000–₹34,999 a year, and CivilOS says its toolkit is free.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g19",
+            "ev-g21",
+            "ev-g30",
+            "ev-g25"
+          ]
+        },
+        {
+          "statement": "No contractor has stated whether they would pay per project or per month for software.",
+          "kind": "assumption",
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "unknown_id": "96e69b9b-7c35-452b-8e0d-b7be0551461f",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "On CPWD-pattern work, named engineers must check-measure and certify, so AI output can only be a reviewed draft.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g43",
+            "ev-g47"
+          ]
+        },
+        {
+          "statement": "Reinforcement and MEP still usually need manual take-off, and rebar needs diameter-specific laps, hooks and bends.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g46",
+            "ev-g48"
+          ]
+        },
+        {
+          "statement": "Cited benchmarks put LLMs at about 42% on image-based construction questions, and scanned drawings defeat text extraction.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g44",
+            "ev-g49"
+          ]
+        }
+      ]
+    },
+    {
+      "unknown_id": "89ccedc7-6b18-4703-9d22-7b3fa5a8709f",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "At least four India-built tools already claim AI drawing-to-BOQ: CivilOS, DesignDrafter, Urban Thekedaar and Aginera (MEP).",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g24",
+            "ev-g26",
+            "ev-g30",
+            "ev-g03"
+          ]
+        },
+        {
+          "statement": "Indian DSR rate engines (QuickBOQ, Costimator) cost ₹3,000–₹29,499 a year but need quantities typed in.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g19",
+            "ev-g21",
+            "ev-g22"
+          ]
+        },
+        {
+          "statement": "Global tools lack DSR/IS 1200 support, and Beam AI sells mainly to US/Canada at $8K+ per trade a year.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g23",
+            "ev-g31",
+            "ev-g32"
+          ]
+        },
+        {
+          "statement": "No India-specific survey of AI take-off adoption exists.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g45"
+          ]
+        }
+      ]
+    }
+  ],
+  "hypothesis_update": null,
+  "new_unknowns": [],
+  "competitors": [
+    {
+      "ref": "comp-g01",
+      "name": "QuickBOQ",
+      "url": "https://quickboq.in",
+      "kind": "indirect",
+      "description": "Indian CPWD-DSR estimating and BOQ tool; quantities are entered, not measured from drawings.",
+      "pricing_note": "Pro ₹499/month or ₹3,000/year (pricing page).",
+      "evidence_refs": [
+        "ev-g19",
+        "ev-g20"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-g02",
+      "name": "Costimator",
+      "url": "https://costimator.in",
+      "kind": "indirect",
+      "description": "Indian DSR rate-analysis and estimating tool for users who already have quantities.",
+      "pricing_note": "Pro ₹14,999/year, Max ₹24,999/year, + 18% GST (pricing page).",
+      "evidence_refs": [
+        "ev-g21",
+        "ev-g22"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-g03",
+      "name": "CivilOS",
+      "url": "https://civilos.in",
+      "kind": "direct",
+      "description": "Browser civil-engineering suite advertising AI quantity take-off from drawings and IS-code BOQs with CPWD/State PWD rates.",
+      "pricing_note": "Homepage says the toolkit is free.",
+      "evidence_refs": [
+        "ev-g24",
+        "ev-g25"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-g04",
+      "name": "DesignDrafter",
+      "url": "https://designdrafter.com",
+      "kind": "direct",
+      "description": "AI drawing-to-BOQ (DWG/PDF/Revit/IFC to Excel BOQ) for Indian EPC and MEP contractors, with corrigendum re-runs.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-g26",
+        "ev-g27"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-g05",
+      "name": "Boqos",
+      "url": "https://www.moonproduct.tech",
+      "kind": "indirect",
+      "description": "BOQ-to-billing software for Indian interior fit-out firms; AI reads the client's BOQ; drawing-to-BOQ 'coming soon'.",
+      "pricing_note": "Priced per firm after a call (no public price).",
+      "evidence_refs": [
+        "ev-g28",
+        "ev-g29"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-g06",
+      "name": "Urban Thekedaar",
+      "url": "https://www.urbanthekedaar.in",
+      "kind": "indirect",
+      "description": "Indian construction-management app that includes AI BOQ generation from drawings.",
+      "pricing_note": "Lite ₹19,999/year (1 project), Professional ₹34,999/year (5 projects).",
+      "evidence_refs": [
+        "ev-g30"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-g07",
+      "name": "Aginera",
+      "url": "https://aginera.ai",
+      "kind": "direct",
+      "description": "AI MEP take-off and estimation pitched at Indian contractors.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-g03",
+        "ev-g05"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-g08",
+      "name": "FacadeSketch BOQ service",
+      "url": "https://facadesketch.in",
+      "kind": "service",
+      "description": "Indian per-sq-ft BOQ preparation service.",
+      "pricing_note": "Basic civil BOQ ₹1.50/sq ft, min ₹1,999.",
+      "evidence_refs": [
+        "ev-g10"
+      ],
+      "sentiment": []
+    }
+  ],
+  "current_solutions": [
+    {
+      "statement": "Engineer-made BOQs are bought per project or per sq ft for ₹1.50–₹10 per sq ft or ₹2,500–₹50,000 per project.",
+      "kind": "fact",
+      "evidence_ids": [
+        "ev-g10",
+        "ev-g11",
+        "ev-g12",
+        "ev-g14"
+      ]
+    },
+    {
+      "statement": "Indian AI drawing-to-BOQ and DSR tools already sell at ₹0–₹35,000 a year.",
+      "kind": "fact",
+      "evidence_ids": [
+        "ev-g19",
+        "ev-g21",
+        "ev-g25",
+        "ev-g30"
+      ]
+    },
+    {
+      "statement": "Much public and owner-led work arrives with a client BOQ, and small residential and fit-out jobs are priced per sq ft.",
+      "kind": "fact",
+      "evidence_ids": [
+        "ev-g33",
+        "ev-g34",
+        "ev-g35",
+        "ev-g38"
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "ref": "co-g01",
+      "name": "Gina Engineering Company",
+      "website": "https://ginaengineering.com",
+      "icp_id": null,
+      "location": "Bengaluru, Karnataka",
+      "industry": "Civil contracting",
+      "description": "Bangalore civil contractor whose tender engineers price tenders in AutoCAD and Excel.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-g53"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-g53",
+        "ev-g51"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Bangalore civil contractor across commercial and residential work.",
+          "evidence_refs": [
+            "ev-g53"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence of the estimating software it uses.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 3,
+          "rationale": "Its tender-engineer role derives item rates with AutoCAD/Excel, though this suggests it mostly prices given BOQs.",
+          "evidence_refs": [
+            "ev-g51"
+          ]
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-g02",
+      "name": "MFAR Constructions",
+      "website": "https://www.mfarconstructions.com",
+      "icp_id": null,
+      "location": "Bengaluru, Karnataka",
+      "industry": "Civil / general contracting",
+      "description": "Bangalore-headquartered contractor for commercial and high-rise projects; probably larger than the ICP band.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-g54"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-g54"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Bangalore contractor; size likely above the 20–150 band (not stated).",
+          "evidence_refs": [
+            "ev-g54"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence of the estimating software it uses.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No problem-specific signal found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-g03",
+      "name": "CICON Engineers",
+      "website": "https://ciconengineers.in",
+      "icp_id": null,
+      "location": "Bengaluru, Karnataka",
+      "industry": "Civil, fabrication and MEP contracting",
+      "description": "Bengaluru civil/MEP contractor bidding on building packages.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-g56"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-g55",
+        "ev-g56"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Bengaluru contractor delivering civil and MEP packages.",
+          "evidence_refs": [
+            "ev-g55",
+            "ev-g56"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence of the estimating software it uses.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No problem-specific signal found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-g04",
+      "name": "Regal Construction",
+      "website": "https://www.regalconstruction.co.in",
+      "icp_id": null,
+      "location": "Bengaluru, Karnataka",
+      "industry": "Government and civil contracting",
+      "description": "Bengaluru government-works contractor; likely prices client BOQs on item-rate tenders.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-g58"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-g58"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 2,
+          "rationale": "Government works usually come with a client BOQ, which weakens the fit.",
+          "evidence_refs": [
+            "ev-g58",
+            "ev-g33"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence of the estimating software it uses.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No problem-specific signal found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-g05",
+      "name": "Woodkraft",
+      "website": "https://www.woodkraft.com",
+      "icp_id": null,
+      "location": "Bengaluru, Karnataka",
+      "industry": "Interior execution / DEPCTC contracting",
+      "description": "Bengaluru interior-turned-engineering contractor that employs quantity surveyors.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-g59"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-g59",
+        "ev-g57"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Bengaluru interiors and engineering contractor; likely larger than the ICP band.",
+          "evidence_refs": [
+            "ev-g59"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence of the estimating software it uses.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 3,
+          "rationale": "Indeed salary data lists it as a Bengaluru QS employer.",
+          "evidence_refs": [
+            "ev-g57"
+          ]
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-g06",
+      "name": "Ingenious Contractors India (ICIPL)",
+      "website": "https://icipl.org.in",
+      "icp_id": null,
+      "location": "Bengaluru, Karnataka",
+      "industry": "Commercial interior fit-out and general contracting",
+      "description": "Bengaluru office fit-out and design-build firm with in-house QS.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-g62"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-g60",
+        "ev-g61",
+        "ev-g62"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Bengaluru commercial fit-out and design-build contractor, the secondary ICP.",
+          "evidence_refs": [
+            "ev-g60",
+            "ev-g62"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence of the estimating software it uses.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 3,
+          "rationale": "Keeps QS in-house, so it does its own measurement.",
+          "evidence_refs": [
+            "ev-g61"
+          ]
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-g07",
+      "name": "CRL Interior",
+      "website": "https://crlinterior.com",
+      "icp_id": null,
+      "location": "Bengaluru, Karnataka",
+      "industry": "Interior design-build",
+      "description": "Bangalore turnkey interior design-and-build firm.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-g64"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-g63",
+        "ev-g64"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Bangalore turnkey interior contractor.",
+          "evidence_refs": [
+            "ev-g63",
+            "ev-g64"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence of the estimating software it uses.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No problem-specific signal found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-g08",
+      "name": "PPMC",
+      "website": "https://ppmconsultants.in",
+      "icp_id": null,
+      "location": "Bengaluru, Karnataka",
+      "industry": "Cost consultancy / quantity surveying",
+      "description": "Bengaluru owner-side QS consultancy that turns drawings into IS 1200 BOQs, the party that actually does the take-off on many tenders.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-g41"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-g40",
+        "ev-g41"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "QS consultancy ICP; prepares IS 1200 BOQs from drawings.",
+          "evidence_refs": [
+            "ev-g40",
+            "ev-g41"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence of the estimating software it uses.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 3,
+          "rationale": "Its core service is drawing-to-BOQ measurement.",
+          "evidence_refs": [
+            "ev-g40"
+          ]
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-g09",
+      "name": "Potential Project Managers",
+      "website": "https://www.potentialpmc.com",
+      "icp_id": null,
+      "location": "Bengaluru, Karnataka",
+      "industry": "Quantity surveying and PMC",
+      "description": "Bengaluru QS and cost consultancy hiring junior QS.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-g66"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-g65",
+        "ev-g66",
+        "ev-g67"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "QS consultancy ICP in Bengaluru.",
+          "evidence_refs": [
+            "ev-g65",
+            "ev-g66"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence of the estimating software it uses.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 3,
+          "rationale": "Hiring two junior QS in Bengaluru shows measurement workload.",
+          "evidence_refs": [
+            "ev-g67"
+          ]
+        }
+      },
+      "contacts": []
+    }
+  ]
+}
