@@ -1,0 +1,3180 @@
+{
+  "meta": {
+    "schema_version": "1.2",
+    "method_version": "3",
+    "idea_id": "89fcfc10-556f-47f5-b4cf-dbda8ad145c1",
+    "researcher": "claude-code",
+    "started_at": "2026-12-05T09:00:00+05:30",
+    "finished_at": "2026-12-05T13:00:00+05:30",
+    "queries": [
+      "e-rickshaw battery replacement cost lithium India fleet",
+      "NBFC electric three-wheeler loan interest rate residual value uncertainty battery",
+      "used electric vehicle resale value India battery health concern",
+      "battery analytics state of health India startup fleet SaaS e-3W",
+      "LOHUM Stride Green put option battery residual value EV financing",
+      "Battery Smart battery health monitoring IoT swapping state of health second life",
+      "India battery pack aadhaar number BPAN battery passport draft guidelines state of health",
+      "EV fleet operators India OEM BMS data access closed proprietary telematics interoperability",
+      "Mahindra Treo battery warranty 5 years 1.5 lakh km lithium",
+      "LFP battery degradation slow cycle life 3000 cycles commercial three-wheeler India lasts vehicle life (contradiction)",
+      "Battery Smart swapping network battery analytics data platform health every battery tracked (contradiction: swap networks already do it)",
+      "Intellicar EV battery analytics fleet India telematics BMS integration",
+      "e-rickshaw loan interest rate 20% 30% NBFC drivers high cost financing India",
+      "Mahindra NEMO telematics free battery health Treo fleet app OEM connected platform (contradiction: OEM dashboards)",
+      "electric scooter rental fleet India battery degradation range loss problem Yulu Zypp battery replacement",
+      "Battery Intelligence: The Missing Layer in India's EV Growth Story",
+      "Fawkes Energy battery state of health financiers platform",
+      "electric three-wheeler fleet operator India leasing drive-to-own e-auto company",
+      "EV financing NBFC India electric three-wheeler two-wheeler loans list Revfin Vidyut Ecofy Turno",
+      "Vidyut battery financing commercial EV L5 funding news Bengaluru"
+    ],
+    "notes": "Focus: willingness to pay. RMI, IIM Bangalore, The Core, Business Standard, TWAICE and several lender sites block Preuve's fetcher and were not cited. No source gives what an Indian fleet or NBFC pays for SoH/residual-value analytics beyond one vendor's stated price list (iRasus). Several vendor-authored opinion pieces (Ursaa, BatteryPool, Fawkes panel) are cited and flagged as such in the report. Prospect sizes omitted where only press figures exist. Contacts deliberately empty."
+  },
+  "evidence": [
+    {
+      "ref": "ev-01",
+      "url": "https://www.downtoearth.org.in/amp/story/energy/derisking-ev-financing-starts-with-battery-needs-systemic-improvement-but-first-we-need-low-cost-financing",
+      "title": "Derisking EV financing starts with battery & needs systemic improvement (Down To Earth)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Typically, interest rates increase with increased uncertainty and risk associated with end-of-life value of the asset.",
+      "statement": "Lenders price uncertainty about an EV's end-of-life value into higher interest rates.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257",
+        "21da67ff-fdb9-4563-bb4b-796078be5ce7"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-02",
+      "url": "https://www.downtoearth.org.in/amp/story/energy/derisking-ev-financing-starts-with-battery-needs-systemic-improvement-but-first-we-need-low-cost-financing",
+      "title": "Derisking EV financing starts with battery & needs systemic improvement (Down To Earth)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Battery is the most expensive component in an EV, accounting for at least 40 per cent of its cost. Residual value of the EV is usually determined by the estimation of state of health (SoH) of its battery at the end of its lifetime.",
+      "statement": "The battery is at least 40% of EV cost and an EV's residual value is usually set by the battery's estimated SoH.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-03",
+      "url": "https://www.outlookbusiness.com/industry/decoding-the-hidden-credit-risk-in-indias-ev-transition",
+      "title": "Decoding the Hidden Credit Risk in India's EV Transition (Outlook Business)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Research on electric 2W and 3W in India found EV loan terms to be 5-14% costlier than comparable ICE vehicles. Financiers have also identified weak secondary markets and uncertain residual values as important risks.",
+      "statement": "Electric 2W/3W loan terms in India are 5-14% costlier than comparable ICE loans; financiers cite uncertain residual values as a key risk.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257",
+        "21da67ff-fdb9-4563-bb4b-796078be5ce7"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-04",
+      "url": "https://www.outlookbusiness.com/industry/decoding-the-hidden-credit-risk-in-indias-ev-transition",
+      "title": "Decoding the Hidden Credit Risk in India's EV Transition (Outlook Business)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "In 2021, NITI Aayog said banks had suffered losses when borrowers defaulted on earlier e-rickshaw loans because repossessed vehicles had low residual values.",
+      "statement": "Banks lost money on defaulted e-rickshaw loans because repossessed vehicles had low residual value.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "21da67ff-fdb9-4563-bb4b-796078be5ce7",
+        "c0766b23-8a7b-4264-839c-7a45fc930950"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-05",
+      "url": "https://www.outlookbusiness.com/industry/decoding-the-hidden-credit-risk-in-indias-ev-transition",
+      "title": "Decoding the Hidden Credit Risk in India's EV Transition (Outlook Business)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Yet organised operators generate data on mileage, charging, maintenance and battery performance. If standardised, these data could make commercial EVs easier to value than privately owned vehicles.",
+      "statement": "Organised fleets already generate battery and usage data that, if standardised, could make commercial EVs easier to value.",
+      "kind": "inference",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "02c03433-bfa0-4b6c-81f4-f9a4290cea06",
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-06",
+      "url": "https://www.outlookbusiness.com/industry/decoding-the-hidden-credit-risk-in-indias-ev-transition",
+      "title": "Decoding the Hidden Credit Risk in India's EV Transition (Outlook Business)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "LOHUM agreed to provide a put option on battery residual value, giving the financier greater certainty about end-of-life value.",
+      "statement": "A battery recycler (LOHUM) underwrites battery residual value for a financier via a put option: someone is already paying to de-risk residual value.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257",
+        "2340d880-a7fc-4d38-af43-e2d6b647464e"
+      ],
+      "company_name": "LOHUM"
+    },
+    {
+      "ref": "ev-07",
+      "url": "https://www.outlookbusiness.com/planet/sustainability/whats-stopping-banks-from-backing-evs-nbfc-financing-two-wheelers",
+      "title": "What's Stopping Banks from Backing EVs? (Outlook Business)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Finding resale value of the battery is also difficult in the absence of an established recycling market and lack of certifications to measure used battery health.",
+      "statement": "A rating-agency analyst says the lack of used-battery health certification makes battery resale value hard to find and hampers the EV resale market.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-08",
+      "url": "https://www.outlookbusiness.com/planet/sustainability/whats-stopping-banks-from-backing-evs-nbfc-financing-two-wheelers",
+      "title": "What's Stopping Banks from Backing EVs? (Outlook Business)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "EVs have a higher product risk as the technology is nascent and battery warranty conditions are evolving compared with ICE [internal combustion engine] vehicles.",
+      "statement": "SIDBI states EVs carry higher product risk, partly because battery warranty conditions are still evolving.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-09",
+      "url": "https://www.autocarpro.in/opinion-column/the-missing-link-in-indias-ev-transition-affordable-credit-for-small-mobility-entrepreneurs-136070",
+      "title": "The Missing Link in India's EV Transition: Affordable Credit for Small Mobility Entrepreneurs (Autocar Professional)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "A vehicle's resale value is closely linked to the condition and remaining life of its battery. The absence of a well-established used-EV market makes it difficult for lenders to determine the asset's recovery value in the event of default.",
+      "statement": "Lenders struggle to determine recovery value because resale value depends on battery condition and the used-EV market is immature.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-10",
+      "url": "https://www.autocarpro.in/opinion-column/the-missing-link-in-indias-ev-transition-affordable-credit-for-small-mobility-entrepreneurs-136070",
+      "title": "The Missing Link in India's EV Transition: Affordable Credit for Small Mobility Entrepreneurs (Autocar Professional)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Depending on the category, borrowers faced interest rates 1-9 percentage points higher, loan-to-value ratios 10-30% lower and repayment tenures shorter by six to 18 months.",
+      "statement": "EV borrowers face rates 1-9 points higher, LTVs 10-30% lower and tenures 6-18 months shorter, depending on category.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257",
+        "21da67ff-fdb9-4563-bb4b-796078be5ce7"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-11",
+      "url": "https://yourstory.com/2025/06/solving-the-last-mile-puzzle-how-nbfcs-are-democratising-evs",
+      "title": "Solving the last-mile puzzle: How NBFCs are democratising EV ownership (YourStory)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "There's little clarity on battery residual value, a nascent resale market, and limited insurance coverage",
+      "statement": "An EV-focused NBFC founder lists unclear battery residual value among systemic risks raising lending rates.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257",
+        "21da67ff-fdb9-4563-bb4b-796078be5ce7"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-12",
+      "url": "https://yourstory.com/2025/06/solving-the-last-mile-puzzle-how-nbfcs-are-democratising-evs",
+      "title": "Solving the last-mile puzzle: How NBFCs are democratising EV ownership (YourStory)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Numerous NBFCs are integrating post-disbursal intelligence. Nowadays, they are using telematics, route data, and vehicle performance metrics to monitor income generation and usage.",
+      "statement": "NBFCs already use telematics after disbursal to monitor usage and income, so the data path to lenders exists today.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8",
+        "02c03433-bfa0-4b6c-81f4-f9a4290cea06",
+        "2340d880-a7fc-4d38-af43-e2d6b647464e"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-13",
+      "url": "https://yourstory.com/2025/07/ev-financing-challenge-haunting-indias-electric-vehicle-transition",
+      "title": "The EV financing challenge haunting India's green mobility transition (YourStory)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Most Indian OEMs have partnered with third-party battery manufacturers to provide them with lithium-ion batteries. This makes it difficult for financing companies to determine the warranty of the batteries compared to the vehicle.",
+      "statement": "Third-party battery sourcing makes it hard for financiers to know battery warranty coverage.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257",
+        "21da67ff-fdb9-4563-bb4b-796078be5ce7"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-14",
+      "url": "https://yourstory.com/2025/02/ev-financing-startup-vidyut-bags-25m-fuel-battery-service",
+      "title": "EV financing startup Vidyut bags $2.5M from Flourish Ventures (YourStory)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "These businesses face concerns around unknown recurring capital expenditure, uncertainty around battery life, battery replacement cost, etc.",
+      "statement": "An EV financier says commercial customers worry about battery life uncertainty and replacement cost; it sells battery-as-a-service to absorb that.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "21da67ff-fdb9-4563-bb4b-796078be5ce7",
+        "c0766b23-8a7b-4264-839c-7a45fc930950"
+      ],
+      "company_name": "Vidyut"
+    },
+    {
+      "ref": "ev-15",
+      "url": "https://intellicar.in/",
+      "title": "Intellicar | Advanced IoT Solutions for Fleet and EV Management",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "At Vidyut, an EV financing company, having access to precise and reliable data is crucial to our operations. Intellicar's IoT solutions have been a game-changer for us, especially in tracking battery health and assessing vehicle resale value.",
+      "statement": "An EV financier publicly credits a paid IoT vendor for tracking battery health and assessing resale value: evidence of buyer use (not price) today.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "2340d880-a7fc-4d38-af43-e2d6b647464e",
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8",
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": "Vidyut"
+    },
+    {
+      "ref": "ev-16",
+      "url": "https://yourstory.com/2025/09/irasus-technologies-decoding-battery-data-businesses",
+      "title": "How iRasus Technologies is decoding battery data for businesses (YourStory)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "The hardware is priced anywhere between Rs 2,000 and Rs 25,000, depending on the scale and capacity of the deployment. The larger the vehicle, the higher the price. The yearly subscription fee can also vary from Rs 1,000 to about Rs 10,000",
+      "statement": "An Indian battery-analytics vendor prices hardware at Rs 2,000-25,000 and subscriptions at Rs 1,000-10,000 per year: a public price anchor.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "2340d880-a7fc-4d38-af43-e2d6b647464e"
+      ],
+      "company_name": "iRasus Technologies"
+    },
+    {
+      "ref": "ev-17",
+      "url": "https://yourstory.com/2025/09/irasus-technologies-decoding-battery-data-businesses",
+      "title": "How iRasus Technologies is decoding battery data for businesses (YourStory)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "The company has about 10 clients right now, including Veera Vahana for its electric buses and HCD India for electric two-wheelers. … Last year, our revenue was about Rs 70 lakh.",
+      "statement": "A seven-year-old battery-analytics vendor had about 10 clients and about Rs 70 lakh revenue: paying demand exists but is small so far.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "2340d880-a7fc-4d38-af43-e2d6b647464e"
+      ],
+      "company_name": "iRasus Technologies"
+    },
+    {
+      "ref": "ev-18",
+      "url": "https://evreporter.com/the-invisible-stack-data-diagnostics-and-charging-infrastructure-will-make-or-break-indias-ev-future/",
+      "title": "The Invisible Stack: data, diagnostics, and charging infrastructure (EVreporter)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Working with a large 3W fleet company (~20,000 assets), Fawkes identified 3,000 battery issues over 8 months, of which ~30% were false positives from the BMS",
+      "statement": "At a ~20,000-vehicle 3W fleet, about 30% of 3,000 BMS-flagged battery issues were false positives, causing unnecessary downtime.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8",
+        "c0766b23-8a7b-4264-839c-7a45fc930950"
+      ],
+      "company_name": "Fawkes Energy"
+    },
+    {
+      "ref": "ev-19",
+      "url": "https://evreporter.com/the-invisible-stack-data-diagnostics-and-charging-infrastructure-will-make-or-break-indias-ev-future/",
+      "title": "The Invisible Stack: data, diagnostics, and charging infrastructure (EVreporter)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Most onboard BMS algorithms are rudimentary and rule-based, and their capacity readings are often inaccurate.",
+      "statement": "Onboard BMS capacity readings are often inaccurate, so OEM-reported SoH is a weak basis for decisions.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8",
+        "02c03433-bfa0-4b6c-81f4-f9a4290cea06"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-20",
+      "url": "https://evreporter.com/the-invisible-stack-data-diagnostics-and-charging-infrastructure-will-make-or-break-indias-ev-future/",
+      "title": "The Invisible Stack: data, diagnostics, and charging infrastructure (EVreporter)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "There is currently no legal framework governing data ownership in the EV space",
+      "statement": "India has no legal framework on EV data ownership.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "02c03433-bfa0-4b6c-81f4-f9a4290cea06"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-21",
+      "url": "https://evreporter.com/the-invisible-stack-data-diagnostics-and-charging-infrastructure-will-make-or-break-indias-ev-future/",
+      "title": "The Invisible Stack: data, diagnostics, and charging infrastructure (EVreporter)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "OEMs tend to be resistant to sharing data. Fawkes navigates this by working through financiers/insurers (who have leverage over OEMs), partnering with telemetry players who have OEM data access",
+      "statement": "OEMs resist sharing battery data; an analytics startup gets access through financiers/insurers and telematics partners. Data access is a real barrier for an independent player.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "02c03433-bfa0-4b6c-81f4-f9a4290cea06"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-22",
+      "url": "https://www.nrdc.org/bio/charlotte-steiner/accelerating-ev-adoption-india-case-institutionalizing-battery-aadhaar",
+      "title": "Accelerating EV Adoption in India: The Case for Institutionalizing Battery Aadhaar (NRDC)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "including high infrastructure costs, regulatory uncertainty, fragmented supply chains, lack of common standards, and reluctance among original equipment manufacturers to share data.",
+      "statement": "NRDC lists OEM reluctance to share data and lack of common standards as barriers to battery data systems in India.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "02c03433-bfa0-4b6c-81f4-f9a4290cea06"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-23",
+      "url": "https://www.nrdc.org/bio/charlotte-steiner/accelerating-ev-adoption-india-case-institutionalizing-battery-aadhaar",
+      "title": "Accelerating EV Adoption in India: The Case for Institutionalizing Battery Aadhaar (NRDC)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "A major concern for financiers, specifically, is the battery, as it accounts for nearly 40 percent of an electric vehicle's (EV) total cost. The uncertain value of used EV batteries largely stems from difficulty in accurately determining their state of health (SoH)",
+      "statement": "Financiers worry about the battery (~40% of EV cost) because used-battery SoH is hard to determine.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257",
+        "21da67ff-fdb9-4563-bb4b-796078be5ce7"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-24",
+      "url": "https://www.autocarpro.in/news/ursaa-energyworx-launches-ursaa-hybrid-platform-for-fleet-operations-and-battery-data-135443",
+      "title": "Ursaa Energyworx Launches Ursaa Hybrid Platform (Autocar Professional)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Where the connected battery management system (BMS) supports it, the platform provides parameters such as state of charge, voltage, current, temperature, cycle count and reported state of health.",
+      "statement": "Even a dedicated battery-telemetry vendor gets SoH only where the vehicle's BMS supports it; data depth varies by vehicle.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "02c03433-bfa0-4b6c-81f4-f9a4290cea06"
+      ],
+      "company_name": "Ursaa Energyworx"
+    },
+    {
+      "ref": "ev-25",
+      "url": "https://yourstory.com/2025/09/irasus-technologies-decoding-battery-data-businesses",
+      "title": "How iRasus Technologies is decoding battery data for businesses (YourStory)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "The data is first extracted through the company's hardware (usually a 4G telematics device), which is deployed either inside the battery or at the On-Board Diagnostics port of the EV.",
+      "statement": "Indian battery-analytics vendors extract data with their own 4G device inside the battery or at the OBD port, so add-on hardware is the usual route.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "02c03433-bfa0-4b6c-81f4-f9a4290cea06"
+      ],
+      "company_name": "iRasus Technologies"
+    },
+    {
+      "ref": "ev-26",
+      "url": "https://frontiertech.niti.gov.in/story/ev-doctor-uses-artificial-intelligence-to-prevent-battery-failures-and-build-cleaner-cities/",
+      "title": "An AI-Powered 'EV Doctor' is Driving Safer Electric Mobility in India (NITI Aayog Frontier Tech)",
+      "source_type": "report",
+      "published_at": null,
+      "quote": "compatible with a wide range of battery types, including those with and without Controller Area Network (CAN) communication systems",
+      "statement": "A portable diagnostic device can test batteries with or without CAN communication, a workaround for fragmented low-cost EVs.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "02c03433-bfa0-4b6c-81f4-f9a4290cea06"
+      ],
+      "company_name": "BatteryOk Technologies"
+    },
+    {
+      "ref": "ev-27",
+      "url": "https://frontiertech.niti.gov.in/story/ev-doctor-uses-artificial-intelligence-to-prevent-battery-failures-and-build-cleaner-cities/",
+      "title": "An AI-Powered 'EV Doctor' is Driving Safer Electric Mobility in India (NITI Aayog Frontier Tech)",
+      "source_type": "report",
+      "published_at": null,
+      "quote": "The device is currently used in more than 1,700 workshops and service centres across India and several international markets",
+      "statement": "A 15-minute battery-health diagnostic device is used in 1,700+ workshops: point-in-time SoH testing is already sold.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8"
+      ],
+      "company_name": "BatteryOk Technologies"
+    },
+    {
+      "ref": "ev-28",
+      "url": "https://frontiertech.niti.gov.in/story/ev-doctor-uses-artificial-intelligence-to-prevent-battery-failures-and-build-cleaner-cities/",
+      "title": "An AI-Powered 'EV Doctor' is Driving Safer Electric Mobility in India (NITI Aayog Frontier Tech)",
+      "source_type": "report",
+      "published_at": null,
+      "quote": "BatteryOk's clientele includes leading mobility and energy companies such as MG Motor, Zypp Electric, Yulu, JioBP, and Jitendra EV.",
+      "statement": "Large e-2W rental fleets (Zypp, Yulu) are listed as clients of a battery-diagnostics company.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8",
+        "2340d880-a7fc-4d38-af43-e2d6b647464e"
+      ],
+      "company_name": "BatteryOk Technologies"
+    },
+    {
+      "ref": "ev-29",
+      "url": "https://evreporter.com/enabling-lead-acid-to-lithium-ion-battery-transition-for-e-rickshaw-drivers/",
+      "title": "Enabling lead acid to lithium-ion battery transition for e-rickshaw drivers (EVreporter)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "The driver needs to replace the lead-acid battery every year for INR 30,000 (A total of INR 1.2 Lakhs for 4 Years). … In contrast, the cost of a lithium-ion battery, while higher upfront (INR 90,000)",
+      "statement": "E-rickshaw lead-acid packs cost about INR 30,000 a year to replace; a lithium pack costs about INR 90,000 upfront.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "c0766b23-8a7b-4264-839c-7a45fc930950"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-30",
+      "url": "https://evreporter.com/enabling-lead-acid-to-lithium-ion-battery-transition-for-e-rickshaw-drivers/",
+      "title": "Enabling lead acid to lithium-ion battery transition for e-rickshaw drivers (EVreporter)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "With a staggering fleet of 2.5 million vehicles and an annual addition of 0.4 million … struggle to pay monthly instalments (EMIs) of INR 8,000 against their monthly income of INR 20,000.",
+      "statement": "There are ~2.5M e-rickshaws, but individual drivers are cash-strapped (EMI INR 8,000 on income INR 20,000): low ability to pay for software.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "21da67ff-fdb9-4563-bb4b-796078be5ce7",
+        "2340d880-a7fc-4d38-af43-e2d6b647464e"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-31",
+      "url": "https://www.cmv360.com/articles/e-rickshaw-battery-costs-need-know",
+      "title": "E-Rickshaw Battery Costs: What You Need to Know (CMV360)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Livguard offers 48V, 85Ah Lithium-ion LFP batteries with a 3-year warranty.",
+      "statement": "Aftermarket e-rickshaw LFP packs carry about 3-year warranties.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [
+        "c0766b23-8a7b-4264-839c-7a45fc930950"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-32",
+      "url": "https://mahindralastmilemobility.com/treo-plus",
+      "title": "Mahindra Treo Plus product page",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "What is the battery warranty and expected life of the Treo Plus? The Mahindra Treo Plus comes with a 5-year or 1 20 000 km warranty (whichever is earlier).",
+      "statement": "India's top-selling e-3W comes with a 5-year/120,000 km warranty, so early-life battery failures are an OEM cost, not the fleet's.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "c0766b23-8a7b-4264-839c-7a45fc930950",
+        "21da67ff-fdb9-4563-bb4b-796078be5ce7"
+      ],
+      "company_name": "Mahindra Last Mile Mobility"
+    },
+    {
+      "ref": "ev-33",
+      "url": "https://www.autocarpro.in/opinion-column/why-lfp-is-emerging-as-indias-ev-dna-132762",
+      "title": "Why LFP is Emerging as India's EV DNA (Autocar Professional)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "LFP cells exhibited longer cycle life spans, delivering over 3,000 to 5,000 charge cycles, vis-à-vis NMC's 1,000 to 2,300 cycles at optimal discharge rate and temperature. Additionally, the LFP battery's degradation was approximately twice as slow under the same conditions.",
+      "statement": "LFP chemistry, now dominant in India, degrades about twice as slowly as NMC under the same conditions (3,000-5,000 cycles).",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "c0766b23-8a7b-4264-839c-7a45fc930950"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-34",
+      "url": "https://www.autocarpro.in/news/emo-energy-reports-15-degradation-after-75000-km-of-fast-charged-fleet-operation-131723",
+      "title": "EMO Energy Reports 15% Degradation After 75,000 Km of Fast-Charged Fleet Operation (Autocar Professional)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "packs sit at approximately 96-98% after 20,000 km, 90-92% after 50,000 km, and 85-88% after 75,000 km.",
+      "statement": "Fleet data from 100 fast-charged delivery packs shows SoH of 85-88% after 75,000 km: well-managed packs degrade slowly.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "c0766b23-8a7b-4264-839c-7a45fc930950"
+      ],
+      "company_name": "EMO Energy"
+    },
+    {
+      "ref": "ev-35",
+      "url": "https://www.autocarpro.in/news/emo-energy-reports-15-degradation-after-75000-km-of-fast-charged-fleet-operation-131723",
+      "title": "EMO Energy Reports 15% Degradation After 75,000 Km of Fast-Charged Fleet Operation (Autocar Professional)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Two concerns — degradation under frequent fast charging, and uncertainty around long-term battery health — have been cited as factors slowing large-scale EV fleet adoption.",
+      "statement": "Uncertainty about long-term battery health is cited as slowing large-scale fleet EV adoption.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "21da67ff-fdb9-4563-bb4b-796078be5ce7"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-36",
+      "url": "https://www.autocarpro.in/news/emo-energy-reports-15-degradation-after-75000-km-of-fast-charged-fleet-operation-131723",
+      "title": "EMO Energy Reports 15% Degradation After 75,000 Km of Fast-Charged Fleet Operation (Autocar Professional)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "The company states that under conventional EV packs subjected to frequent fast charging, degradation of 25-30% by 75,000 km is not uncommon",
+      "statement": "A battery maker says conventional packs under frequent fast charging often lose 25-30% by 75,000 km, so usage behaviour matters.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "c0766b23-8a7b-4264-839c-7a45fc930950"
+      ],
+      "company_name": "EMO Energy"
+    },
+    {
+      "ref": "ev-37",
+      "url": "https://mahindralastmilemobility.com/blogs/mahindra-nemo-app-complete-guide",
+      "title": "Everything You Need to Know About Mahindra's NEMO App",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "The application provides dynamic information about the position of the vehicle and battery status, including the distance that the vehicle can travel (DTE) and the State of Charge (SOC).",
+      "statement": "Mahindra's NEMO app gives fleets battery status, SoC and range for Treo/Zor/ZEO vehicles (this page does not claim SoH or residual value).",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8"
+      ],
+      "company_name": "Mahindra Last Mile Mobility"
+    },
+    {
+      "ref": "ev-38",
+      "url": "https://mahindralastmilemobility.com/blogs/mahindra-nemo-app-complete-guide",
+      "title": "Everything You Need to Know About Mahindra's NEMO App",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Models that are currently supported are Mahindra electric three-wheelers like Mahindra Treo range, Mahindra Zor Grand, and Mahindra ZEO. Yes, the App is free.",
+      "statement": "The OEM fleet app is free, which sets a zero price anchor for basic battery visibility.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8",
+        "2340d880-a7fc-4d38-af43-e2d6b647464e"
+      ],
+      "company_name": "Mahindra Last Mile Mobility"
+    },
+    {
+      "ref": "ev-39",
+      "url": "https://www.autocarpro.in/news/festive-rider-shortfall-pulls-utilisation-down-at-zypp-and-hala-mobility-136149",
+      "title": "Festive Rider Shortfall Pulls Utilisation Down at Zypp & Hala (Autocar Professional)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Hala's vehicles averaged about two swaps a day each",
+      "statement": "Large e-2W rental fleets run on battery swapping, so the battery is often owned and managed by the swap operator, not the fleet.",
+      "kind": "inference",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "21da67ff-fdb9-4563-bb4b-796078be5ce7",
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8"
+      ],
+      "company_name": "Hala Mobility"
+    },
+    {
+      "ref": "ev-40",
+      "url": "https://www.autocarpro.in/news/festive-rider-shortfall-pulls-utilisation-down-at-zypp-and-hala-mobility-136149",
+      "title": "Festive Rider Shortfall Pulls Utilisation Down at Zypp & Hala (Autocar Professional)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Its standard weekly rental runs from ₹1,850 to ₹1,975 depending on the vehicle's age",
+      "statement": "A large e-2W rental fleet prices rentals by vehicle age, not by battery health.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8"
+      ],
+      "company_name": "Hala Mobility"
+    },
+    {
+      "ref": "ev-41",
+      "url": "https://yourstory.com/2025/10/alt-mobility-is-powering-ev-adoption-for-indias-logistics-fleet",
+      "title": "Alt Mobility is powering EV adoption for India's logistics fleets (YourStory)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Through its in-house application Fleet OS, users can locate chargers, track vehicles, and receive predictive maintenance alerts.",
+      "statement": "The largest e-3W lessor built its own fleet OS with predictive maintenance alerts: lessors may build rather than buy.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8",
+        "2340d880-a7fc-4d38-af43-e2d6b647464e"
+      ],
+      "company_name": "Alt Mobility"
+    },
+    {
+      "ref": "ev-42",
+      "url": "https://nexxgro.com/",
+      "title": "Nexxgro (formerly Stride Green) | Asset Finance, EV Leasing & Management Platform",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Asset Monitoring Live tracking, uptime and residual value in one portal.",
+      "statement": "An EV lessor/financier (Nexxgro, formerly Stride Green) offers its own asset-monitoring portal including residual value.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8",
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": "Nexxgro"
+    },
+    {
+      "ref": "ev-43",
+      "url": "https://www.turnoev.com",
+      "title": "Turno: Battery Intelligence for Commercial EV in India",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Nobody knows what a commercial EV battery is worth. Turno built the battery intelligence system so that every battery reaches its full worth.",
+      "statement": "An Indian startup leads with the same problem statement (no one knows what a commercial EV battery is worth) and has built its own battery intelligence system.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257",
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8"
+      ],
+      "company_name": "Turno"
+    },
+    {
+      "ref": "ev-44",
+      "url": "https://www.turnoev.com",
+      "title": "Turno: Battery Intelligence for Commercial EV in India",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "We lease commercial EVs onto the road, then give their batteries a second life as energy storage.",
+      "statement": "Turno monetises battery intelligence through leasing and second-life storage rather than selling software.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "2340d880-a7fc-4d38-af43-e2d6b647464e"
+      ],
+      "company_name": "Turno"
+    },
+    {
+      "ref": "ev-45",
+      "url": "https://www.turnoev.com",
+      "title": "Turno: Battery Intelligence for Commercial EV in India",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Lower interest rates. Longer loan tenures. Vehicle buyback guarantee.",
+      "statement": "Turno uses battery valuation to offer drivers lower rates, longer tenures and buyback guarantees.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": "Turno"
+    },
+    {
+      "ref": "ev-46",
+      "url": "https://www.fawkesenergy.com/",
+      "title": "Fawkes Energy | AI-Powered Battery Intelligence",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "De-risk EV lending with data-backed residual value forecasting Residual Value Estimate Asset Categorization Financial Modelling",
+      "statement": "Fawkes Energy sells residual-value forecasting to EV financiers: a direct competitor.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257",
+        "2340d880-a7fc-4d38-af43-e2d6b647464e"
+      ],
+      "company_name": "Fawkes Energy"
+    },
+    {
+      "ref": "ev-47",
+      "url": "https://www.fawkesenergy.com/",
+      "title": "Fawkes Energy | AI-Powered Battery Intelligence",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Fawkes Link Battery Health Assessment Device For systems with no historical data that need a quick reliable battery health assessment Residual Asset Value Independent, data-backed asset valuation based on battery condition",
+      "statement": "Fawkes offers a 2W/3W battery-health device that produces an independent asset valuation, the 'certified report' part of the idea.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8",
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": "Fawkes Energy"
+    },
+    {
+      "ref": "ev-48",
+      "url": "https://www.fawkesenergy.com/",
+      "title": "Fawkes Energy | AI-Powered Battery Intelligence",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "EV Financier Case Study 30% improved buyer confidence in EV resale",
+      "statement": "Fawkes claims a financier case study improving EV resale buyer confidence by 30%.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257",
+        "2340d880-a7fc-4d38-af43-e2d6b647464e"
+      ],
+      "company_name": "Fawkes Energy"
+    },
+    {
+      "ref": "ev-49",
+      "url": "https://www.autocarpro.in/news/lohum-and-stride-green-sign-ev-battery-futures-contract-121703",
+      "title": "Lohum and Stride Green sign EV battery Futures contract (Autocar Professional)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Lohum, on the back of its technology process, is writing a put option for stride which will help them mitigate their residual value risk and thus help penetrate the market.",
+      "statement": "LOHUM writes a residual-value put option for an EV financier, covering up to 5,000 EVs.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257",
+        "2340d880-a7fc-4d38-af43-e2d6b647464e"
+      ],
+      "company_name": "LOHUM"
+    },
+    {
+      "ref": "ev-50",
+      "url": "https://evreporter.com/stride-green-plans-500-million-in-asset-financing-for-sustainable-businesses/",
+      "title": "Stride Green plans $500M in asset financing (EVreporter)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "To date, the platform has financed over 1,500 electric vehicles and hyperchargers and has partnered with LOHUM to evaluate the residual value of batteries at the end of their first life cycle.",
+      "statement": "An EV asset financier outsources end-of-first-life battery residual valuation to a recycler.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": "Stride Green"
+    },
+    {
+      "ref": "ev-51",
+      "url": "https://www.autocarpro.in/news-national/mumbaibased-ion-energy-launches-advanced-battery-intelligence-platform-for-evs-44061",
+      "title": "Mumbai-based Ion Energy launches advanced battery intelligence platform for EVs (Autocar Professional)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Ion Energy says Edison Analytics enables mobility fleet owners (shared mobility companies) like Ola and Uber, that are incorporating EVs into their fleet to improve their TCO.",
+      "statement": "ION Energy has offered a battery-analytics SaaS (Edison) for fleets for years.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8"
+      ],
+      "company_name": "ION Energy"
+    },
+    {
+      "ref": "ev-52",
+      "url": "https://www.autocarpro.in/news/emo-energy-reports-15-degradation-after-75000-km-of-fast-charged-fleet-operation-131723",
+      "title": "EMO Energy Reports 15% Degradation After 75,000 Km of Fast-Charged Fleet Operation (Autocar Professional)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "SENS, by contrast, continuously analyses telemetry from charging sessions, temperature profiles, cycle history, and usage patterns to model how individual batteries are aging.",
+      "statement": "Battery makers bundle per-battery ageing models with their packs (EMO's SENS).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8"
+      ],
+      "company_name": "EMO Energy"
+    },
+    {
+      "ref": "ev-53",
+      "url": "https://www.autovert.in/",
+      "title": "Autovert | Greener Last-Mile Mobility",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Elektra Assured helps inspect, certify and redeploy used EVs so assets retain value beyond the first owner.",
+      "statement": "An EV lessor already inspects and certifies used EVs in-house for redeployment.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257",
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8"
+      ],
+      "company_name": "Autovert"
+    },
+    {
+      "ref": "ev-54",
+      "url": "https://www.vecmocon.com/",
+      "title": "Vecmocon Technologies",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Helping financing and leasing companies with data-driven solutions for electric vehicle (EV) financing and leasing.",
+      "statement": "A large Indian BMS maker markets data solutions to EV financiers and lessors, with BMS-level access a newcomer lacks.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "02c03433-bfa0-4b6c-81f4-f9a4290cea06",
+        "2340d880-a7fc-4d38-af43-e2d6b647464e"
+      ],
+      "company_name": "Vecmocon Technologies"
+    },
+    {
+      "ref": "ev-55",
+      "url": "https://www.vecmocon.com/",
+      "title": "Vecmocon Technologies",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Precise state of health of battery & vehicle Provides better health card of your EV",
+      "statement": "Vecmocon offers an SoH 'health card' from its own BMS.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8"
+      ],
+      "company_name": "Vecmocon Technologies"
+    },
+    {
+      "ref": "ev-56",
+      "url": "https://www.intellicar.in/solutions/battery-swapping",
+      "title": "Intellicar Battery Swapping Solutions",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Get comprehensive data intelligence solutions that transform battery swapping operations",
+      "statement": "Intellicar sells battery data intelligence to swap operators.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8"
+      ],
+      "company_name": "Intellicar"
+    },
+    {
+      "ref": "ev-57",
+      "url": "https://www.autocarpro.in/news/ursaa-energyworx-launches-ursaa-hybrid-platform-for-fleet-operations-and-battery-data-135443",
+      "title": "Ursaa Energyworx Launches Ursaa Hybrid Platform (Autocar Professional)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Ursaa Energyworx has deployed its IoT-based fleet-tracking solution across more than 10,000 electric scooters operated by one of India's largest fleet aggregators.",
+      "statement": "A connected-mobility vendor tracks 10,000+ scooters for one large Indian fleet aggregator.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8"
+      ],
+      "company_name": "Ursaa Energyworx"
+    },
+    {
+      "ref": "ev-58",
+      "url": "https://www.irasus.com/",
+      "title": "Irasus Technologies | AI-Powered Battery Analytics",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "iRasus enhances resale and residual value for electric vehicles and energy storage assets",
+      "statement": "iRasus also markets resale/residual-value analytics.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": "iRasus Technologies"
+    },
+    {
+      "ref": "ev-59",
+      "url": "https://aviloo.com/en/",
+      "title": "AVILOO battery diagnostics",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "In just three minutes, the AVILOO certificate provides you with a precise, well-founded diagnosis of the battery state",
+      "statement": "In Europe, AVILOO sells a 3-minute battery certificate for traders, lessors and fleets: the comparable for certified reports.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": "AVILOO"
+    },
+    {
+      "ref": "ev-60",
+      "url": "https://www.recurrentauto.com/",
+      "title": "Recurrent: Driving EV Trust and Value with Real-world Data",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Backed by 50,000+ EVs and 1.1 billion miles Connect Your Car For Ongoing Battery Tracking",
+      "statement": "In the US, Recurrent offers ongoing battery tracking built on 50,000+ EVs.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8"
+      ],
+      "company_name": "Recurrent"
+    },
+    {
+      "ref": "ev-61",
+      "url": "https://www.pv-magazine-india.com/2026/01/05/india-introduces-battery-aadhaar-system-to-track-ev-batteries-across-lifecycle",
+      "title": "India introduces 'Battery Aadhaar' system to track EV batteries across lifecycle (pv magazine India)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "The BPAN must be physically marked on the battery pack in both alphanumeric and QR code formats, and relevant battery pack dynamic data must be uploaded to a government-managed digital portal.",
+      "statement": "Draft Battery Pack Aadhaar rules would require producers to upload battery dynamic data to a government portal: a possible future data source.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "02c03433-bfa0-4b6c-81f4-f9a4290cea06"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-62",
+      "url": "https://www.pv-magazine-india.com/2026/01/05/india-introduces-battery-aadhaar-system-to-track-ev-batteries-across-lifecycle",
+      "title": "India introduces 'Battery Aadhaar' system to track EV batteries across lifecycle (pv magazine India)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "The guidelines mandate Battery Pack Aadhaar for electric vehicle batteries for L-category vehicles (two- and three-wheelers)",
+      "statement": "The BPAN draft covers L-category 2W/3W batteries.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "02c03433-bfa0-4b6c-81f4-f9a4290cea06"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-63",
+      "url": "https://www.businesstoday.in/india/story/govt-proposes-aadhaar-like-id-for-ev-batteries-to-ensure-traceability-and-recycling-509284-2026-01-03",
+      "title": "Govt proposes aadhaar-like ID for EV batteries (Business Today)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "the transport ministry has recommended that the BPAN framework be taken forward through the Automotive Industry Standard (AIS) route",
+      "statement": "BPAN is still a draft going through the AIS standards process, not an enforceable data-access right.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "02c03433-bfa0-4b6c-81f4-f9a4290cea06"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-64",
+      "url": "https://cxotoday.com/corner-office/beyond-battery-monitoring-building-the-intelligence-layer-for-indias-connected-ev-fleets/",
+      "title": "Beyond Battery Monitoring: Building the Intelligence Layer for India's Connected EV Fleets (CXOToday)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Often the real issue is not the availability of data, but its quality, context and acceptability.",
+      "statement": "A battery-intelligence vendor says the bottleneck is data quality and context rather than data availability.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "02c03433-bfa0-4b6c-81f4-f9a4290cea06"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-65",
+      "url": "https://www.autocarpro.in/opinion-column/battery-intelligence-the-missing-layer-in-indias-ev-growth-story-136216",
+      "title": "Battery Intelligence: The Missing Layer in India's EV Growth Story (Autocar Professional)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "For a financier or leasing company, a more reliable understanding of battery condition could eventually become relevant to asset risk and residual value.",
+      "statement": "A vendor writes that battery condition 'could eventually' matter to financiers: it is not yet a standard underwriting input.",
+      "kind": "inference",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "2340d880-a7fc-4d38-af43-e2d6b647464e",
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-66",
+      "url": "https://yourstory.com/2026/01/deeptech-in-energy-how-ai-is-extending-battery-life-and-financial-trust",
+      "title": "Deeptech in energy: How AI is extending battery life and financial trust (YourStory)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "However, the lack of data and unpredictability of asset degradation can make financing a challenge because the lenders struggle to evaluate the credit risk associated with the asset.",
+      "statement": "A battery-financing founder says lenders struggle to evaluate credit risk because degradation is unpredictable.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-67",
+      "url": "https://india.entrepreneur.com/news-and-trends/resale-values-of-evs-to-be-at-10-15-of-original-price/489626",
+      "title": "Resale Value Of EVs To Be At 10-15%; To Pick Up From 2030 (Entrepreneur India)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "In the business to business (B2B) segment, the initial set of vehicles purchased by fleet aggregators are expected to reach the end of their first life in the next one-two years.",
+      "statement": "Fleet-aggregator EVs (e-4W context) are reaching end of first battery life in one to two years.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "c0766b23-8a7b-4264-839c-7a45fc930950"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-68",
+      "url": "https://india.entrepreneur.com/news-and-trends/resale-values-of-evs-to-be-at-10-15-of-original-price/489626",
+      "title": "Resale Value Of EVs To Be At 10-15%; To Pick Up From 2030 (Entrepreneur India)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Certified battery health reports, similar to mileage tracking in ICE cars, will be crucial in standardizing valuations.",
+      "statement": "Industry voices expect certified battery health reports to standardise used-EV valuations (e-4W context).",
+      "kind": "inference",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-69",
+      "url": "https://evreporter.com/financing-models-for-electric-three-wheelers/",
+      "title": "Customized financing models to electrify India's three-wheeler segment (EVreporter)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "The risk associated with the loans along with small ticket size, high cost of management, and lack of clarity on the resale value of the asset discourage a lot of banks and financial institutions.",
+      "statement": "Lack of clarity on resale value is among the reasons banks avoid 3W lending.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-70",
+      "url": "https://revfin.in/",
+      "title": "Revfin | Electric Vehicle Loans",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Revfin Lending Quick, affordable loans for commercial EVs are provided",
+      "statement": "Revfin finances commercial EVs.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Revfin"
+    },
+    {
+      "ref": "ev-71",
+      "url": "https://revfin.in/",
+      "title": "Revfin | Electric Vehicle Loans",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Revfin, 2nd Floor, E-Block, International Trade Tower, Nehru Place, New Delhi - 110019",
+      "statement": "Revfin is based in New Delhi.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Revfin"
+    },
+    {
+      "ref": "ev-72",
+      "url": "https://revfin.in/",
+      "title": "Revfin | Electric Vehicle Loans",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "RevIoT Telematics technology enhances EV performance by offering driver insights, health alerts, safety measures, and emergency response features.",
+      "statement": "Revfin runs its own telematics arm (RevIoT) with health alerts, and an EV/battery refurbishment hub (Revshaala).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8"
+      ],
+      "company_name": "Revfin"
+    },
+    {
+      "ref": "ev-73",
+      "url": "https://revfin.in/",
+      "title": "Revfin | Electric Vehicle Loans",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "25 States Covered 57 Fleet Partners 1,000 Cities Reached 77 OEM Partners",
+      "statement": "Revfin works with 57 fleet partners and 77 OEMs.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Revfin"
+    },
+    {
+      "ref": "ev-74",
+      "url": "https://www.ecofy.co.in/",
+      "title": "Ecofy | India's first retail green-only NBFC",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Up to 90% finance for Electric Three-Wheelers, helping Drivers, fleet owners, and businesses earn from day one.",
+      "statement": "Ecofy finances electric 3Ws for drivers and fleet owners.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Ecofy"
+    },
+    {
+      "ref": "ev-75",
+      "url": "https://www.ecofy.co.in/",
+      "title": "Ecofy | India's first retail green-only NBFC",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Ecofy powers greener growth across 26 states, trusted by 1,65,000+ customers",
+      "statement": "Ecofy operates across 26 Indian states with 165,000+ customers.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Ecofy"
+    },
+    {
+      "ref": "ev-76",
+      "url": "https://www.threewheelsunited.com/",
+      "title": "Three Wheels United home page",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "4000 + Vehicles Financed 3277 Tonnes Co2 Reduced 71 M+ Extra Income Generated 20 K+ Customers Served",
+      "statement": "Three Wheels United has financed 4,000+ vehicles.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Three Wheels United"
+    },
+    {
+      "ref": "ev-77",
+      "url": "https://www.threewheelsunited.com/about-us",
+      "title": "Three Wheels United | About Us",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Three Wheels United is revolutionizing how drivers in India access light electric vehicles (LEVs).",
+      "statement": "Three Wheels United finances light EVs for drivers in India.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Three Wheels United"
+    },
+    {
+      "ref": "ev-78",
+      "url": "https://nexxgro.com/",
+      "title": "Nexxgro (formerly Stride Green) | Asset Finance, EV Leasing & Management Platform",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Nexxgro is a technology-enabled climate finance platform that helps businesses finance, deploy and manage climate-positive assets.",
+      "statement": "Nexxgro (formerly Stride Green) finances, leases and manages EV assets.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Nexxgro"
+    },
+    {
+      "ref": "ev-79",
+      "url": "https://nexxgro.com/",
+      "title": "Nexxgro (formerly Stride Green) | Asset Finance, EV Leasing & Management Platform",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "3-Wheelers (L5): cargo and passenger vehicles",
+      "statement": "Nexxgro finances L5 3W cargo and passenger EVs.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Nexxgro"
+    },
+    {
+      "ref": "ev-80",
+      "url": "https://evreporter.com/stride-green-plans-500-million-in-asset-financing-for-sustainable-businesses/",
+      "title": "Stride Green plans $500M in asset financing (EVreporter)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Stride Green, an asset finance and management platform located in Delhi NCR",
+      "statement": "Stride Green (now Nexxgro) is located in Delhi NCR.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Stride Green"
+    },
+    {
+      "ref": "ev-81",
+      "url": "https://www.autovert.in/",
+      "title": "Autovert | Greener Last-Mile Mobility",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "We've leased 5,000+ EVs and served 100+ B2B customers across India. Backed by Ecofy",
+      "statement": "Autovert has leased 5,000+ EVs to 100+ B2B customers in India.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Autovert"
+    },
+    {
+      "ref": "ev-82",
+      "url": "https://mufingreenfinance.com/",
+      "title": "Mufin Green Finance home page",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "₹350+ Crores of EVs financed ₹400+ Crores AUM under EV segment",
+      "statement": "Mufin Green Finance has financed Rs 350+ crore of EVs, with Rs 400+ crore EV AUM.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Mufin Green Finance"
+    },
+    {
+      "ref": "ev-83",
+      "url": "https://mufingreenfinance.com/",
+      "title": "Mufin Green Finance home page",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "202, 2nd Floor, Best Sky Tower, Netaji Subhash Place, Pitampura, New Delhi",
+      "statement": "Mufin Green Finance is based in New Delhi.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Mufin Green Finance"
+    },
+    {
+      "ref": "ev-84",
+      "url": "https://www.magentamobility.com/",
+      "title": "Magenta Mobility home page",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Magenta Mobility is an integrated electric mobility solutions provider.",
+      "statement": "Magenta Mobility runs electric logistics fleets.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Magenta Mobility"
+    },
+    {
+      "ref": "ev-85",
+      "url": "https://www.magentamobility.com/",
+      "title": "Magenta Mobility home page",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Infomatics AI and IoT-enabled fleet management and data analytics to optimize logistics operations and deliveries.",
+      "statement": "Magenta runs its own IoT fleet analytics (Infomatics).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8"
+      ],
+      "company_name": "Magenta Mobility"
+    },
+    {
+      "ref": "ev-86",
+      "url": "https://www.autocarpro.in/News/quiklyz-signs-mous-with-five-last-mile-mobility-players-to-deliver-1000-electric-three-wheelers-113429",
+      "title": "Quiklyz signs MOUs to deliver 1,000 electric three wheelers (Autocar Professional)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "The MOUs have been signed up with Mahindra Logistics, MoEVing Urban Technologies, Creativity At Best Technologies (CABT), Magenta EV Solutions and Terrago Logistics.",
+      "statement": "Magenta, MoEVing and others lease electric 3Ws from Mahindra Finance's Quiklyz.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Quiklyz"
+    },
+    {
+      "ref": "ev-87",
+      "url": "https://www.autocarpro.in/News/quiklyz-signs-mous-with-five-last-mile-mobility-players-to-deliver-1000-electric-three-wheelers-113429",
+      "title": "Quiklyz signs MOUs to deliver 1,000 electric three wheelers (Autocar Professional)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Quiklyz, the vehicle leasing and subscription business of Mahindra & Mahindra Financial Services (Mahindra Finance/ MMFSL), has signed memorandums of understanding (MOU) with prominent Last Mile Mobility players for leasing over 1,000 electric three-wheelers.",
+      "statement": "Quiklyz (Mahindra Finance) leases electric 3Ws to last-mile fleets.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Quiklyz"
+    },
+    {
+      "ref": "ev-88",
+      "url": "https://www.autocarpro.in/News/quiklyz-signs-mous-with-five-last-mile-mobility-players-to-deliver-1000-electric-three-wheelers-113429",
+      "title": "Quiklyz signs MOUs to deliver 1,000 electric three wheelers (Autocar Professional)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "The platform has leased electric vehicles across cities including Mumbai, Bengaluru, Chennai, Delhi, Hyderabad, Pune, Noida, Gurugram, Indore and Nagpur.",
+      "statement": "Quiklyz leases EVs across Indian cities.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Quiklyz"
+    },
+    {
+      "ref": "ev-89",
+      "url": "https://eveez.in/",
+      "title": "EVeez | Smart Electric Mobility",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "EVeez aims to electrify the Indian mobility sector. We provide eBikes on subscription to businesses",
+      "statement": "EVeez rents e-bikes on subscription to businesses.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "EVeez"
+    },
+    {
+      "ref": "ev-90",
+      "url": "https://eveez.in/",
+      "title": "EVeez | Smart Electric Mobility",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Head Office: AIHP Executive Center, Plot No. 48, Institutional Area, Sector 32, Gurugram, Haryana 122001",
+      "statement": "EVeez is headquartered in Gurugram.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "EVeez"
+    },
+    {
+      "ref": "ev-91",
+      "url": "https://bluwheelz.co.in/",
+      "title": "Bluwheelz: EV logistics fleets",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Today that is 500+ vehicles for 80+ clients in 7 cities.",
+      "statement": "Bluwheelz runs 500+ electric commercial vehicles for 80+ clients in 7 cities.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Bluwheelz"
+    },
+    {
+      "ref": "ev-92",
+      "url": "https://bluwheelz.co.in/",
+      "title": "Bluwheelz: EV logistics fleets",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "our command centre then watches every vehicle on GPS, dash-cam and CAN data and raises exceptions within 15 minutes",
+      "statement": "Bluwheelz already ingests CAN data from every vehicle, so the data exists.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "02c03433-bfa0-4b6c-81f4-f9a4290cea06"
+      ],
+      "company_name": "Bluwheelz"
+    },
+    {
+      "ref": "ev-93",
+      "url": "https://bluwheelz.co.in/",
+      "title": "Bluwheelz: EV logistics fleets",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "India's fastest-growing enterprise EV logistics platform Fleet-as-a-service for enterprise India",
+      "statement": "Bluwheelz operates in India.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Bluwheelz"
+    },
+    {
+      "ref": "ev-94",
+      "url": "https://alt-mobility.com/",
+      "title": "Alt Mobility | EV Leasing & Asset Management Provider",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "16,000+ Vehicles Leased 350 Cr+ AUM 30+ EV Models",
+      "statement": "Alt Mobility has leased 16,000+ EVs with Rs 350+ crore AUM.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Alt Mobility"
+    },
+    {
+      "ref": "ev-95",
+      "url": "https://alt-mobility.com/",
+      "title": "Alt Mobility | EV Leasing & Asset Management Provider",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Address: D-132, 2nd Floor, Okhla Phase I, New Delhi 110020, India",
+      "statement": "Alt Mobility is in New Delhi.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Alt Mobility"
+    },
+    {
+      "ref": "ev-96",
+      "url": "https://yourstory.com/2025/10/alt-mobility-is-powering-ev-adoption-for-indias-logistics-fleet",
+      "title": "Alt Mobility is powering EV adoption for India's logistics fleets (YourStory)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Alt Mobility now manages over 15,000 vehicles, with assets under management (AUM) close to Rs 300 crore. Around 60% of its fleet is three-wheelers",
+      "statement": "About 60% of Alt Mobility's 15,000-vehicle fleet is three-wheelers.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Alt Mobility"
+    },
+    {
+      "ref": "ev-97",
+      "url": "https://moeving.com/",
+      "title": "MoEVing | Accelerating EV Adoption",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "MoEVing is India's leading technology platform dedicated to last-mile delivery, aiming to speed up the adoption of electric vehicles in India.",
+      "statement": "MoEVing rents electric 2W/3W/4W for last-mile delivery in India.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "MoEVing"
+    },
+    {
+      "ref": "ev-98",
+      "url": "https://moeving.com/",
+      "title": "MoEVing | Accelerating EV Adoption",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Driver Cum Owner Solutions​ EV Life Cycle Management Solutions",
+      "statement": "MoEVing offers driver-cum-owner and EV life-cycle management programs.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "MoEVing"
+    },
+    {
+      "ref": "ev-99",
+      "url": "https://www.shriramfinance.in/electric-three-wheeler-loan",
+      "title": "Shriram Finance Electric Three-Wheeler Loan",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "The loan comes with funding of up to 95% for new vehicles and 90% for used vehicles, making it easier to own an electric three-wheeler. We provide competitive interest rates starting from 10%* p.a. and flexible repayment terms of up to 48 months.",
+      "statement": "Shriram Finance finances new and used electric 3Ws (used up to 90%) from 10%* p.a.: a large lender already financing used e-3Ws.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": "Shriram Finance"
+    },
+    {
+      "ref": "ev-100",
+      "url": "https://www.autocarpro.in/news/festive-rider-shortfall-pulls-utilisation-down-at-zypp-and-hala-mobility-136149",
+      "title": "Festive Rider Shortfall Pulls Utilisation Down at Zypp & Hala (Autocar Professional)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Gurugram-based Zypp rents about 31,000 electric scooters to gig workers",
+      "statement": "Zypp (Gurugram) rents about 31,000 e-scooters.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Zypp Electric"
+    },
+    {
+      "ref": "ev-101",
+      "url": "https://www.autocarpro.in/news/festive-rider-shortfall-pulls-utilisation-down-at-zypp-and-hala-mobility-136149",
+      "title": "Festive Rider Shortfall Pulls Utilisation Down at Zypp & Hala (Autocar Professional)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Hyderabad-based Hala rents about 21,100 vehicles to riders and also deploys them directly with Swiggy, Zomato and Zepto.",
+      "statement": "Hala Mobility (Hyderabad) rents about 21,100 vehicles.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Hala Mobility"
+    },
+    {
+      "ref": "ev-102",
+      "url": "https://www.autocarpro.in/news/e-bike-rental-company-yulu-helps-make-10-crore-ecom-deliveries-121112",
+      "title": "Yulu helps make 10 crore ecom deliveries (Autocar Professional)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "With a fleet of 30,000 vehicles operating in Bengaluru, Mumbai (including Navi Mumbai), Delhi, and Gurugram",
+      "statement": "Yulu operates a 30,000-vehicle fleet in Indian cities (later reports say ~50,000).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Yulu"
+    },
+    {
+      "ref": "ev-103",
+      "url": "https://www.autocarpro.in/news/e-bike-rental-company-yulu-helps-make-10-crore-ecom-deliveries-121112",
+      "title": "Yulu helps make 10 crore ecom deliveries (Autocar Professional)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "The company uses IoT-powered vehicle hardware, AI-based fleet management system",
+      "statement": "Yulu already runs IoT hardware and an AI fleet system.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [
+        "02c03433-bfa0-4b6c-81f4-f9a4290cea06"
+      ],
+      "company_name": "Yulu"
+    },
+    {
+      "ref": "ev-104",
+      "url": "https://yourstory.com/2025/02/ev-financing-startup-vidyut-bags-25m-fuel-battery-service",
+      "title": "EV financing startup Vidyut bags $2.5M from Flourish Ventures (YourStory)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Currently, the personal commute segment accounts for 20% of the Bengaluru-based startup's overall business while 80% continues to be driven by the commercial vehicle segment.",
+      "statement": "Vidyut is Bengaluru-based and 80% of its business is commercial EVs.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Vidyut"
+    },
+    {
+      "ref": "ev-105",
+      "url": "https://www.outlookbusiness.com/planet/sustainability/whats-stopping-banks-from-backing-evs-nbfc-financing-two-wheelers",
+      "title": "What's Stopping Banks from Backing EVs? (Outlook Business)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "We have tie ups with Akasa Finance and they disburse the loans.",
+      "statement": "Akasa Finance disburses e-rickshaw/e-auto loans through Delhi NCR dealers.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Akasa Finance"
+    },
+    {
+      "ref": "ev-106",
+      "url": "https://www.outlookbusiness.com/planet/sustainability/whats-stopping-banks-from-backing-evs-nbfc-financing-two-wheelers",
+      "title": "What's Stopping Banks from Backing EVs? (Outlook Business)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Outlook Business reached out to four commercial three-wheeler electric vehicle (EV) dealers in Delhi NCR. Three, it turned out, had tie ups with private financing companies that helped buyers get loans.",
+      "statement": "E-3W dealers in Delhi NCR route buyers to private financiers.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [
+        "21da67ff-fdb9-4563-bb4b-796078be5ce7"
+      ],
+      "company_name": "Akasa Finance"
+    },
+    {
+      "ref": "ev-107",
+      "url": "https://www.outlookbusiness.com/planet/sustainability/whats-stopping-banks-from-backing-evs-nbfc-financing-two-wheelers",
+      "title": "What's Stopping Banks from Backing EVs? (Outlook Business)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Credifin Limited, an EV financer.",
+      "statement": "Credifin is an EV financier.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Credifin"
+    },
+    {
+      "ref": "ev-108",
+      "url": "https://www.outlookbusiness.com/planet/sustainability/whats-stopping-banks-from-backing-evs-nbfc-financing-two-wheelers",
+      "title": "What's Stopping Banks from Backing EVs? (Outlook Business)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "That's why we have partnered only with select manufacturers, so that our customers get quality products that are sustainable in the long term for him",
+      "statement": "An EV financier manages product/battery risk today by restricting itself to select OEMs: a manual workaround.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8",
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": "Credifin"
+    },
+    {
+      "ref": "ev-109",
+      "url": "https://yourstory.com/2025/06/solving-the-last-mile-puzzle-how-nbfcs-are-democratising-evs",
+      "title": "Solving the last-mile puzzle: How NBFCs are democratising EV ownership (YourStory)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Accelerated Money for U (AMU) Leasing, a technology-driven NBFC that focuses on encouraging sustainable development.",
+      "statement": "AMU Leasing is an NBFC focused on sustainable (EV) finance.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "AMU Leasing"
+    },
+    {
+      "ref": "ev-110",
+      "url": "https://yourstory.com/2025/06/solving-the-last-mile-puzzle-how-nbfcs-are-democratising-evs",
+      "title": "Solving the last-mile puzzle: How NBFCs are democratising EV ownership (YourStory)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "In small towns like Gaya, Kanpur, or Guwahati, electric three-wheelers aren't just a mode of transport.",
+      "statement": "The AMU Leasing piece concerns e-3W lending in Indian tier II/III towns.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "AMU Leasing"
+    },
+    {
+      "ref": "ev-111",
+      "url": "https://etrio.in/",
+      "title": "Etrio | Electric cargo vehicles",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "We develop Electric Cargo Vehicles for India and other Emerging Markets.",
+      "statement": "Etrio builds electric cargo vehicles for India (and has offered leasing).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Etrio"
+    },
+    {
+      "ref": "ev-112",
+      "url": "https://etrio.in/",
+      "title": "Etrio | Electric cargo vehicles",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Build IoT enabled vehicles for advanced analytics. Data driven service model to enhance Customer Experience.",
+      "statement": "Etrio builds IoT-enabled vehicles with data-driven service.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [
+        "02c03433-bfa0-4b6c-81f4-f9a4290cea06"
+      ],
+      "company_name": "Etrio"
+    },
+    {
+      "ref": "ev-113",
+      "url": "https://www.outlookbusiness.com/planet/sustainability/whats-stopping-banks-from-backing-evs-nbfc-financing-two-wheelers",
+      "title": "What's Stopping Banks from Backing EVs? (Outlook Business)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "loans to finance EVs, particularly two- and three-wheelers, came from 11 non-banking finance companies (NBFCs)",
+      "statement": "Electric 2W/3W loans on the government e-Amrit portal come from 11 NBFCs: the NBFC buyer pool is small and identifiable.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "21da67ff-fdb9-4563-bb4b-796078be5ce7"
+      ],
+      "company_name": null
+    }
+  ],
+  "unknown_findings": [
+    {
+      "unknown_id": "1056d775-b9c2-4ec5-9b6f-49d1f12394c8",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "Fleets and lessors rely on OEM apps (Mahindra NEMO is free and shows battery status/SoC), onboard BMS readings and their own fleet OS tools; large lessors such as Alt Mobility, Revfin and Magenta built in-house telematics.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-37",
+            "ev-38",
+            "ev-41",
+            "ev-72",
+            "ev-85"
+          ]
+        },
+        {
+          "statement": "Onboard BMS capacity readings are often inaccurate; at one ~20,000-vehicle 3W fleet about 30% of BMS-flagged battery issues were false positives.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-18",
+            "ev-19"
+          ]
+        },
+        {
+          "statement": "Third-party tools are already sold: point-in-time diagnostic devices (BatteryOk in 1,700+ workshops, used by Zypp and Yulu), continuous analytics (Intellicar, iRasus, Ursaa, Fawkes, ION) and in-house inspection and certification at lessors (Autovert).",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-27",
+            "ev-28",
+            "ev-15",
+            "ev-16",
+            "ev-57",
+            "ev-46",
+            "ev-51",
+            "ev-53"
+          ]
+        },
+        {
+          "statement": "No source gave a fleet operator's own description of its degradation-diagnosis workflow; this needs interviews.",
+          "kind": "assumption",
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "unknown_id": "02c03433-bfa0-4b6c-81f4-f9a4290cea06",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "There is no legal framework for EV data ownership in India and OEMs resist sharing data; one analytics startup gets access through financiers/insurers and telematics partners.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-20",
+            "ev-21",
+            "ev-22"
+          ]
+        },
+        {
+          "statement": "Vendors get data with their own 4G device inside the pack or at the OBD port, and SoH is available only where the BMS supports it; portable testers work with or without CAN.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-24",
+            "ev-25",
+            "ev-26"
+          ]
+        },
+        {
+          "statement": "Organised fleets already collect telematics/CAN data (Bluwheelz, Yulu, NBFC post-disbursal monitoring), so the data often sits with the fleet or lender, not only the OEM.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-92",
+            "ev-103",
+            "ev-12",
+            "ev-05"
+          ]
+        },
+        {
+          "statement": "Draft Battery Pack Aadhaar rules would make producers upload battery dynamic data to a government portal for L-category batteries, but it is still a draft in the AIS process.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-61",
+            "ev-62",
+            "ev-63"
+          ]
+        }
+      ]
+    },
+    {
+      "unknown_id": "21da67ff-fdb9-4563-bb4b-796078be5ce7",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "Lenders bear the clearest monetary pain: banks lost money on defaulted e-rickshaw loans due to low residual values, and 2W/3W EV loans are 5-14% costlier with lower LTVs and shorter tenures.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-04",
+            "ev-03",
+            "ev-10"
+          ]
+        },
+        {
+          "statement": "Commercial EV customers worry about battery life and replacement cost, and lessors/financiers (Vidyut, Turno, LOHUM-backed Stride Green) absorb that risk through battery-as-a-service, buyback guarantees or put options.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-14",
+            "ev-45",
+            "ev-49"
+          ]
+        },
+        {
+          "statement": "Individual e-rickshaw drivers are cash-strapped and large e-2W rental fleets run on swap networks that own the battery, so neither is a likely direct payer.",
+          "kind": "inference",
+          "evidence_ids": [
+            "ev-30",
+            "ev-39"
+          ]
+        }
+      ]
+    },
+    {
+      "unknown_id": "e7a708d3-f9b1-4b91-87be-6790aa879257",
+      "status": "answered",
+      "summary": [
+        {
+          "statement": "Lenders lack a trusted way to value used batteries: residual value depends on battery SoH, and there is no used-battery health certification or mature resale market.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-02",
+            "ev-07",
+            "ev-09",
+            "ev-23"
+          ]
+        },
+        {
+          "statement": "They respond with higher rates, lower LTVs, shorter tenures, choosing only select OEMs, or transferring risk to third parties (LOHUM put option, recycler valuation, OEM/lessor buyback).",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-01",
+            "ev-10",
+            "ev-108",
+            "ev-49",
+            "ev-50",
+            "ev-45"
+          ]
+        },
+        {
+          "statement": "Some lenders already finance used e-3Ws (Shriram up to 90%) and some use paid IoT data to assess resale value (Vidyut via Intellicar).",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-99",
+            "ev-15"
+          ]
+        }
+      ]
+    },
+    {
+      "unknown_id": "c0766b23-8a7b-4264-839c-7a45fc930950",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "E-rickshaw lead-acid packs cost about INR 30,000 to replace each year; lithium packs cost about INR 90,000 upfront; batteries are about 40% of EV cost.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-29",
+            "ev-02"
+          ]
+        },
+        {
+          "statement": "Against the idea: LFP degrades about twice as slowly as NMC, one fleet dataset shows 85-88% SoH after 75,000 km, and leading e-3Ws carry 5-year/120,000 km warranties.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-33",
+            "ev-34",
+            "ev-32"
+          ]
+        },
+        {
+          "statement": "Unnecessary downtime from false BMS alarms is a real cost, but no source quantified downtime cost per vehicle in INR.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-18"
+          ]
+        }
+      ]
+    },
+    {
+      "unknown_id": "2340d880-a7fc-4d38-af43-e2d6b647464e",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "Public price anchors are low: one Indian battery-analytics vendor charges Rs 1,000-10,000 per vehicle per year (plus Rs 2,000-25,000 hardware) and had about 10 clients and Rs 70 lakh revenue; the leading OEM fleet app is free.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-16",
+            "ev-17",
+            "ev-38"
+          ]
+        },
+        {
+          "statement": "Money is flowing to risk-transfer rather than dashboards: LOHUM's residual-value put option and Turno's lease-plus-buyback model.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-49",
+            "ev-44",
+            "ev-45"
+          ]
+        },
+        {
+          "statement": "Financiers pay vendors for battery-health data (Vidyut uses Intellicar), but no source states what they pay.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-15"
+          ]
+        }
+      ]
+    }
+  ],
+  "hypothesis_update": null,
+  "new_unknowns": [
+    {
+      "question": "Will EV lessors and NBFCs pay a per-vehicle fee for independent SoH/residual-value reports, or do they only pay for risk transfer (put options, buyback guarantees)?",
+      "category": "budget",
+      "priority": "high"
+    },
+    {
+      "question": "Can an independent provider get BMS data for multi-OEM fleets through lessors/NBFCs that already install telematics, without OEM cooperation?",
+      "category": "other",
+      "priority": "high"
+    }
+  ],
+  "competitors": [
+    {
+      "ref": "comp-01",
+      "name": "Turno",
+      "url": "https://www.turnoev.com",
+      "kind": "direct",
+      "description": "Battery intelligence and lifecycle company that values commercial EV batteries and uses it to lease EVs with lower rates, longer tenures and buyback guarantees, then reuses batteries as storage.",
+      "evidence_refs": [
+        "ev-43",
+        "ev-44",
+        "ev-45"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-02",
+      "name": "Fawkes Energy",
+      "url": "https://www.fawkesenergy.com/",
+      "kind": "direct",
+      "description": "Independent battery intelligence platform: SoH/RUL, false-alarm reduction for fleets, residual-value forecasting for EV financiers, and a 2W/3W battery-health assessment device.",
+      "evidence_refs": [
+        "ev-46",
+        "ev-47",
+        "ev-48",
+        "ev-18",
+        "ev-21"
+      ],
+      "sentiment": [
+        {
+          "statement": "A ~20,000-vehicle 3W fleet case reports removing BMS false positives (about 30% of flagged issues).",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-18"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "comp-03",
+      "name": "iRasus Technologies (Preksha)",
+      "url": "https://www.irasus.com/",
+      "kind": "direct",
+      "description": "AI battery analytics SaaS with its own telematics hardware; markets resale/residual-value and loan-portfolio risk analytics.",
+      "pricing_note": "Hardware Rs 2,000-25,000; yearly subscription Rs 1,000-10,000 (stated to YourStory, 2025).",
+      "evidence_refs": [
+        "ev-16",
+        "ev-17",
+        "ev-25",
+        "ev-58"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-04",
+      "name": "Intellicar",
+      "url": "https://intellicar.in/",
+      "kind": "direct",
+      "description": "IoT/telematics platform for fleets, EV and battery OEMs, swap operators and financiers; used by an EV financier to track battery health and resale value.",
+      "evidence_refs": [
+        "ev-15",
+        "ev-56"
+      ],
+      "sentiment": [
+        {
+          "statement": "An EV financier says it helps with tracking battery health and assessing resale value.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-15"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "comp-05",
+      "name": "BatteryOk Technologies (EV Doctor)",
+      "url": "https://batteryok.in/",
+      "kind": "direct",
+      "description": "Portable 15-minute AI battery diagnostic device, works with or without CAN; used in 1,700+ workshops; clients include Zypp and Yulu.",
+      "evidence_refs": [
+        "ev-26",
+        "ev-27",
+        "ev-28"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-06",
+      "name": "Ursaa Energyworx",
+      "url": null,
+      "kind": "direct",
+      "description": "Fleet tracking plus battery telemetry/intelligence; SoH where the BMS supports it; 10,000+ scooters at one large aggregator.",
+      "evidence_refs": [
+        "ev-24",
+        "ev-57",
+        "ev-64"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-07",
+      "name": "ION Energy (Edison Analytics)",
+      "url": null,
+      "kind": "direct",
+      "description": "Cloud battery lifecycle analytics SaaS pitched at shared-mobility fleets, OEMs and pack makers.",
+      "evidence_refs": [
+        "ev-51"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-08",
+      "name": "LOHUM",
+      "url": null,
+      "kind": "service",
+      "description": "Battery recycler that underwrites battery residual value for financiers via put options and end-of-life valuation.",
+      "evidence_refs": [
+        "ev-06",
+        "ev-49",
+        "ev-50"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-09",
+      "name": "EMO Energy (SENS)",
+      "url": null,
+      "kind": "indirect",
+      "description": "Battery maker bundling a per-battery ageing model (SENS) with its packs for delivery fleets.",
+      "evidence_refs": [
+        "ev-34",
+        "ev-52"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-10",
+      "name": "Vecmocon Technologies",
+      "url": "https://www.vecmocon.com/",
+      "kind": "indirect",
+      "description": "BMS and vehicle-intelligence maker offering an SoH health card and data solutions for EV financiers and lessors.",
+      "evidence_refs": [
+        "ev-54",
+        "ev-55"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-11",
+      "name": "Mahindra NEMO (OEM app)",
+      "url": "https://mahindralastmilemobility.com/blogs/mahindra-nemo-app-complete-guide",
+      "kind": "indirect",
+      "description": "Free OEM connected app/fleet tool with battery status, SoC and range for Mahindra e-3Ws.",
+      "evidence_refs": [
+        "ev-37",
+        "ev-38"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-12",
+      "name": "Lessor in-house tools (Alt Fleet OS, Nexxgro portal, Revfin RevIoT)",
+      "url": null,
+      "kind": "manual",
+      "description": "Large lessors and financiers build their own telematics/asset-monitoring portals, some including residual value.",
+      "evidence_refs": [
+        "ev-41",
+        "ev-42",
+        "ev-72"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-13",
+      "name": "Autovert Elektra Assured",
+      "url": "https://www.autovert.in/",
+      "kind": "service",
+      "description": "Lessor-run used-EV inspection, certification and redeployment for 2W/3W/4W.",
+      "evidence_refs": [
+        "ev-53"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-14",
+      "name": "AVILOO (EU comparable)",
+      "url": "https://aviloo.com/en/",
+      "kind": "direct",
+      "description": "European independent battery certificate (3-minute test) for traders, lessors and fleets; the closest model for certified reports.",
+      "evidence_refs": [
+        "ev-59"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-15",
+      "name": "Recurrent (US comparable)",
+      "url": "https://www.recurrentauto.com/",
+      "kind": "direct",
+      "description": "US consumer/dealer battery tracking built on 50,000+ connected EVs.",
+      "evidence_refs": [
+        "ev-60"
+      ],
+      "sentiment": []
+    }
+  ],
+  "current_solutions": [
+    {
+      "statement": "Lenders price battery uncertainty into rates, LTVs and tenures, or limit lending to select OEMs.",
+      "kind": "fact",
+      "evidence_ids": [
+        "ev-01",
+        "ev-10",
+        "ev-108"
+      ]
+    },
+    {
+      "statement": "Residual-value risk is transferred: a recycler writes put options, lessors offer buybacks, and BaaS providers absorb battery-life risk.",
+      "kind": "fact",
+      "evidence_ids": [
+        "ev-49",
+        "ev-45",
+        "ev-14"
+      ]
+    },
+    {
+      "statement": "Operators use OEM apps, BMS readings and in-house fleet OS tools for battery visibility, and buy diagnostic devices or analytics from a crowded field of Indian vendors.",
+      "kind": "fact",
+      "evidence_ids": [
+        "ev-38",
+        "ev-41",
+        "ev-27",
+        "ev-16",
+        "ev-46"
+      ]
+    },
+    {
+      "statement": "E-2W rental fleets mostly use swap networks, which keep the battery with the swap operator.",
+      "kind": "inference",
+      "evidence_ids": [
+        "ev-39"
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "ref": "co-01",
+      "name": "Alt Mobility",
+      "website": "https://alt-mobility.com",
+      "icp_id": null,
+      "location": "New Delhi",
+      "industry": "EV leasing and asset management",
+      "description": "Largest e-3W-heavy EV lessor (16,000+ vehicles, ~60% 3W, Rs 350 cr AUM): carries battery residual risk on its own book.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-95"
+      },
+      "technologies": [
+        "Fleet OS (in-house)"
+      ],
+      "evidence_refs": [
+        "ev-94",
+        "ev-95",
+        "ev-96",
+        "ev-41"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 5,
+          "rationale": "Leases 16,000+ EVs, mostly three-wheelers, owning the residual risk.",
+          "evidence_refs": [
+            "ev-94",
+            "ev-96"
+          ]
+        },
+        "technology_fit": {
+          "rating": 3,
+          "rationale": "Runs its own Fleet OS with predictive maintenance alerts; may build rather than buy.",
+          "evidence_refs": [
+            "ev-41"
+          ]
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No problem-specific signal found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-02",
+      "name": "Nexxgro (formerly Stride Green)",
+      "website": "https://nexxgro.com",
+      "icp_id": null,
+      "location": "Delhi NCR",
+      "industry": "EV asset finance and leasing",
+      "description": "EV financier/lessor that already pays a recycler to value batteries and offers residual-value monitoring.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-80"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-78",
+        "ev-79",
+        "ev-80",
+        "ev-42",
+        "ev-49",
+        "ev-50"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 5,
+          "rationale": "Finances and leases L5 3W EVs and manages assets over their lifecycle.",
+          "evidence_refs": [
+            "ev-78",
+            "ev-79"
+          ]
+        },
+        "technology_fit": {
+          "rating": 4,
+          "rationale": "Has an asset-monitoring portal including residual value.",
+          "evidence_refs": [
+            "ev-42"
+          ]
+        },
+        "other_signals": {
+          "rating": 5,
+          "rationale": "Bought residual-value protection (LOHUM put option) and recycler valuation: proven spend on the problem.",
+          "evidence_refs": [
+            "ev-49",
+            "ev-50"
+          ]
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-03",
+      "name": "Vidyut",
+      "website": "https://vidyut.tech",
+      "icp_id": null,
+      "location": "Bengaluru",
+      "industry": "EV financing and battery-as-a-service",
+      "description": "EV financier (80% commercial) that unbundles the battery and already uses paid IoT data for battery health and resale value.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-104"
+      },
+      "technologies": [
+        "Intellicar"
+      ],
+      "evidence_refs": [
+        "ev-104",
+        "ev-14",
+        "ev-15"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 5,
+          "rationale": "Commercial-EV financier offering battery-as-a-service, so it holds battery risk.",
+          "evidence_refs": [
+            "ev-104",
+            "ev-14"
+          ]
+        },
+        "technology_fit": {
+          "rating": 4,
+          "rationale": "Uses Intellicar IoT for battery health and resale assessment.",
+          "evidence_refs": [
+            "ev-15"
+          ]
+        },
+        "other_signals": {
+          "rating": 5,
+          "rationale": "States commercial customers fear battery life and replacement cost; already buys battery-health data.",
+          "evidence_refs": [
+            "ev-14",
+            "ev-15"
+          ]
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-04",
+      "name": "Revfin",
+      "website": "https://revfin.in",
+      "icp_id": null,
+      "location": "New Delhi",
+      "industry": "EV lending NBFC platform",
+      "description": "Commercial EV lender with 57 fleet partners, its own telematics (RevIoT) and an EV/battery refurbishment hub.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-71"
+      },
+      "technologies": [
+        "RevIoT (in-house)"
+      ],
+      "evidence_refs": [
+        "ev-70",
+        "ev-71",
+        "ev-72",
+        "ev-73"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Finances commercial EVs across 25 states with 57 fleet partners.",
+          "evidence_refs": [
+            "ev-70",
+            "ev-73"
+          ]
+        },
+        "technology_fit": {
+          "rating": 3,
+          "rationale": "Runs RevIoT telematics with health alerts.",
+          "evidence_refs": [
+            "ev-72"
+          ]
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No problem-specific signal found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-05",
+      "name": "Ecofy",
+      "website": "https://www.ecofy.co.in",
+      "icp_id": null,
+      "location": "India (26 states)",
+      "industry": "Green-only retail NBFC",
+      "description": "Green NBFC financing e-2W/e-3W for drivers and fleet owners; backs lessor Autovert.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-75"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-74",
+        "ev-75",
+        "ev-81"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Finances electric 3Ws for drivers and fleet owners at scale (165,000+ customers).",
+          "evidence_refs": [
+            "ev-74",
+            "ev-75"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence about its telematics stack.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No problem-specific signal found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-06",
+      "name": "Autovert",
+      "website": "https://www.autovert.in",
+      "icp_id": null,
+      "location": "India",
+      "industry": "EV leasing and second-life EVs",
+      "description": "Lessor of 5,000+ EVs that inspects, certifies and redeploys used EVs: needs battery-condition data for resale.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-81"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-81",
+        "ev-53"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 5,
+          "rationale": "Leases EVs and runs a used-EV certification and redeployment business.",
+          "evidence_refs": [
+            "ev-81",
+            "ev-53"
+          ]
+        },
+        "technology_fit": {
+          "rating": 2,
+          "rationale": "Does in-house inspection with physical checks and data-backed review.",
+          "evidence_refs": [
+            "ev-53"
+          ]
+        },
+        "other_signals": {
+          "rating": 3,
+          "rationale": "Its second-life business depends on valuing used EVs.",
+          "evidence_refs": [
+            "ev-53"
+          ]
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-07",
+      "name": "Mufin Green Finance",
+      "website": "https://mufingreenfinance.com",
+      "icp_id": null,
+      "location": "New Delhi",
+      "industry": "Listed NBFC, EV financing",
+      "description": "NBFC with Rs 400+ crore EV AUM: residual value affects its recovery on defaults.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-83"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-82",
+        "ev-83"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Has Rs 350+ crore of EVs financed.",
+          "evidence_refs": [
+            "ev-82"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence about its telematics stack.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No problem-specific signal found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-08",
+      "name": "Three Wheels United",
+      "website": "https://www.threewheelsunited.com",
+      "icp_id": null,
+      "location": "India",
+      "industry": "EV financing for drivers",
+      "description": "Fintech-led lender (via an NBFC partner) for e-3W/e-2W drivers; 4,000+ vehicles financed.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-77"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-76",
+        "ev-77"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Finances light EVs for low-income drivers.",
+          "evidence_refs": [
+            "ev-76",
+            "ev-77"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence about its telematics stack.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No problem-specific signal found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-09",
+      "name": "Shriram Finance",
+      "website": "https://www.shriramfinance.in",
+      "icp_id": null,
+      "location": "India",
+      "industry": "Large NBFC, vehicle finance",
+      "description": "Large vehicle financier that lends on new and used e-3Ws and so must price used-battery risk.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-99"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-99"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Finances used electric 3Ws up to 90%.",
+          "evidence_refs": [
+            "ev-99"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence about its telematics stack.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No problem-specific signal found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-10",
+      "name": "Quiklyz (Mahindra Finance)",
+      "website": "https://www.quiklyz.com",
+      "icp_id": null,
+      "location": "Mumbai and other Indian cities",
+      "industry": "Vehicle leasing",
+      "description": "Mahindra Finance's leasing arm leasing 1,000+ e-3Ws to last-mile fleets.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-88"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-87",
+        "ev-88",
+        "ev-86"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Leases electric 3Ws to last-mile fleets.",
+          "evidence_refs": [
+            "ev-87"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence about its telematics stack.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No problem-specific signal found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-11",
+      "name": "Zypp Electric",
+      "website": "https://zypp.app",
+      "icp_id": null,
+      "location": "Gurugram",
+      "industry": "E-2W rental fleet",
+      "description": "~31,000 e-scooter rental fleet; already a client of a battery-diagnostics company.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-100"
+      },
+      "technologies": [
+        "BatteryOk EV Doctor"
+      ],
+      "evidence_refs": [
+        "ev-100",
+        "ev-28"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Runs a large e-2W fleet, though swap networks may hold battery risk.",
+          "evidence_refs": [
+            "ev-100"
+          ]
+        },
+        "technology_fit": {
+          "rating": 2,
+          "rationale": "Uses BatteryOk diagnostics.",
+          "evidence_refs": [
+            "ev-28"
+          ]
+        },
+        "other_signals": {
+          "rating": 3,
+          "rationale": "Already buys battery diagnostics.",
+          "evidence_refs": [
+            "ev-28"
+          ]
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-12",
+      "name": "Yulu",
+      "website": "https://www.yulu.bike",
+      "icp_id": null,
+      "location": "Bengaluru",
+      "industry": "E-2W rental fleet",
+      "description": "Large e-2W rental fleet with IoT hardware; listed as a battery-diagnostics client.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-102"
+      },
+      "technologies": [
+        "BatteryOk EV Doctor"
+      ],
+      "evidence_refs": [
+        "ev-102",
+        "ev-103",
+        "ev-28"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Operates a 30,000+ e-2W fleet.",
+          "evidence_refs": [
+            "ev-102"
+          ]
+        },
+        "technology_fit": {
+          "rating": 3,
+          "rationale": "Runs IoT vehicle hardware and an AI fleet system.",
+          "evidence_refs": [
+            "ev-103"
+          ]
+        },
+        "other_signals": {
+          "rating": 3,
+          "rationale": "Already buys battery diagnostics.",
+          "evidence_refs": [
+            "ev-28"
+          ]
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-13",
+      "name": "Hala Mobility",
+      "website": "https://www.halamobility.com",
+      "icp_id": null,
+      "location": "Hyderabad",
+      "industry": "E-2W rental fleet",
+      "description": "~21,100-vehicle rental fleet that prices by vehicle age and runs its own swap network.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-101"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-101",
+        "ev-39",
+        "ev-40"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Large e-2W fleet, but battery largely on swap networks.",
+          "evidence_refs": [
+            "ev-101",
+            "ev-39"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence about its telematics stack.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 1,
+          "rationale": "Prices rentals by vehicle age rather than battery health.",
+          "evidence_refs": [
+            "ev-40"
+          ]
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-14",
+      "name": "Bluwheelz",
+      "website": "https://bluwheelz.co.in",
+      "icp_id": null,
+      "location": "India (7 cities)",
+      "industry": "EV logistics fleet-as-a-service",
+      "description": "Runs 500+ commercial EVs for enterprises and already ingests CAN data; has fleet-partner investors who own vehicles.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-93"
+      },
+      "technologies": [
+        "CAN telemetry"
+      ],
+      "evidence_refs": [
+        "ev-91",
+        "ev-92",
+        "ev-93"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Operates 500+ commercial EVs for 80+ clients.",
+          "evidence_refs": [
+            "ev-91"
+          ]
+        },
+        "technology_fit": {
+          "rating": 4,
+          "rationale": "Already collects CAN data from every vehicle.",
+          "evidence_refs": [
+            "ev-92"
+          ]
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No problem-specific signal found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-15",
+      "name": "Magenta Mobility",
+      "website": "https://www.magentamobility.com",
+      "icp_id": null,
+      "location": "India",
+      "industry": "Electric logistics fleet",
+      "description": "Electric logistics operator with its own IoT fleet analytics; leases e-3Ws via Quiklyz.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-86"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-84",
+        "ev-85",
+        "ev-86"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Runs a 100% electric delivery fleet.",
+          "evidence_refs": [
+            "ev-84"
+          ]
+        },
+        "technology_fit": {
+          "rating": 3,
+          "rationale": "Has in-house AI/IoT fleet analytics.",
+          "evidence_refs": [
+            "ev-85"
+          ]
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No problem-specific signal found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-16",
+      "name": "MoEVing",
+      "website": "https://moeving.com",
+      "icp_id": null,
+      "location": "India",
+      "industry": "EV rental for last-mile delivery",
+      "description": "Rents electric 2W/3W/4W to e-commerce/logistics firms; offers driver-cum-owner and lifecycle management.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-97"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-97",
+        "ev-98",
+        "ev-86"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "EV rental fleet with driver-cum-owner and lifecycle management programs.",
+          "evidence_refs": [
+            "ev-97",
+            "ev-98"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence about its telematics stack.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No problem-specific signal found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-17",
+      "name": "EVeez",
+      "website": "https://eveez.in",
+      "icp_id": null,
+      "location": "Gurugram",
+      "industry": "E-bike subscription for businesses",
+      "description": "E-bike subscription fleet for delivery businesses.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-90"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-89",
+        "ev-90"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Owns and subscribes e-bikes to businesses.",
+          "evidence_refs": [
+            "ev-89"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence about its telematics stack.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No problem-specific signal found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-18",
+      "name": "Akasa Finance",
+      "website": "https://www.akasafinance.com",
+      "icp_id": null,
+      "location": "Delhi NCR",
+      "industry": "E-3W financier",
+      "description": "Disburses e-rickshaw/e-auto loans through Delhi NCR dealers.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-105"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-105",
+        "ev-106"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Finances e-3Ws through dealers.",
+          "evidence_refs": [
+            "ev-105"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence about its telematics stack.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No problem-specific signal found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-19",
+      "name": "Credifin",
+      "website": "https://www.credifin.in",
+      "icp_id": null,
+      "location": "India",
+      "industry": "EV financier",
+      "description": "EV financier that manages product risk by partnering only with select manufacturers.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-106"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-107",
+        "ev-108",
+        "ev-106"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Lends on EVs.",
+          "evidence_refs": [
+            "ev-107"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence about its telematics stack.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 3,
+          "rationale": "Mitigates battery/product risk manually by restricting OEMs.",
+          "evidence_refs": [
+            "ev-108"
+          ]
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-20",
+      "name": "AMU Leasing",
+      "website": "https://www.amuleasing.com",
+      "icp_id": null,
+      "location": "India",
+      "industry": "EV-focused NBFC",
+      "description": "NBFC lending on e-3Ws in tier II/III towns; says battery residual value is unclear.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-110"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-109",
+        "ev-110",
+        "ev-11",
+        "ev-12"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "NBFC financing e-3Ws.",
+          "evidence_refs": [
+            "ev-109",
+            "ev-110"
+          ]
+        },
+        "technology_fit": {
+          "rating": 2,
+          "rationale": "Says NBFCs use telematics after disbursal.",
+          "evidence_refs": [
+            "ev-12"
+          ]
+        },
+        "other_signals": {
+          "rating": 3,
+          "rationale": "Names unclear battery residual value as a lending risk.",
+          "evidence_refs": [
+            "ev-11"
+          ]
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-21",
+      "name": "Etrio",
+      "website": "https://etrio.in",
+      "icp_id": null,
+      "location": "India",
+      "industry": "Electric cargo vehicle maker and lessor",
+      "description": "Cargo e-3W/eLCV maker with IoT-enabled vehicles that has offered leasing.",
+      "size_estimate": null,
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-111"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-111",
+        "ev-112"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 2,
+          "rationale": "OEM rather than pure fleet; has IoT data.",
+          "evidence_refs": [
+            "ev-111"
+          ]
+        },
+        "technology_fit": {
+          "rating": 3,
+          "rationale": "Builds IoT-enabled vehicles for analytics.",
+          "evidence_refs": [
+            "ev-112"
+          ]
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No problem-specific signal found.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    }
+  ]
+}
