@@ -1,0 +1,908 @@
+{
+  "meta": {
+    "schema_version": "1.2",
+    "method_version": "3",
+    "idea_id": "89fcfc10-556f-47f5-b4cf-dbda8ad145c1",
+    "researcher": "claude-code",
+    "started_at": "2026-12-06T09:00:00Z",
+    "finished_at": "2026-12-06T10:30:00Z",
+    "queries": [],
+    "notes": "Supplemental pack: verifies a Gemini Deep Research report. Only claims whose cited page was fetched with Preuve's fetcher and contained the passage verbatim are included; no new searches. 33 claims checked: 18 verified, 2 not on page, 13 unfetchable (robots/PDF/403/empty). Several verified sources are vendor/SEO blogs (Marqstats, ev.care, EVXpertz, Credifin) and are low-authority."
+  },
+  "evidence": [
+    {
+      "ref": "ev-g01",
+      "url": "https://www.imarcengineering.com/news/exponent-energy-ev-charging-infrastructure-india",
+      "title": "Exponent Energy Raises INR 200 Crore (IMARC Engineering)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Exponent ONE, a financing and asset-management business that underwrites loans for EV fleet operators using Exponent's proprietary battery health data as the primary credit underwriting input.",
+      "statement": "Exponent Energy runs its own lending arm that underwrites fleet loans on its proprietary battery health data: a vertically integrated alternative to buying third-party SoH reports.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "82bd88a4-f0e5-4880-8faf-8971396dc253",
+        "21da67ff-fdb9-4563-bb4b-796078be5ce7"
+      ],
+      "company_name": "Exponent Energy"
+    },
+    {
+      "ref": "ev-g02",
+      "url": "https://bioenergytimes.com/tata-motors-partners-with-turno-to-offer-financing-and-buyback-support-for-electric-commercial-vehicles/",
+      "title": "Tata Motors partners with Turno (BioEnergy Times)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "customers will have access to faster loan disbursements, flexible repayment options and an assured buyback guarantee of 25%",
+      "statement": "Tata Motors' electric small commercial vehicle buyers get financing with a 25% assured buyback guarantee via Turno: residual-value risk is being solved with a guarantee (risk transfer).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "82bd88a4-f0e5-4880-8faf-8971396dc253",
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": "Turno"
+    },
+    {
+      "ref": "ev-g03",
+      "url": "https://bioenergytimes.com/tata-motors-partners-with-turno-to-offer-financing-and-buyback-support-for-electric-commercial-vehicles/",
+      "title": "Tata Motors partners with Turno (BioEnergy Times)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Turno would leverage its expertise in battery intelligence and EV lifecycle management, along with its buyback programme, to provide greater certainty around vehicle ownership and resale",
+      "statement": "Turno pairs battery intelligence with a buyback programme to give certainty on resale.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "82bd88a4-f0e5-4880-8faf-8971396dc253",
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": "Turno"
+    },
+    {
+      "ref": "ev-g04",
+      "url": "https://auto.economictimes.indiatimes.com/news/auto-technology/zypp-electric-unveils-fleeteaseai-the-future-of-ai-driven-fleet-management-in-india/125735527",
+      "title": "Zypp Electric launches AI-powered FleetEase platform (ET Auto)",
+      "source_type": "news",
+      "published_at": "2025-12-03",
+      "quote": "Zypp Electric said FleetEase.ai has managed more than 30,000 vehicles across 500,000 daily deliveries",
+      "statement": "Large fleet operator Zypp built its own fleet platform (battery data included) and sells it to other operators.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8"
+      ],
+      "company_name": "Zypp Electric"
+    },
+    {
+      "ref": "ev-g05",
+      "url": "https://auto.economictimes.indiatimes.com/news/auto-technology/zypp-electric-unveils-fleeteaseai-the-future-of-ai-driven-fleet-management-in-india/125735527",
+      "title": "Zypp Electric launches AI-powered FleetEase platform (ET Auto)",
+      "source_type": "news",
+      "published_at": "2025-12-03",
+      "quote": "FleetEase.ai consolidates all fleet operations into a single dashboard, integrating real-time data from GPS devices, drivers, trips, vendors, batteries and payments.",
+      "statement": "FleetEase.ai integrates battery data alongside GPS, trips and payments.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "1056d775-b9c2-4ec5-9b6f-49d1f12394c8"
+      ],
+      "company_name": "Zypp Electric"
+    },
+    {
+      "ref": "ev-g06",
+      "url": "https://tapfin.in/ev-residual-value/",
+      "title": "A Clearer View of Your EV's Value | TapFin",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "TapFin is bringing battery health, real-world usage and market conditions together to help businesses understand EV residual value.",
+      "statement": "TapFin announces an upcoming EV residual-value product combining battery health, usage and market data: a direct, pre-launch competitor.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "82bd88a4-f0e5-4880-8faf-8971396dc253",
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": "TapFin"
+    },
+    {
+      "ref": "ev-g07",
+      "url": "https://tapfin.in/ev-residual-value/",
+      "title": "A Clearer View of Your EV's Value | TapFin",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Use EV residual value as an input for financing assessments, collateral monitoring and resale.",
+      "statement": "TapFin targets lenders with residual value for financing, collateral monitoring and resale.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": "TapFin"
+    },
+    {
+      "ref": "ev-g08",
+      "url": "https://marqstats.com/reports/india-fleet-management-software-market/",
+      "title": "India Fleet Management Software Market 2026-2030 | Marqstats",
+      "source_type": "report",
+      "published_at": null,
+      "quote": "Blended annual software revenue per vehicle moves from USD 34.00 in 2021 to USD 40.00 in 2025 (INR 3,480, or INR 290 a month)",
+      "statement": "A market-research vendor estimates blended Indian fleet-software revenue at about INR 290 per vehicle per month in 2025.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "2340d880-a7fc-4d38-af43-e2d6b647464e"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g09",
+      "url": "https://marqstats.com/reports/india-fleet-management-software-market/",
+      "title": "India Fleet Management Software Market 2026-2030 | Marqstats",
+      "source_type": "report",
+      "published_at": null,
+      "quote": "Compliance plans run about INR 150 to 250 per vehicle per month, operational CAN-bus plans INR 300 to 500",
+      "statement": "Marqstats prices CAN-bus fleet software plans at INR 300 to 500 per vehicle per month.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "2340d880-a7fc-4d38-af43-e2d6b647464e"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g10",
+      "url": "https://marqstats.com/reports/india-fleet-management-software-market/",
+      "title": "India Fleet Management Software Market 2026-2030 | Marqstats",
+      "source_type": "report",
+      "published_at": null,
+      "quote": "Most own one to five trucks, pay monthly and churn when cash is tight, which raises acquisition costs for platforms selling below the enterprise tier.",
+      "statement": "Small fleet owners churn when cash is tight, raising acquisition costs below the enterprise tier.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "2340d880-a7fc-4d38-af43-e2d6b647464e"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g11",
+      "url": "https://marqstats.com/reports/india-fleet-management-software-market/",
+      "title": "India Fleet Management Software Market 2026-2030 | Marqstats",
+      "source_type": "report",
+      "published_at": null,
+      "quote": "Factory units remove the hardware barrier to a software subscription, so OEM-embedded platforms grow at 33.51% a year in the Marqstats forecast.",
+      "statement": "Marqstats forecasts OEM-embedded fleet platforms growing faster (33.51% a year) because factory units remove the hardware barrier.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "383ada28-18dd-4db3-adee-019a48b57f66",
+        "02c03433-bfa0-4b6c-81f4-f9a4290cea06"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g12",
+      "url": "https://ev.care/blog/ev-fleet-telematics-tracking-india",
+      "title": "EV Fleet Telematics & Tracking in India: Operator Guide (ev.care)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Richer fleet analytics, EV battery dashboards, and compliance tooling typically land in the Rs 250–600 per vehicle per month band",
+      "statement": "EV battery dashboards are priced around Rs 250-600 per vehicle per month in India, per an operator guide.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "2340d880-a7fc-4d38-af43-e2d6b647464e"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g13",
+      "url": "https://ev.care/blog/ev-fleet-telematics-tracking-india",
+      "title": "EV Fleet Telematics & Tracking in India: Operator Guide (ev.care)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "EV-aware CAN/OBD devices with battery telemetry sit higher, often Rs 6,000–12,000+ depending on capability.",
+      "statement": "Retrofit EV-aware CAN/OBD devices with battery telemetry cost about Rs 6,000-12,000+.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "02c03433-bfa0-4b6c-81f4-f9a4290cea06",
+        "2340d880-a7fc-4d38-af43-e2d6b647464e"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g14",
+      "url": "https://ev.care/blog/ev-fleet-telematics-tracking-india",
+      "title": "EV Fleet Telematics & Tracking in India: Operator Guide (ev.care)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "Many low-cost e-rickshaws and older units do not expose clean BMS data, so deep SoC/SoH telemetry may be limited to what the device can infer.",
+      "statement": "Low-cost e-rickshaws often lack clean BMS data, limiting SoH telemetry.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "02c03433-bfa0-4b6c-81f4-f9a4290cea06",
+        "383ada28-18dd-4db3-adee-019a48b57f66"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g15",
+      "url": "https://timestech.in/aviloo-launches-worlds-largest-independent-ev-battery-study/",
+      "title": "AVILOO Launches World's Largest Independent EV Battery Study (TimesTech)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Leasing majors Ayvens and Arval use AVILOO as part of their end-of-lease remarketing process.",
+      "statement": "In Europe, large lessors use an independent battery-health test for end-of-lease remarketing: lessors do buy third-party SoH checks there.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "82bd88a4-f0e5-4880-8faf-8971396dc253"
+      ],
+      "company_name": "AVILOO"
+    },
+    {
+      "ref": "ev-g16",
+      "url": "https://timestech.in/aviloo-launches-worlds-largest-independent-ev-battery-study/",
+      "title": "AVILOO Launches World's Largest Independent EV Battery Study (TimesTech)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "If the battery falls below that limit, buyers receive £2,700 in the UK ($3,600) and €3,000 in most European countries.",
+      "statement": "AVILOO adds a cash-backed battery warranty on top of its test: the comparable monetises risk transfer as well as reports.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "82bd88a4-f0e5-4880-8faf-8971396dc253"
+      ],
+      "company_name": "AVILOO"
+    },
+    {
+      "ref": "ev-g17",
+      "url": "https://www.recurrentauto.com/questions/recurrent-free",
+      "title": "Is Recurrent free? (Recurrent)",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Recurrent gets a small fee from the dealership if they buy the car. The seller does not pay anything for this service.",
+      "statement": "Recurrent (US) earns dealer referral fees rather than charging sellers for reports.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "82bd88a4-f0e5-4880-8faf-8971396dc253"
+      ],
+      "company_name": "Recurrent"
+    },
+    {
+      "ref": "ev-g18",
+      "url": "https://www.recurrentauto.com/questions/recurrent-free",
+      "title": "Is Recurrent free? (Recurrent)",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Recurrent Connect is $60 per year.",
+      "statement": "Recurrent's owner subscription is priced at $60 per year.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [
+        "82bd88a4-f0e5-4880-8faf-8971396dc253"
+      ],
+      "company_name": "Recurrent"
+    },
+    {
+      "ref": "ev-g19",
+      "url": "https://evxpertz.com/blogs/ev-resale-market-challenges-india",
+      "title": "Used EV Market Challenges India (EVXpertz)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "In our survey of 500+ used EV seekers in 2025, 73% said they would consider a second-hand EV only if the … battery has minimum 3 years of warranty left or a certified SoH report.",
+      "statement": "A vendor survey reports 73% of used-EV seekers want remaining warranty or a certified SoH report (retail buyers, not fleets; method unpublished).",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g20",
+      "url": "https://evxpertz.com/blogs/ev-resale-market-challenges-india",
+      "title": "Used EV Market Challenges India (EVXpertz)",
+      "source_type": "forum",
+      "published_at": null,
+      "quote": "I sold 15 used e-autos last year. Buyers only cared about replacement battery cost and how many months … of running I can guarantee. No one asked for an OBD report",
+      "statement": "A Bengaluru fleet operator quoted by a blog says used e-auto buyers asked about battery cost and guaranteed running, not diagnostic reports.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257",
+        "82bd88a4-f0e5-4880-8faf-8971396dc253"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g21",
+      "url": "https://www.credif.in/used-ev-loan-india/",
+      "title": "Used EV Loan 2026 (Credifin)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "NBFCs do finance used e-rickshaws but the tenure is short — usually 18-24 months — and rates are 16-18% reflecting the higher operational wear. Down payment expectation is 30-35% rather than 20% for new.",
+      "statement": "Used e-rickshaw loans carry 16-18% rates, 18-24 month tenures and 30-35% down payments.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g22",
+      "url": "https://www.credif.in/used-ev-loan-india/",
+      "title": "Used EV Loan 2026 (Credifin)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "That's about 2-3% higher than new EV loans because of the additional asset risk on a used vehicle.",
+      "statement": "A lender attributes a 2-3% rate premium on used EV loans to the extra asset risk.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257",
+        "21da67ff-fdb9-4563-bb4b-796078be5ce7"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g23",
+      "url": "https://www.credif.in/used-ev-loan-india/",
+      "title": "Used EV Loan 2026 (Credifin)",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "The actual market is local — vehicle markets in Ghaziabad, Meerut, Lucknow, Ludhiana have specific lots where used e-rickshaws change hands.",
+      "statement": "Used e-rickshaw trade happens in local physical lots, not online platforms.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g24",
+      "url": "https://auto.economictimes.indiatimes.com/news/auto-components/piaggio-offers-battery-subscription-model-for-ape-electric-3w-at-inr-2-59-lakh/109727785",
+      "title": "Piaggio offers Ape electric 3W with battery subscription model (ET Auto)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Piaggio is taking full responsibility for battery health, offering peace of mind for long-term EV ownership",
+      "statement": "Piaggio's battery subscription moves battery-health risk onto the OEM, removing it from the operator.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "82bd88a4-f0e5-4880-8faf-8971396dc253",
+        "21da67ff-fdb9-4563-bb4b-796078be5ce7"
+      ],
+      "company_name": "Piaggio"
+    },
+    {
+      "ref": "ev-g25",
+      "url": "https://roadcast.in/blog/fleet-management-software-cost-india.html",
+      "title": "Fleet Management Software Cost in India (2026) | Roadcast",
+      "source_type": "industry_publication",
+      "published_at": null,
+      "quote": "if you run a large fleet, per-vehicle SaaS fees can exceed ₹1.5–3 lakhs annually — at that scale, a custom-built, one-time software investment often becomes more cost-effective.",
+      "statement": "A telematics vendor says large fleets find per-vehicle SaaS fees costly enough to consider custom software.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "2340d880-a7fc-4d38-af43-e2d6b647464e"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-g26",
+      "url": "https://cfo.economictimes.indiatimes.com/news/strategy-operations/manba-finance-enters-ev-battery-financing-launches-battery-replacement-loans-for-electric-three-wheelers/132556766",
+      "title": "Manba Finance Enters EV Battery Financing (ET CFO)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "The lithium-ion battery is the heart of an electric three-wheeler and typically the single largest recurring expense for its owner-operator, with a working life materially shorter than that of the vehicle itself.",
+      "statement": "A listed NBFC says the battery is the e-3W owner's largest recurring expense, with a working life shorter than the vehicle's.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "21da67ff-fdb9-4563-bb4b-796078be5ce7",
+        "c0766b23-8a7b-4264-839c-7a45fc930950"
+      ],
+      "company_name": "Manba Finance"
+    },
+    {
+      "ref": "ev-g27",
+      "url": "https://cfo.economictimes.indiatimes.com/news/strategy-operations/manba-finance-enters-ev-battery-financing-launches-battery-replacement-loans-for-electric-three-wheelers/132556766",
+      "title": "Manba Finance Enters EV Battery Financing (ET CFO)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Manba Finance Limited (NSE: MANBA | BSE: 544242), a leading NBFC in vehicle financing, today announced the launch of its Battery Replacement Financing product",
+      "statement": "Manba Finance launched battery replacement loans for e-3Ws.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "21da67ff-fdb9-4563-bb4b-796078be5ce7"
+      ],
+      "company_name": "Manba Finance"
+    },
+    {
+      "ref": "ev-g28",
+      "url": "https://cfo.economictimes.indiatimes.com/news/strategy-operations/manba-finance-enters-ev-battery-financing-launches-battery-replacement-loans-for-electric-three-wheelers/132556766",
+      "title": "Manba Finance Enters EV Battery Financing (ET CFO)",
+      "source_type": "news",
+      "published_at": null,
+      "quote": "Technology-led process -- digital onboarding, e-mandate based repayments and IoT-enabled batteries.",
+      "statement": "Manba's battery loans require IoT-enabled batteries: lender-side battery data exists.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "383ada28-18dd-4db3-adee-019a48b57f66",
+        "21da67ff-fdb9-4563-bb4b-796078be5ce7"
+      ],
+      "company_name": "Manba Finance"
+    },
+    {
+      "ref": "ev-g29",
+      "url": "https://everestfleet.com/fleet-management-company/",
+      "title": "Everest Fleet",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "It owns 23,500+ CNG and electric cars in Mumbai, Delhi NCR, Bengaluru, Hyderabad, Chennai, Pune and Kolkata",
+      "statement": "Everest Fleet owns a 23,500+ CNG and electric car fleet across seven Indian cities.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Everest Fleet"
+    },
+    {
+      "ref": "ev-g30",
+      "url": "https://everestfleet.com/fleet-management-company/",
+      "title": "Everest Fleet",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Ownership. Drivers on Drive To Own and Own Now own the car at the end of the term.",
+      "statement": "Everest Fleet runs drive-to-own programmes.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Everest Fleet"
+    },
+    {
+      "ref": "ev-g31",
+      "url": "https://astranovamobility.com/",
+      "title": "Astranova Mobility",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Astranova offers customised operating leases and financing solutions enabling you to build your business the way you want to",
+      "statement": "Astranova Mobility leases and finances EV fleets.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Astranova Mobility"
+    },
+    {
+      "ref": "ev-g32",
+      "url": "https://astranovamobility.com/",
+      "title": "Astranova Mobility",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "Astranova's state of the art refurbishment capabilities allow us to offer certified renewed vehicles with warranty, on lease",
+      "statement": "Astranova refurbishes and redeploys used EVs with warranty, so it values used assets.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "medium",
+      "unknown_ids": [
+        "e7a708d3-f9b1-4b91-87be-6790aa879257"
+      ],
+      "company_name": "Astranova Mobility"
+    },
+    {
+      "ref": "ev-g33",
+      "url": "https://astranovamobility.com/",
+      "title": "Astranova Mobility",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "The EV Revolution in India has just begun",
+      "statement": "Astranova positions itself in the Indian EV market.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Astranova Mobility"
+    },
+    {
+      "ref": "ev-g34",
+      "url": "https://evfin.co/",
+      "title": "evfin",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "To be India's leading sustainability-focused financial platform",
+      "statement": "evfin is an Indian EV financing platform.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "evfin"
+    },
+    {
+      "ref": "ev-g35",
+      "url": "https://evfin.co/",
+      "title": "evfin",
+      "source_type": "company_site",
+      "published_at": null,
+      "quote": "We offer comprehensive solutions, from vehicle loans to charging infrastructure financing",
+      "statement": "evfin offers EV vehicle loans.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "evfin"
+    }
+  ],
+  "unknown_findings": [
+    {
+      "unknown_id": "82bd88a4-f0e5-4880-8faf-8971396dc253",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "In India, the visible market answers lean toward risk transfer: a 25% assured buyback (Tata Motors with Turno) and an OEM battery subscription that takes on battery-health responsibility (Piaggio).",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g02",
+            "ev-g24"
+          ]
+        },
+        {
+          "statement": "In Europe, leasing majors Ayvens and Arval use an independent battery test in end-of-lease remarketing, and that provider also offers a cash-backed battery warranty.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g15",
+            "ev-g16"
+          ]
+        },
+        {
+          "statement": "No Indian lessor or NBFC was found publicly paying a per-vehicle fee for third-party SoH reports.",
+          "kind": "assumption",
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "unknown_id": "2340d880-a7fc-4d38-af43-e2d6b647464e",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "Published Indian price points: blended fleet software about INR 290 per vehicle per month, CAN-bus plans INR 300-500, and EV battery dashboards Rs 250-600 per vehicle per month.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g08",
+            "ev-g09",
+            "ev-g12"
+          ]
+        },
+        {
+          "statement": "Small operators churn when cash is tight, and large fleets may prefer custom software over per-vehicle fees.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g10",
+            "ev-g25"
+          ]
+        }
+      ]
+    },
+    {
+      "unknown_id": "e7a708d3-f9b1-4b91-87be-6790aa879257",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "A lender guide says used e-rickshaw loans run 16-18% over 18-24 months with 30-35% down, and used EV loans cost about 2-3% more than new ones because of asset risk.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g21",
+            "ev-g22"
+          ]
+        },
+        {
+          "statement": "Evidence on demand for certified SoH is mixed: a vendor survey says 73% of used-EV seekers want warranty or a certified SoH report, while a quoted e-auto fleet seller says buyers never asked for an OBD report.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g19",
+            "ev-g20"
+          ]
+        }
+      ]
+    },
+    {
+      "unknown_id": "02c03433-bfa0-4b6c-81f4-f9a4290cea06",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "Many low-cost e-rickshaws do not expose clean BMS data, and EV-aware CAN/OBD retrofit devices cost about Rs 6,000-12,000+.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g14",
+            "ev-g13"
+          ]
+        }
+      ]
+    },
+    {
+      "unknown_id": "21da67ff-fdb9-4563-bb4b-796078be5ce7",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "A listed NBFC calls the battery the e-3W owner-operator's largest recurring expense, launched battery replacement loans, and requires IoT-enabled batteries for them.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-g26",
+            "ev-g27",
+            "ev-g28"
+          ]
+        }
+      ]
+    }
+  ],
+  "hypothesis_update": null,
+  "new_unknowns": [],
+  "competitors": [
+    {
+      "ref": "comp-g01",
+      "name": "Exponent Energy (Exponent ONE)",
+      "url": "https://www.exponent.energy",
+      "kind": "indirect",
+      "description": "Vertically integrated fast-charging/battery company whose lending arm underwrites fleet loans on its own battery health data.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-g01"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-g02",
+      "name": "TapFin",
+      "url": "https://tapfin.in",
+      "kind": "direct",
+      "description": "Pre-launch EV residual-value product combining battery health, usage and market data for lenders, fleets and OEMs.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-g06",
+        "ev-g07"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-g03",
+      "name": "Piaggio battery subscription",
+      "url": "https://piaggio-cv.co.in",
+      "kind": "indirect",
+      "description": "OEM battery subscription where the OEM takes responsibility for battery health.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-g24"
+      ],
+      "sentiment": []
+    }
+  ],
+  "current_solutions": [
+    {
+      "statement": "Some OEMs and partners transfer battery and resale risk instead of selling data: Piaggio's battery subscription takes responsibility for battery health, and Tata Motors' Turno tie-up offers a 25% assured buyback.",
+      "kind": "fact",
+      "evidence_ids": [
+        "ev-g24",
+        "ev-g02"
+      ]
+    },
+    {
+      "statement": "Vertically integrated players use their own battery data for credit (Exponent ONE), and large fleets build their own platforms with battery data (Zypp FleetEase.ai).",
+      "kind": "fact",
+      "evidence_ids": [
+        "ev-g01",
+        "ev-g04",
+        "ev-g05"
+      ]
+    },
+    {
+      "statement": "Used e-rickshaw trade happens in local lots, and a quoted fleet seller says buyers asked about battery cost and guaranteed running, not diagnostic reports.",
+      "kind": "fact",
+      "evidence_ids": [
+        "ev-g23",
+        "ev-g20"
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "ref": "co-g01",
+      "name": "Everest Fleet",
+      "website": "https://everestfleet.com",
+      "icp_id": null,
+      "location": "Mumbai, Delhi NCR, Bengaluru, Hyderabad, Chennai, Pune, Kolkata",
+      "industry": "Ride-hailing fleet operator (CNG and electric cars), drive-to-own",
+      "description": "Large drive-to-own fleet including electric cars; fits the leasing/drive-to-own ICP, though cars rather than 2W/3W.",
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-g29"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-g29",
+        "ev-g30"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Drive-to-own fleet operator, but mostly cars and CNG",
+          "evidence_refs": [
+            "ev-g29",
+            "ev-g30"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No evidence",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-g02",
+      "name": "Astranova Mobility",
+      "website": "https://astranovamobility.com",
+      "icp_id": null,
+      "location": "India",
+      "industry": "EV leasing and asset management",
+      "description": "EV lessor that refurbishes and redeploys used EVs, so it has a direct stake in battery and residual value.",
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-g33"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-g31",
+        "ev-g32",
+        "ev-g33"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "EV operating leases plus refurbishment of used assets",
+          "evidence_refs": [
+            "ev-g31",
+            "ev-g32"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No evidence",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-g03",
+      "name": "evfin",
+      "website": "https://evfin.co",
+      "icp_id": null,
+      "location": "India",
+      "industry": "EV financing platform",
+      "description": "EV-focused financier; fits the NBFC/financier ICP.",
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-g34"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-g34",
+        "ev-g35"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "EV loan provider",
+          "evidence_refs": [
+            "ev-g35"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No evidence",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-g04",
+      "name": "Manba Finance",
+      "website": "https://www.manbafinance.com",
+      "icp_id": null,
+      "location": "Mumbai, Maharashtra",
+      "industry": "Listed vehicle-finance NBFC",
+      "description": "NBFC financing e-3Ws that launched battery replacement loans on IoT-enabled batteries: a direct buyer of battery-health risk signals.",
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-g27"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-g26",
+        "ev-g27",
+        "ev-g28"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 5,
+          "rationale": "NBFC lending against e-3W batteries",
+          "evidence_refs": [
+            "ev-g26",
+            "ev-g27"
+          ]
+        },
+        "technology_fit": {
+          "rating": 3,
+          "rationale": "Requires IoT-enabled batteries",
+          "evidence_refs": [
+            "ev-g28"
+          ]
+        },
+        "other_signals": {
+          "rating": 4,
+          "rationale": "Names battery end-of-life as a threat to borrower earnings",
+          "evidence_refs": [
+            "ev-g26"
+          ]
+        }
+      },
+      "contacts": []
+    }
+  ]
+}
