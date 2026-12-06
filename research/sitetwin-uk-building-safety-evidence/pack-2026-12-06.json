@@ -1,0 +1,1686 @@
+{
+ "meta": {
+  "schema_version": "1.2",
+  "method_version": "3",
+  "idea_id": "ac787d2c-5b94-406f-bbc9-02f783259d16",
+  "researcher": "claude-code",
+  "started_at": "2026-12-06T10:00:00Z",
+  "finished_at": "2026-12-06T12:00:00Z",
+  "queries": [
+   "(no web searches) verification of URLs cited in a Gemini Deep Research report: sitetwin-uk.txt"
+  ],
+  "notes": "Built by verifying a Gemini Deep Research report. Lean pass: 40 Gemini claims checked from 33 cited pages, plus 10 prospect firms named in the report. Every quote was copied verbatim from Preuve's fetcher output. Claims not on the page, unfetchable sources (gov.uk/parliament PDFs, legislation.gov.uk, BlockPro, Wates) and Gemini's own estimates and calculations were dropped. No research beyond the report. Prospects are mostly passive-fire subcontractors (the secondary ICP), because the principal-contractor sites named in the report (Wates, Mount Anvil) were unfetchable. Contacts were deliberately left empty."
+ },
+ "evidence": [
+  {
+   "ref": "ev-01",
+   "url": "https://buildingsafety.campaign.gov.uk/building-safety-regulator-making-buildings-safer/the-building-control-authority/gateway-three-the-final-safety-gate-before-occupation/",
+   "title": "Building Safety Regulator, Gateway Three: the final safety gate",
+   "source_type": "other",
+   "published_at": null,
+   "quote": "Without Building Safety Regulator (BSR) approval, no resident can legally move in. Moving people in beforehand is a criminal offence.",
+   "statement": "Occupying a new higher-risk building before BSR Gateway 3 approval is a criminal offence, so the completion certificate gates revenue.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "high",
+   "unknown_ids": [
+    "66822cc9-2605-4a1c-b948-1dd4d4ea963a"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-02",
+   "url": "https://buildingsafety.campaign.gov.uk/building-safety-regulator-making-buildings-safer/the-building-control-authority/gateway-three-the-final-safety-gate-before-occupation/",
+   "title": "Building Safety Regulator, Gateway Three: the final safety gate",
+   "source_type": "other",
+   "published_at": null,
+   "quote": "as-built drawings … fire and structural safety documentation … the ‘golden thread’ of information – a digital record showing the building meets all relevant legal requirements",
+   "statement": "BSR says a Gateway 3 completion application must include as-built drawings, fire and structural safety documentation and the digital golden thread.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "high",
+   "unknown_ids": [
+    "66822cc9-2605-4a1c-b948-1dd4d4ea963a"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-03",
+   "url": "https://buildingsafety.campaign.gov.uk/building-safety-regulator-making-buildings-safer/the-building-control-authority/gateway-three-the-final-safety-gate-before-occupation/",
+   "title": "Building Safety Regulator, Gateway Three: the final safety gate",
+   "source_type": "other",
+   "published_at": null,
+   "quote": "incomplete evidence – gaps in the fire and structural safety documentation needed to demonstrate full compliance … discrepancies between drawings and site reality – as-built information not matching installed systems or materials",
+   "statement": "BSR names incomplete fire/structural evidence and as-built information not matching installed systems among the recurring causes of slow Gateway 3 applications.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "high",
+   "unknown_ids": [
+    "b4b724ac-6bc7-49ea-ba4f-77b65bd1aaeb",
+    "66822cc9-2605-4a1c-b948-1dd4d4ea963a"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-04",
+   "url": "https://buildingsafety.campaign.gov.uk/building-safety-regulator-making-buildings-safer/the-building-control-authority/gateway-three-the-final-safety-gate-before-occupation/",
+   "title": "Building Safety Regulator, Gateway Three: the final safety gate",
+   "source_type": "other",
+   "published_at": null,
+   "quote": "As at early September 2025, 16 Gateway Three applications for new-build HRBs had been submitted to BSR.",
+   "statement": "Only 16 new-build HRB Gateway 3 applications had been submitted by early September 2025: the completion-stage volume is small so far.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [
+    "b4b724ac-6bc7-49ea-ba4f-77b65bd1aaeb"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-05",
+   "url": "https://buildingsafety.campaign.gov.uk/building-safety-regulator-making-buildings-safer/the-building-control-authority/gateway-three-the-final-safety-gate-before-occupation/",
+   "title": "Building Safety Regulator, Gateway Three: the final safety gate",
+   "source_type": "other",
+   "published_at": null,
+   "quote": "If you keep the golden thread current, document change control, verify system integration and engage early with RBIs, Gateway Three is typically straightforward.",
+   "statement": "The regulator says Gateway 3 is typically straightforward for teams that keep the golden thread current, which frames the problem as process discipline rather than missing tooling.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "medium",
+   "unknown_ids": [
+    "b4b724ac-6bc7-49ea-ba4f-77b65bd1aaeb"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-06",
+   "url": "https://www.gov.uk/guidance/applying-for-a-completion-certificate",
+   "title": "GOV.UK, Applying for a completion certificate",
+   "source_type": "other",
+   "published_at": null,
+   "quote": "A higher-risk building is a building that has at least: … 7 storeys or is at least 18 metres high",
+   "statement": "The Gateway regime applies only to higher-risk buildings (at least 7 storeys or 18 m), limiting the regulated segment.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [
+    "66822cc9-2605-4a1c-b948-1dd4d4ea963a"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-07",
+   "url": "https://www.gov.uk/guidance/applying-for-a-completion-certificate",
+   "title": "GOV.UK, Applying for a completion certificate",
+   "source_type": "other",
+   "published_at": null,
+   "quote": "If BSR is not satisfied the application meets the criteria for approval, it will be rejected and you will not be issued with a completion certificate.",
+   "statement": "BSR rejects completion applications that do not meet the criteria, and no completion certificate is issued.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "high",
+   "unknown_ids": [
+    "66822cc9-2605-4a1c-b948-1dd4d4ea963a"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-08",
+   "url": "https://www.gov.uk/guidance/preparing-information-for-a-building-control-approval-application",
+   "title": "GOV.UK, Preparing information for a building control approval application",
+   "source_type": "other",
+   "published_at": null,
+   "quote": "Include a list of the expected evidence that will be collected during the building work. Explain how it will be collected and who will collect it.",
+   "statement": "At Gateway 2 the applicant must list the evidence it will collect during construction and say how and by whom, so evidence capture is planned from the start.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "high",
+   "unknown_ids": [
+    "66822cc9-2605-4a1c-b948-1dd4d4ea963a",
+    "48d0ed85-6a89-4200-a6c2-a5d0cb0ac149"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-09",
+   "url": "https://www.gov.uk/guidance/manage-a-building-control-application-for-a-higher-risk-building",
+   "title": "GOV.UK, Manage a building control application for a higher-risk building",
+   "source_type": "other",
+   "published_at": null,
+   "quote": "When uploading documents for your application they must be: … smaller than 1GB",
+   "statement": "BSR application uploads must be PDFs under 1GB, so any video capture would need to be turned into PDF-ready records.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [
+    "66822cc9-2605-4a1c-b948-1dd4d4ea963a"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-10",
+   "url": "https://www.gov.uk/guidance/making-changes-to-a-higher-risk-building-project",
+   "title": "GOV.UK, Making changes to a higher-risk building project",
+   "source_type": "other",
+   "published_at": null,
+   "quote": "You must get approval from BSR before making any major changes.",
+   "statement": "Major changes during construction need BSR approval first, which makes change control records part of the evidence burden.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "66822cc9-2605-4a1c-b948-1dd4d4ea963a"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-11",
+   "url": "https://www.gov.uk/government/publications/building-safety-regulator-building-control-approval-application-data-august-to-october-2026/building-control-approval-application-data-august-to-october-2026",
+   "title": "BSR building control approval application data August to October 2026",
+   "source_type": "other",
+   "published_at": null,
+   "quote": "No new build projects that have passed through gateway 2 have reached gateway 3.",
+   "statement": "As of Oct 2026 no new-build project approved under Gateway 2 has yet reached Gateway 3, so the completion-stage pain for new builds is still mostly ahead.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "high",
+   "unknown_ids": [
+    "b4b724ac-6bc7-49ea-ba4f-77b65bd1aaeb"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-12",
+   "url": "https://www.gov.uk/government/publications/building-safety-regulator-building-control-approval-application-data-august-to-october-2026/building-control-approval-application-data-august-to-october-2026",
+   "title": "BSR building control approval application data August to October 2026",
+   "source_type": "other",
+   "published_at": null,
+   "quote": "Inspection regime for new build projects has highlighted a small amount of building work that deviates from designs agreed in gateway 2. BSR will take a rigorous approach to ensure that safety is not compromised.",
+   "statement": "BSR inspections have already found some new-build work deviating from Gateway 2 designs, and BSR says it will be rigorous.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "high",
+   "unknown_ids": [
+    "b4b724ac-6bc7-49ea-ba4f-77b65bd1aaeb"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-13",
+   "url": "https://www.gov.uk/government/publications/building-safety-regulator-building-control-approval-application-data-august-to-october-2026/building-control-approval-application-data-august-to-october-2026",
+   "title": "BSR building control approval application data August to October 2026",
+   "source_type": "other",
+   "published_at": null,
+   "quote": "Over the past 12 weeks, 42 gateway 3 applications have closed. 31 were approved with 11 invalidated.",
+   "statement": "11 of 42 Gateway 3 applications closed in Aug–Oct 2026 were invalidated (reasons not given; most approvals were internal refurbishments).",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "b4b724ac-6bc7-49ea-ba4f-77b65bd1aaeb"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-14",
+   "url": "https://www.gov.uk/government/publications/building-safety-regulator-building-control-approval-application-data-august-to-october-2026/building-control-approval-application-data-august-to-october-2026",
+   "title": "BSR building control approval application data August to October 2026",
+   "source_type": "other",
+   "published_at": null,
+   "quote": "Of the 379 gateway 3 applications received, 288 are internal refurbishments.",
+   "statement": "Most Gateway 3 applications so far are internal refurbishments, not new builds.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [
+    "b4b724ac-6bc7-49ea-ba4f-77b65bd1aaeb"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-15",
+   "url": "https://www.gov.uk/government/publications/building-safety-regulator-building-control-approval-application-data-august-to-october-2026/building-control-approval-application-data-august-to-october-2026",
+   "title": "BSR building control approval application data August to October 2026",
+   "source_type": "other",
+   "published_at": null,
+   "quote": "The rolling 12-week approval rate is 93%, with the median approval time remaining steady at 32 weeks. In November 2025, approval rates stood at 32% with a decision time of 44 weeks.",
+   "statement": "BSR approval rates for one Gateway 2 category rose from 32% (44 weeks) in Nov 2025 to 93% (32 weeks) in Oct 2026: regulator delays are easing.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "medium",
+   "unknown_ids": [
+    "b4b724ac-6bc7-49ea-ba4f-77b65bd1aaeb"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-16",
+   "url": "https://baileypartnership.co.uk/gateway-2-application-timescales-requirements/",
+   "title": "Bailey Partnership, Gateway 2 application timescales",
+   "source_type": "industry_publication",
+   "published_at": null,
+   "quote": "Twelve months later, the median determination time has fallen to 22 weeks and the approval rate has risen to 91%.",
+   "statement": "A consultancy reports new-build Gateway 2 medians fell from 43 to 22 weeks with approval rising to 91%.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "medium",
+   "unknown_ids": [
+    "b4b724ac-6bc7-49ea-ba4f-77b65bd1aaeb"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-17",
+   "url": "https://firesafe-installations.co.uk/fire-stopping-evidence-building-safety-regulator/",
+   "title": "Firesafe Installations, Fire stopping evidence for the Building Safety Regulator",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "A seal that was not recorded before it was covered can only be proved by opening the building back up, so the pack has to start with the first seal.",
+   "statement": "A UK fire-stopping contractor states that an unrecorded concealed seal can only be proved by opening up the building.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "high",
+   "unknown_ids": [
+    "b4b724ac-6bc7-49ea-ba4f-77b65bd1aaeb",
+    "48d0ed85-6a89-4200-a6c2-a5d0cb0ac149"
+   ],
+   "company_name": "Firesafe Installations"
+  },
+  {
+   "ref": "ev-18",
+   "url": "https://firesafe-installations.co.uk/fire-stopping-evidence-building-safety-regulator/",
+   "title": "Firesafe Installations, Fire stopping evidence for the Building Safety Regulator",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "no inspection can see every seal once it is boxed in. That is why records made before concealment carry so much weight, and why gaps in them are hard to close later.",
+   "statement": "Inspectors cannot see boxed-in seals, so pre-concealment records carry the weight of proof.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "high",
+   "unknown_ids": [
+    "66822cc9-2605-4a1c-b948-1dd4d4ea963a"
+   ],
+   "company_name": "Firesafe Installations"
+  },
+  {
+   "ref": "ev-19",
+   "url": "https://firesafe-installations.co.uk/fire-stopping-evidence-building-safety-regulator/",
+   "title": "Firesafe Installations, Fire stopping evidence for the Building Safety Regulator",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "A record for every seal: location, photo, system, installer, and inspection, reconciled with the design",
+   "statement": "Contractor guidance lists what a Gateway 3 fire-stopping record holds: location, photo, system, installer and inspection, reconciled with the design.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "high",
+   "unknown_ids": [
+    "66822cc9-2605-4a1c-b948-1dd4d4ea963a"
+   ],
+   "company_name": "Firesafe Installations"
+  },
+  {
+   "ref": "ev-20",
+   "url": "https://srpassivefire.com/golden-thread-passive-fire-protection-guide/",
+   "title": "SR Passive Fire, The golden thread and passive fire protection",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Photographic evidence taken before enclosure is essential without it, there is no way to prove that barriers were installed correctly at inspection.",
+   "statement": "A passive-fire contractor says cavity barriers cannot be proven without photos taken before enclosure.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "high",
+   "unknown_ids": [
+    "66822cc9-2605-4a1c-b948-1dd4d4ea963a"
+   ],
+   "company_name": "SR Passive Fire"
+  },
+  {
+   "ref": "ev-21",
+   "url": "https://srpassivefire.com/golden-thread-passive-fire-protection-guide/",
+   "title": "SR Passive Fire, The golden thread and passive fire protection",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "refused Gateway 3 sign-off and delayed occupation; mandatory occurrence reports to the Building Safety Regulator; costly remedial access works to inspect or replace concealed installations",
+   "statement": "A contractor lists refused Gateway 3 sign-off and costly remedial access to concealed installations as consequences of poor documentation (no figures given).",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "b4b724ac-6bc7-49ea-ba4f-77b65bd1aaeb",
+    "4599fc36-226f-43aa-bba1-2eec4b332d44"
+   ],
+   "company_name": "SR Passive Fire"
+  },
+  {
+   "ref": "ev-22",
+   "url": "https://srpassivefire.com/golden-thread-passive-fire-protection-guide/",
+   "title": "SR Passive Fire, The golden thread and passive fire protection",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Every installation we carry out is photographed before and after completion, logged with a unique reference number, recorded with full product and batch traceability and compiled into a comprehensive handover package.",
+   "statement": "Specialist passive-fire subcontractors already photograph and log each installation into handover packs.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "medium",
+   "unknown_ids": [
+    "48d0ed85-6a89-4200-a6c2-a5d0cb0ac149"
+   ],
+   "company_name": "SR Passive Fire"
+  },
+  {
+   "ref": "ev-23",
+   "url": "https://www.timemark.com/blog/part-l-photographic-evidence-requirements",
+   "title": "Timemark, Part L photographic evidence requirements",
+   "source_type": "industry_publication",
+   "published_at": null,
+   "quote": "Approved Document L, Appendix B asks for one photo of each listed thermal and services detail in every newly built home in England (newly erected dwelling) before it is covered up.",
+   "statement": "Outside HRBs, Part L already asks for a pre-cover-up photo of each listed detail in every new home in England.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "high",
+   "unknown_ids": [
+    "66822cc9-2605-4a1c-b948-1dd4d4ea963a"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-24",
+   "url": "https://www.timemark.com/blog/part-l-photographic-evidence-requirements",
+   "title": "Timemark, Part L photographic evidence requirements",
+   "source_type": "industry_publication",
+   "published_at": null,
+   "quote": "B8 says: “Geo-location should be enabled to confirm the location, date and time of each image.”",
+   "statement": "Part L guidance expects geo-located, dated photos.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [
+    "66822cc9-2605-4a1c-b948-1dd4d4ea963a"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-25",
+   "url": "https://www.ukbuildingcompliance.co.uk/advice/ditch-the-part-l-photo-stress-how-to-get-free-dashpivot-app-access-for-your-next-build/",
+   "title": "UK Building Compliance, free Dashpivot access",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Since 1 October 2026 the stakes are higher: where photos are missing or incomplete, the building control officer must co-sign a declaration before the EPC can be lodged.",
+   "statement": "Since Oct 2026, missing Part L photos require a building control co-signed declaration before the EPC can be lodged.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "b4b724ac-6bc7-49ea-ba4f-77b65bd1aaeb"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-26",
+   "url": "https://www.ukbuildingcompliance.co.uk/advice/ditch-the-part-l-photo-stress-how-to-get-free-dashpivot-app-access-for-your-next-build/",
+   "title": "UK Building Compliance, free Dashpivot access",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "we provide free, unlimited access to the Dashpivot app for all our SAP clients.",
+   "statement": "Photo capture apps are given away free by SAP assessors, pressuring price.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "medium",
+   "unknown_ids": [
+    "40b702f6-9f25-4938-ac2a-1e611ee5148c"
+   ],
+   "company_name": "UK Building Compliance"
+  },
+  {
+   "ref": "ev-27",
+   "url": "https://zutec.com/blog/simplifying-part-l-compliance-overcoming-photo-reporting-challenges",
+   "title": "Zutec, Simplifying Part L compliance",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "71% of housebuilders said they experience BREL photo reporting issues, and 21% said they find this aspect of compliance particularly challenging.",
+   "statement": "A vendor-cited figure: 71% of housebuilders report BREL photo reporting issues.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "b4b724ac-6bc7-49ea-ba4f-77b65bd1aaeb",
+    "4599fc36-226f-43aa-bba1-2eec4b332d44"
+   ],
+   "company_name": "Zutec"
+  },
+  {
+   "ref": "ev-28",
+   "url": "https://zutec.com/blog/simplifying-part-l-compliance-overcoming-photo-reporting-challenges",
+   "title": "Zutec, Simplifying Part L compliance",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "81% reported still facing challenges with Part L, with more than a third identifying the need for quality photos and managing thousands of images as the most difficult aspect.",
+   "statement": "Zutec's own Sept 2024 survey: more than a third named quality photos and managing thousands of images as the hardest part of Part L.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "4599fc36-226f-43aa-bba1-2eec4b332d44",
+    "48d0ed85-6a89-4200-a6c2-a5d0cb0ac149"
+   ],
+   "company_name": "Zutec"
+  },
+  {
+   "ref": "ev-29",
+   "url": "https://firearrest.com/firestopping-software/",
+   "title": "FireArrest, Fire stopping software",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Firestopping is usually done properly. What lets contractors down is proving it months later, when an inspector, a main contractor or a building owner asks for the evidence.",
+   "statement": "A vendor frames the pain as proving fire-stopping months later, not doing it.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "48d0ed85-6a89-4200-a6c2-a5d0cb0ac149"
+   ],
+   "company_name": "FireArrest"
+  },
+  {
+   "ref": "ev-30",
+   "url": "https://firearrest.com/firestopping-software/",
+   "title": "FireArrest, Fire stopping software",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Your operatives pin each penetration seal, fire door and cavity barrier to the drawing on site, add time-stamped photos and sign off the form.",
+   "statement": "FireArrest already offers drawing-pinned, time-stamped photo records of seals and cavity barriers.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "high",
+   "unknown_ids": [
+    "40b702f6-9f25-4938-ac2a-1e611ee5148c"
+   ],
+   "company_name": "FireArrest"
+  },
+  {
+   "ref": "ev-31",
+   "url": "https://firearrest.com/firestopping-software/",
+   "title": "FireArrest, Fire stopping software",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Solo, for sole traders … £99.00 a month … Team, 5 or more users … £36.00 per user a month",
+   "statement": "FireArrest publishes pricing: £99/month solo, £36/user/month for teams of 5+ (monthly billing).",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "high",
+   "unknown_ids": [
+    "40b702f6-9f25-4938-ac2a-1e611ee5148c",
+    "4599fc36-226f-43aa-bba1-2eec4b332d44"
+   ],
+   "company_name": "FireArrest"
+  },
+  {
+   "ref": "ev-32",
+   "url": "https://onetrace.com/trades/fire-protection",
+   "title": "Onetrace, Fire protection software",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Upload drawings and mark up exactly where each door, seal or compartment line sits",
+   "statement": "Onetrace pins doors, seals and compartment lines to drawings for passive-fire subcontractors.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "high",
+   "unknown_ids": [
+    "40b702f6-9f25-4938-ac2a-1e611ee5148c"
+   ],
+   "company_name": "Onetrace"
+  },
+  {
+   "ref": "ev-33",
+   "url": "https://www.bolstersystems.com/industries/passive-fire-protection-compliance-software",
+   "title": "Bolster Systems, Passive fire protection compliance software",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Manufacturers' tested details can be attached to individual seals, providing confirmation of compliance.",
+   "statement": "Bolster Systems links manufacturers' tested details to individual seals.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "medium",
+   "unknown_ids": [
+    "40b702f6-9f25-4938-ac2a-1e611ee5148c"
+   ],
+   "company_name": "Bolster Systems"
+  },
+  {
+   "ref": "ev-34",
+   "url": "https://www.bolstersystems.com/industries/passive-fire-protection-compliance-software",
+   "title": "Bolster Systems, Passive fire protection compliance software",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "With a network of over 450 survey and installation companies, Bolster Systems is not only the go-to compliance tracking software in the UK",
+   "statement": "Bolster Systems claims a network of 450+ survey and installation companies.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "medium",
+   "unknown_ids": [
+    "40b702f6-9f25-4938-ac2a-1e611ee5148c"
+   ],
+   "company_name": "Bolster Systems"
+  },
+  {
+   "ref": "ev-35",
+   "url": "https://www.dalux.com/en-ca/products/dalux-field-basic/",
+   "title": "Dalux Field Basic",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Field Basic is a free mobile app to use for defect management on site.",
+   "statement": "Dalux offers a free site defect-management app with drawings.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "medium",
+   "unknown_ids": [
+    "40b702f6-9f25-4938-ac2a-1e611ee5148c"
+   ],
+   "company_name": "Dalux"
+  },
+  {
+   "ref": "ev-36",
+   "url": "https://www.planradar.com/gb/pricing/",
+   "title": "PlanRadar pricing",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "No credit card required. Subcontractors included for free",
+   "statement": "PlanRadar includes subcontractors free.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [
+    "40b702f6-9f25-4938-ac2a-1e611ee5148c"
+   ],
+   "company_name": "PlanRadar"
+  },
+  {
+   "ref": "ev-37",
+   "url": "https://www.trimble.com/en/products/viewpoint-field-view",
+   "title": "Trimble Viewpoint Field View",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Capture complete work with time-stamped geolocated photos and track site progress with 360° photos for strong evidence of quality, safety and regulatory compliance.",
+   "statement": "Field View markets time-stamped geolocated photo capture as compliance evidence, including golden-thread and Part L features.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "high",
+   "unknown_ids": [
+    "40b702f6-9f25-4938-ac2a-1e611ee5148c"
+   ],
+   "company_name": "Trimble"
+  },
+  {
+   "ref": "ev-38",
+   "url": "https://www.trimble.com/en/products/viewpoint-field-view",
+   "title": "Trimble Viewpoint Field View",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "We use Field View for all our safety, health, environmental and quality (SHEQ) requirements. Everything is managed on Field View.",
+   "statement": "A Mount Anvil site manager testimonial says all SHEQ work is managed in Field View.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [
+    "48d0ed85-6a89-4200-a6c2-a5d0cb0ac149",
+    "40b702f6-9f25-4938-ac2a-1e611ee5148c"
+   ],
+   "company_name": "Mount Anvil"
+  },
+  {
+   "ref": "ev-39",
+   "url": "https://www.trimble.com/en/products/viewpoint-field-view",
+   "title": "Trimble Viewpoint Field View",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "As a business, Field View offers us assurances of traceability. We know that everything is logged correctly and stored digitally on the cloud-based system.",
+   "statement": "Isoler's testimonial credits Field View for traceability.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [
+    "48d0ed85-6a89-4200-a6c2-a5d0cb0ac149",
+    "40b702f6-9f25-4938-ac2a-1e611ee5148c"
+   ],
+   "company_name": "Isoler"
+  },
+  {
+   "ref": "ev-40",
+   "url": "https://primefireprotectionltd.co.uk/how-prime-fire-uses-onetrace/",
+   "title": "Prime Fire Protection, How Prime Fire uses Onetrace",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Using digital floor plans, our engineers “pin” every installation – from Fire Stopping to Fire Door Maintenance – to its exact location.",
+   "statement": "Prime Fire Protection pins every installation to digital floor plans in Onetrace.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [
+    "48d0ed85-6a89-4200-a6c2-a5d0cb0ac149"
+   ],
+   "company_name": "Prime Fire Protection"
+  },
+  {
+   "ref": "ev-41",
+   "url": "https://edcontrols.co.uk/news-insights/checking-fire-stopping-penetrations-before-handover-a-7-point-checklist",
+   "title": "Ed Controls, Checking fire-stopping penetrations before handover",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Carry out the audit on site, with photos for each checkpoint, also offline.",
+   "statement": "Ed Controls promotes offline photo audits of fire-stopping before handover.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "medium",
+   "unknown_ids": [
+    "40b702f6-9f25-4938-ac2a-1e611ee5148c"
+   ],
+   "company_name": "Ed Controls"
+  },
+  {
+   "ref": "ev-42",
+   "url": "https://www.certificall.app/en/blog/construction-photo-evidence-home-builders/",
+   "title": "Certificall, Construction photo evidence",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "A photo taken on a phone and sent over WhatsApp meets none of these conditions. Its date depends on the device settings. Its metadata is often stripped when it is sent.",
+   "statement": "A vendor argues plain phone/WhatsApp photos are weak evidence (dates unreliable, metadata stripped). Not UK-specific.",
+   "kind": "inference",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "48d0ed85-6a89-4200-a6c2-a5d0cb0ac149"
+   ],
+   "company_name": "Certificall"
+  },
+  {
+   "ref": "ev-43",
+   "url": "https://buildots.com/case-studies/wates-shuttleworth-road-video/",
+   "title": "Buildots case study, Wates Shuttleworth Road",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Wates Residential used Buildots’ advanced AI technology on a 71-unit residential scheme in Wandsworth, London.",
+   "statement": "A major UK residential contractor has used Buildots AI reality capture on a residential scheme.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "medium",
+   "unknown_ids": [
+    "40b702f6-9f25-4938-ac2a-1e611ee5148c"
+   ],
+   "company_name": "Wates"
+  },
+  {
+   "ref": "ev-44",
+   "url": "https://www.avoice.co/guides/golden-thread-building-safety-act-guide",
+   "title": "Avoice, Golden thread Building Safety Act guide",
+   "source_type": "industry_publication",
+   "published_at": null,
+   "quote": "keeping the filing structure, indexes and keys, in a format they can read, keep and update. … The regulations do not prescribe specific software.",
+   "statement": "Golden-thread handover must be readable, keepable and updatable by the accountable person, but no specific software is prescribed.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [
+    "66822cc9-2605-4a1c-b948-1dd4d4ea963a"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-45",
+   "url": "https://constructing-culture.co.uk/the-2026-construction-productivity-playbook/",
+   "title": "Constructing Culture, 2026 construction productivity playbook",
+   "source_type": "industry_publication",
+   "published_at": null,
+   "quote": "Head office mandates a reporting system. The site sees overhead with no benefit and complies minimally.",
+   "statement": "Site teams tend to comply minimally with head-office-mandated reporting tools: an adoption risk.",
+   "kind": "fact",
+   "stance": "contradicts",
+   "relevance": "medium",
+   "unknown_ids": [
+    "48d0ed85-6a89-4200-a6c2-a5d0cb0ac149"
+   ],
+   "company_name": null
+  },
+  {
+   "ref": "ev-46",
+   "url": "https://goldenthreadfiredelay.com/fire-protection-services/",
+   "title": "Golden Thread Fire Delay, Fire protection services",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "We leverage cutting-edge technologies such as Bolster Systems and Onetrace, to create and maintain a comprehensive ‘golden thread’ of information for passive fire protection installations and fire doorsets.",
+   "statement": "Golden Thread Fire Delay uses Bolster Systems and Onetrace for golden-thread records.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [
+    "48d0ed85-6a89-4200-a6c2-a5d0cb0ac149",
+    "40b702f6-9f25-4938-ac2a-1e611ee5148c"
+   ],
+   "company_name": "Golden Thread Fire Delay"
+  },
+  {
+   "ref": "ev-47",
+   "url": "https://adaston.com/news/building-safety-regulator-supporting-bsr-compliance/",
+   "title": "Adaston, BSR compliance",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "During work for Leeds Building Services, full survey reports and remediation actions were recorded within Bolster Systems to restore gaps in the Golden Thread caused by incomplete or incorrect asset information.",
+   "statement": "Adaston records survey and remediation in Bolster Systems to repair golden-thread gaps.",
+   "kind": "fact",
+   "stance": "supports",
+   "relevance": "medium",
+   "unknown_ids": [
+    "48d0ed85-6a89-4200-a6c2-a5d0cb0ac149",
+    "40b702f6-9f25-4938-ac2a-1e611ee5148c"
+   ],
+   "company_name": "Adaston"
+  },
+  {
+   "ref": "ev-48",
+   "url": "https://adaston.com/news/building-safety-regulator-supporting-bsr-compliance/",
+   "title": "Adaston, BSR compliance",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Performance information can be brought together from SimPro, Bolster Systems and Ideagen within regular reporting and review meetings.",
+   "statement": "Adaston combines SimPro, Bolster Systems and Ideagen: a multi-tool stack.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [
+    "40b702f6-9f25-4938-ac2a-1e611ee5148c"
+   ],
+   "company_name": "Adaston"
+  },
+  {
+   "ref": "ev-49",
+   "url": "https://isoler.co.uk/",
+   "title": "Isoler home",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "For over 30+ years, Isoler has delivered high-quality building integrity services across the UK.",
+   "statement": "Isoler delivers building integrity services across the UK.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Isoler"
+  },
+  {
+   "ref": "ev-50",
+   "url": "https://primefireprotectionltd.co.uk/",
+   "title": "Prime Fire Protection home",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Prime Fire Protection Ltd provides end-to-end passive fire protection for clients across the UK.",
+   "statement": "Prime Fire Protection is a UK passive fire protection contractor.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Prime Fire Protection"
+  },
+  {
+   "ref": "ev-51",
+   "url": "https://goldenthreadfiredelay.com/",
+   "title": "Golden Thread Fire Delay home",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "including hospitals, student accommodation, industrial facilities, offices, educational centres, housing complexes, and hotels.",
+   "statement": "Golden Thread Fire Delay delivers passive fire protection including on housing complexes.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Golden Thread Fire Delay"
+  },
+  {
+   "ref": "ev-52",
+   "url": "https://goldenthreadfiredelay.com/",
+   "title": "Golden Thread Fire Delay home",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "comply with the Fire Safety (England) Regulations and FSO",
+   "statement": "Golden Thread Fire Delay works to English fire safety regulations.",
+   "kind": "inference",
+   "stance": "neutral",
+   "relevance": "low",
+   "unknown_ids": [],
+   "company_name": "Golden Thread Fire Delay"
+  },
+  {
+   "ref": "ev-53",
+   "url": "https://adaston.com/",
+   "title": "Adaston home",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "With projects in hospitals, student accommodation and residential high-rise buildings, we have extensive experience across all building types in the public and private sector.",
+   "statement": "Adaston works on residential high-rise buildings.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Adaston"
+  },
+  {
+   "ref": "ev-54",
+   "url": "https://adaston.com/",
+   "title": "Adaston home",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "we deliver market leading services to our clients spanning the UK.",
+   "statement": "Adaston serves clients across the UK.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Adaston"
+  },
+  {
+   "ref": "ev-55",
+   "url": "https://firesafe-installations.co.uk/",
+   "title": "Firesafe Installations home",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "we are proud to deliver high-quality fire safety solutions that safeguard lives, property, and businesses across the UK.",
+   "statement": "Firesafe Installations is a UK passive fire protection contractor (since 1993).",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Firesafe Installations"
+  },
+  {
+   "ref": "ev-56",
+   "url": "https://tridentfirepl.co.uk/",
+   "title": "Trident Fire Protection home",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Trident Fire Protection and Training Ltd specialise in the passive fire protection industry with decades of experience in installing, specifying, and inspecting passive fire protection systems",
+   "statement": "Trident specialises in installing and inspecting passive fire protection.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "Trident Fire Protection"
+  },
+  {
+   "ref": "ev-57",
+   "url": "https://tridentfirepl.co.uk/",
+   "title": "Trident Fire Protection home",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Leading UK Fire Protection Specialists",
+   "statement": "Trident describes itself as a UK fire protection specialist.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "low",
+   "unknown_ids": [],
+   "company_name": "Trident Fire Protection"
+  },
+  {
+   "ref": "ev-58",
+   "url": "https://srpassivefire.com/",
+   "title": "SR Passive Fire home",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Every installation we complete is certified, photographed and logged with full traceability.",
+   "statement": "SR Passive Fire photographs and logs every installation.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [
+    "48d0ed85-6a89-4200-a6c2-a5d0cb0ac149"
+   ],
+   "company_name": "SR Passive Fire"
+  },
+  {
+   "ref": "ev-59",
+   "url": "https://srpassivefire.com/",
+   "title": "SR Passive Fire home",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "Certified fire protection solutions, installed to tested specifications, fully documented and delivered on programme. Trusted by leading main contractors across the UK.",
+   "statement": "SR Passive Fire works for main contractors across the UK.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "SR Passive Fire"
+  },
+  {
+   "ref": "ev-60",
+   "url": "https://www.nationalfireltd.co.uk/",
+   "title": "National Fire home",
+   "source_type": "company_site",
+   "published_at": null,
+   "quote": "We provide services within the Commercial, Education, Industrial and Leisure industries in London and across the UK.",
+   "statement": "National Fire serves London and the wider UK.",
+   "kind": "fact",
+   "stance": "neutral",
+   "relevance": "medium",
+   "unknown_ids": [],
+   "company_name": "National Fire"
+  }
+ ],
+ "unknown_findings": [
+  {
+   "unknown_id": "48d0ed85-6a89-4200-a6c2-a5d0cb0ac149",
+   "status": "partially_answered",
+   "summary": [
+    {
+     "statement": "Passive-fire subcontractors already photograph each installation and pin it to digital floor plans, using apps such as Onetrace, Bolster Systems or Trimble Field View.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-22",
+      "ev-40",
+      "ev-46",
+      "ev-58",
+      "ev-39"
+     ]
+    },
+    {
+     "statement": "At least one principal contractor (Mount Anvil) runs all SHEQ work in Field View, and Wates has used Buildots reality capture on a residential scheme.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-38",
+      "ev-43"
+     ]
+    },
+    {
+     "statement": "Contractor and vendor sources say concealed work that was not recorded before close-up can only be proven by opening up, and that plain phone/WhatsApp photos are weak evidence.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-17",
+      "ev-42"
+     ]
+    },
+    {
+     "statement": "No evidence shows how general site teams (as opposed to specialist subcontractors) index concealed-work photos against drawings across all trades.",
+     "kind": "assumption",
+     "evidence_ids": []
+    }
+   ]
+  },
+  {
+   "unknown_id": "5cae6e58-3b21-469b-99de-298d4ff63334",
+   "status": "no_evidence_found",
+   "summary": []
+  },
+  {
+   "unknown_id": "66822cc9-2605-4a1c-b948-1dd4d4ea963a",
+   "status": "partially_answered",
+   "summary": [
+    {
+     "statement": "BSR requires a Gateway 3 application to include as-built drawings, fire and structural safety documentation and the digital golden thread, and rejects applications that do not meet the criteria.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-02",
+      "ev-07"
+     ]
+    },
+    {
+     "statement": "At Gateway 2 the applicant must list the evidence it will collect during construction and say how and by whom it will be collected.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-08"
+     ]
+    },
+    {
+     "statement": "Uploads must be PDFs under 1GB, and the regulations prescribe no specific software.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-09",
+      "ev-44"
+     ]
+    },
+    {
+     "statement": "Contractor guidance (not BSR) describes the expected fire-stopping record as location, photo, system, installer and inspection, reconciled with the design. Part L sets geo-located pre-cover-up photos for every new home.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-19",
+      "ev-23",
+      "ev-24"
+     ]
+    },
+    {
+     "statement": "No BSR document was found that specifies photo or video metadata for concealed work.",
+     "kind": "assumption",
+     "evidence_ids": []
+    }
+   ]
+  },
+  {
+   "unknown_id": "b4b724ac-6bc7-49ea-ba4f-77b65bd1aaeb",
+   "status": "partially_answered",
+   "summary": [
+    {
+     "statement": "BSR names incomplete evidence and as-built information that does not match installed systems as recurring causes of slow Gateway 3 applications, and its inspections have found some new-build work deviating from Gateway 2 designs.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-03",
+      "ev-12"
+     ]
+    },
+    {
+     "statement": "No new-build project approved at Gateway 2 had reached Gateway 3 by October 2026, and most Gateway 3 applications so far are refurbishments, so new-build completion pain is still mostly ahead.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-11",
+      "ev-14",
+      "ev-04"
+     ]
+    },
+    {
+     "statement": "11 of 42 Gateway 3 applications closed in Aug–Oct 2026 were invalidated, with no reasons given.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-13"
+     ]
+    },
+    {
+     "statement": "Gateway 2 approval rates and decision times have improved sharply since 2025.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-15",
+      "ev-16"
+     ]
+    },
+    {
+     "statement": "No source gives a count of orders to open up finished work.",
+     "kind": "assumption",
+     "evidence_ids": []
+    }
+   ]
+  },
+  {
+   "unknown_id": "40b702f6-9f25-4938-ac2a-1e611ee5148c",
+   "status": "answered",
+   "summary": [
+    {
+     "statement": "Dedicated passive-fire apps (FireArrest, Onetrace, Bolster Systems) already provide drawing-pinned, time-stamped photo records of seals and cavity barriers.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-30",
+      "ev-32",
+      "ev-33"
+     ]
+    },
+    {
+     "statement": "General field tools (Trimble Field View, Dalux, PlanRadar, Ed Controls) offer geolocated photo capture, and some offer free tiers or free subcontractor seats.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-37",
+      "ev-35",
+      "ev-36",
+      "ev-41"
+     ]
+    },
+    {
+     "statement": "Part L photo apps are given away free by SAP assessors.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-26"
+     ]
+    },
+    {
+     "statement": "Where these tools fall short for concealed work across all trades is not shown by the evidence.",
+     "kind": "assumption",
+     "evidence_ids": []
+    }
+   ]
+  },
+  {
+   "unknown_id": "4599fc36-226f-43aa-bba1-2eec4b332d44",
+   "status": "partially_answered",
+   "summary": [
+    {
+     "statement": "A vendor-cited survey says 71% of housebuilders have BREL photo reporting issues, and more than a third named managing thousands of images as the hardest part.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-27",
+      "ev-28"
+     ]
+    },
+    {
+     "statement": "Software for this costs from £36 per user per month (FireArrest team plan).",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-31"
+     ]
+    },
+    {
+     "statement": "No source quantifies staff hours or money spent preparing golden-thread records for an HRB handover.",
+     "kind": "assumption",
+     "evidence_ids": []
+    }
+   ]
+  }
+ ],
+ "hypothesis_update": null,
+ "new_unknowns": [],
+ "competitors": [
+  {
+   "ref": "comp-01",
+   "name": "FireArrest",
+   "url": "https://firearrest.com",
+   "kind": "direct",
+   "description": "Fire-stopping app: operatives pin seals, fire doors and cavity barriers to drawings and add time-stamped photos. Works offline and keeps an audit trail.",
+   "pricing_note": "£99/month solo; £36/user/month for teams of 5+ (£30.60 annual); £32/user/month for 15+; ex VAT",
+   "evidence_refs": [
+    "ev-30",
+    "ev-31",
+    "ev-29"
+   ],
+   "sentiment": []
+  },
+  {
+   "ref": "comp-02",
+   "name": "Onetrace",
+   "url": "https://onetrace.com",
+   "kind": "direct",
+   "description": "Passive-fire app that pins doors, seals and compartment lines to drawings.",
+   "pricing_note": null,
+   "evidence_refs": [
+    "ev-32",
+    "ev-40",
+    "ev-46"
+   ],
+   "sentiment": []
+  },
+  {
+   "ref": "comp-03",
+   "name": "Bolster Systems",
+   "url": "https://www.bolstersystems.com",
+   "kind": "direct",
+   "description": "Passive-fire compliance software: seal labels, tested details per seal, auto O&M manuals. Claims a network of 450+ companies.",
+   "pricing_note": null,
+   "evidence_refs": [
+    "ev-33",
+    "ev-34",
+    "ev-46",
+    "ev-47"
+   ],
+   "sentiment": []
+  },
+  {
+   "ref": "comp-04",
+   "name": "Trimble Viewpoint Field View",
+   "url": "https://www.trimble.com/en/products/viewpoint-field-view",
+   "kind": "indirect",
+   "description": "Field quality app with time-stamped geolocated photos, golden-thread audit trail and Part L forms. Used by Mount Anvil and Isoler.",
+   "pricing_note": null,
+   "evidence_refs": [
+    "ev-37",
+    "ev-38",
+    "ev-39"
+   ],
+   "sentiment": [
+    {
+     "statement": "Customer testimonials praise traceability and having all SHEQ work in one place.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-38",
+      "ev-39"
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "comp-05",
+   "name": "Dalux",
+   "url": "https://www.dalux.com",
+   "kind": "indirect",
+   "description": "Field Basic is a free defect-management app with drawings and BIM.",
+   "pricing_note": "Field Basic free",
+   "evidence_refs": [
+    "ev-35"
+   ],
+   "sentiment": []
+  },
+  {
+   "ref": "comp-06",
+   "name": "PlanRadar",
+   "url": "https://www.planradar.com",
+   "kind": "indirect",
+   "description": "Site documentation and defect platform, with subcontractors included free.",
+   "pricing_note": null,
+   "evidence_refs": [
+    "ev-36"
+   ],
+   "sentiment": []
+  },
+  {
+   "ref": "comp-07",
+   "name": "Ed Controls",
+   "url": "https://edcontrols.co.uk",
+   "kind": "indirect",
+   "description": "Offline photo audits and drawing tickets for fire-stopping checks before handover.",
+   "pricing_note": null,
+   "evidence_refs": [
+    "ev-41"
+   ],
+   "sentiment": []
+  },
+  {
+   "ref": "comp-08",
+   "name": "Buildots",
+   "url": "https://buildots.com",
+   "kind": "indirect",
+   "description": "AI reality capture of site progress, used by Wates Residential on a 71-unit scheme.",
+   "pricing_note": null,
+   "evidence_refs": [
+    "ev-43"
+   ],
+   "sentiment": []
+  },
+  {
+   "ref": "comp-09",
+   "name": "Dashpivot (bundled by SAP assessors)",
+   "url": "https://www.ukbuildingcompliance.co.uk",
+   "kind": "indirect",
+   "description": "Part L photo-capture app that a SAP assessor gives free to its clients.",
+   "pricing_note": "Free to the assessor's SAP clients",
+   "evidence_refs": [
+    "ev-26"
+   ],
+   "sentiment": []
+  },
+  {
+   "ref": "comp-10",
+   "name": "Specialist subcontractor in-house records",
+   "url": null,
+   "kind": "service",
+   "description": "Passive-fire subcontractors photograph, log and compile handover packs for their own installations as part of the service.",
+   "pricing_note": null,
+   "evidence_refs": [
+    "ev-22",
+    "ev-58"
+   ],
+   "sentiment": []
+  },
+  {
+   "ref": "comp-11",
+   "name": "Phone photos / WhatsApp",
+   "url": null,
+   "kind": "manual",
+   "description": "Ad-hoc phone photos shared over messaging, which a vendor argues are weak evidence.",
+   "pricing_note": null,
+   "evidence_refs": [
+    "ev-42"
+   ],
+   "sentiment": [
+    {
+     "statement": "A vendor says WhatsApp photos have unreliable dates and stripped metadata.",
+     "kind": "fact",
+     "evidence_ids": [
+      "ev-42"
+     ]
+    }
+   ]
+  }
+ ],
+ "current_solutions": [
+  {
+   "statement": "Specialist passive-fire subcontractors already photograph every installation and pin it to drawings in dedicated apps (Onetrace, Bolster Systems, FireArrest), then compile handover packs.",
+   "kind": "fact",
+   "evidence_ids": [
+    "ev-22",
+    "ev-40",
+    "ev-46",
+    "ev-30"
+   ]
+  },
+  {
+   "statement": "Principal contractors use general field and quality platforms such as Trimble Field View, Dalux and Buildots.",
+   "kind": "fact",
+   "evidence_ids": [
+    "ev-38",
+    "ev-43",
+    "ev-35"
+   ]
+  },
+  {
+   "statement": "Part L photo capture is often bundled free by SAP assessors.",
+   "kind": "fact",
+   "evidence_ids": [
+    "ev-26"
+   ]
+  },
+  {
+   "statement": "Ad-hoc phone and WhatsApp photos remain a weak fallback, according to a vendor.",
+   "kind": "inference",
+   "evidence_ids": [
+    "ev-42"
+   ]
+  }
+ ],
+ "companies": [
+  {
+   "ref": "co-01",
+   "name": "Isoler",
+   "website": "https://isoler.co.uk",
+   "icp_id": null,
+   "location": "United Kingdom",
+   "industry": "Building safety and passive fire services",
+   "description": "UK building-safety contractor, about 30 years in business. Field View customer that values traceability.",
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-49"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-49",
+    "ev-39"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 3,
+     "rationale": "UK building integrity and compliance contractor",
+     "evidence_refs": [
+      "ev-49"
+     ]
+    },
+    "technology_fit": {
+     "rating": 3,
+     "rationale": "Already uses Field View for traceability",
+     "evidence_refs": [
+      "ev-39"
+     ]
+    },
+    "other_signals": {
+     "rating": 0,
+     "rationale": "No evidence",
+     "evidence_refs": []
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-02",
+   "name": "Prime Fire Protection",
+   "website": "https://primefireprotectionltd.co.uk",
+   "icp_id": null,
+   "location": "United Kingdom",
+   "industry": "Passive fire protection",
+   "description": "UK passive-fire contractor that pins each installation to floor plans in Onetrace.",
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-50"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-50",
+    "ev-40"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Specialist passive-fire installer, UK",
+     "evidence_refs": [
+      "ev-50"
+     ]
+    },
+    "technology_fit": {
+     "rating": 3,
+     "rationale": "Uses Onetrace with photo evidence",
+     "evidence_refs": [
+      "ev-40"
+     ]
+    },
+    "other_signals": {
+     "rating": 0,
+     "rationale": "No evidence",
+     "evidence_refs": []
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-03",
+   "name": "Golden Thread Fire Delay",
+   "website": "https://goldenthreadfiredelay.com",
+   "icp_id": null,
+   "location": "United Kingdom",
+   "industry": "Passive fire protection",
+   "description": "Passive-fire contractor working on housing complexes. Keeps golden-thread records in Bolster Systems and Onetrace.",
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-52"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-51",
+    "ev-52",
+    "ev-46"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 3,
+     "rationale": "Passive-fire contractor including housing work",
+     "evidence_refs": [
+      "ev-51"
+     ]
+    },
+    "technology_fit": {
+     "rating": 3,
+     "rationale": "Uses Bolster Systems and Onetrace",
+     "evidence_refs": [
+      "ev-46"
+     ]
+    },
+    "other_signals": {
+     "rating": 0,
+     "rationale": "No evidence",
+     "evidence_refs": []
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-04",
+   "name": "Adaston",
+   "website": "https://adaston.com",
+   "icp_id": null,
+   "location": "United Kingdom",
+   "industry": "Passive fire protection",
+   "description": "UK passive-fire contractor working on residential high-rise. Repairs golden-thread gaps using Bolster Systems.",
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-54"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-53",
+    "ev-54",
+    "ev-47",
+    "ev-48"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Works on residential high-rise buildings across the UK",
+     "evidence_refs": [
+      "ev-53",
+      "ev-54"
+     ]
+    },
+    "technology_fit": {
+     "rating": 3,
+     "rationale": "Uses SimPro, Bolster Systems and Ideagen",
+     "evidence_refs": [
+      "ev-48"
+     ]
+    },
+    "other_signals": {
+     "rating": 2,
+     "rationale": "Records work to restore golden-thread gaps",
+     "evidence_refs": [
+      "ev-47"
+     ]
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-05",
+   "name": "Firesafe Installations",
+   "website": "https://firesafe-installations.co.uk",
+   "icp_id": null,
+   "location": "United Kingdom",
+   "industry": "Passive fire protection",
+   "description": "UK fire-stopping and cavity-barrier contractor that publishes guidance on pre-concealment evidence for BSR.",
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-55"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-55",
+    "ev-17",
+    "ev-18"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Fire stopping and cavity barriers, UK",
+     "evidence_refs": [
+      "ev-55"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 3,
+     "rationale": "Publicly stresses the pre-concealment evidence problem",
+     "evidence_refs": [
+      "ev-17",
+      "ev-18"
+     ]
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-06",
+   "name": "Trident Fire Protection",
+   "website": "https://tridentfirepl.co.uk",
+   "icp_id": null,
+   "location": "United Kingdom",
+   "industry": "Passive fire protection and inspection",
+   "description": "UK passive-fire installer and inspector.",
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-57"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-56",
+    "ev-57"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 3,
+     "rationale": "Installs and inspects passive fire protection",
+     "evidence_refs": [
+      "ev-56"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 0,
+     "rationale": "No evidence",
+     "evidence_refs": []
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-07",
+   "name": "SR Passive Fire",
+   "website": "https://srpassivefire.com",
+   "icp_id": null,
+   "location": "United Kingdom",
+   "industry": "Passive fire protection",
+   "description": "FIRAS-certified installer for main contractors. Photographs and logs every installation for golden-thread handover.",
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-59"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-59",
+    "ev-58",
+    "ev-20",
+    "ev-22"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 4,
+     "rationale": "Works for main contractors across the UK",
+     "evidence_refs": [
+      "ev-59"
+     ]
+    },
+    "technology_fit": {
+     "rating": 2,
+     "rationale": "Photographs and logs all installations; no tool named",
+     "evidence_refs": [
+      "ev-58"
+     ]
+    },
+    "other_signals": {
+     "rating": 3,
+     "rationale": "Writes about pre-enclosure photo evidence for cavity barriers",
+     "evidence_refs": [
+      "ev-20"
+     ]
+    }
+   },
+   "contacts": []
+  },
+  {
+   "ref": "co-08",
+   "name": "National Fire",
+   "website": "https://www.nationalfireltd.co.uk",
+   "icp_id": null,
+   "location": "United Kingdom",
+   "industry": "Passive fire protection",
+   "description": "London and UK passive-fire, fire-stopping and cavity-barrier installer.",
+   "in_target_geography": {
+    "value": true,
+    "evidence_ref": "ev-60"
+   },
+   "technologies": [],
+   "evidence_refs": [
+    "ev-60"
+   ],
+   "assessments": {
+    "company_fit": {
+     "rating": 3,
+     "rationale": "Fire-stopping and cavity barriers in London and the UK",
+     "evidence_refs": [
+      "ev-60"
+     ]
+    },
+    "technology_fit": {
+     "rating": 0,
+     "rationale": "No evidence",
+     "evidence_refs": []
+    },
+    "other_signals": {
+     "rating": 0,
+     "rationale": "No evidence",
+     "evidence_refs": []
+    }
+   },
+   "contacts": []
+  }
+ ]
+}
