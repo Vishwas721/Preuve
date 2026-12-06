@@ -21,16 +21,18 @@ function Stat({ value, label }: { value: number | string; label: string }) {
   );
 }
 
-type Order = "research" | "recent" | "score";
+type Order = "research" | "recent" | "newest" | "score";
 
 const ORDERS: { key: Order; label: string; heading: string }[] = [
   { key: "research", label: "Research", heading: "highest research score first: who to contact next" },
   { key: "score", label: "Validation", heading: "highest validation score first" },
   { key: "recent", label: "Recent", heading: "most recent activity first" },
+  { key: "newest", label: "Newest", heading: "newest cases first" },
 ];
 
 function sortCases(items: PortfolioItem[], order: Order): PortfolioItem[] {
   if (order === "recent") return items;
+  if (order === "newest") return [...items].sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at));
   const key = (i: PortfolioItem) => (order === "research" ? i.research_score.total : (i.validation?.score ?? -1));
   return [...items].sort((a, b) => key(b) - key(a));
 }
