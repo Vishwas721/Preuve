@@ -1,0 +1,1746 @@
+{
+  "meta": {
+    "schema_version": "1.2",
+    "method_version": "3",
+    "idea_id": "bff68214-933d-453c-aee7-e877550824f5",
+    "researcher": "claude-code",
+    "started_at": "2026-12-06T10:00:00Z",
+    "finished_at": "2026-12-06T12:00:00Z",
+    "queries": [
+      "(none: built by verifying a Gemini Deep Research report; no independent web searches)"
+    ],
+    "notes": "Built by verifying a Gemini Deep Research report (takeoff-outsourcing). Lean pass: 41 report claims checked by fetching the cited URL with Preuve's fetcher; 31 verified, 4 not on page as stated, 6 unfetchable (Reddit x3 robots.txt, Naukri timeout, PayScale 410, STACK developer docs 403). Only verified quotes are included. Gemini's own derived estimates (e.g. seat-count TAM, salary-to-SaaS ratios, INR conversions) were ignored. RevenueBase and Indeed figures were taken from the live page, which differs from the report. 10 prospect firms checked on their own sites; no contacts or personal names recorded."
+  },
+  "evidence": [
+    {
+      "ref": "ev-01",
+      "url": "https://advanceestimating.com/",
+      "title": "Accurate Construction Estimating Services @$12/hr | Advance Estimating",
+      "source_type": "company_site",
+      "quote": "100% Accurate Takeoffs Guaranteed @ just USD 12 per hour.",
+      "statement": "Indian take-off outsourcer Advance Estimating advertises take-offs at USD 12 per hour.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "45cf48a9-de6b-4d45-a011-b9479a8768a4"
+      ],
+      "company_name": "Advance Estimating"
+    },
+    {
+      "ref": "ev-02",
+      "url": "https://advanceestimating.com/",
+      "title": "Accurate Construction Estimating Services @$12/hr | Advance Estimating",
+      "source_type": "company_site",
+      "quote": "We offer our services to clients across the US, Canada, the UK, and Australia.",
+      "statement": "Advance Estimating sells to clients in the US, Canada, the UK and Australia.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Advance Estimating"
+    },
+    {
+      "ref": "ev-03",
+      "url": "https://www.outsource2india.com/eso/construction/construction-quantity-takeoff-services.asp",
+      "title": "Construction Quantity Takeoff Services - USA, Europe",
+      "source_type": "company_site",
+      "quote": "Our take off quantity surveying services help busy contractors by providing estimating services at just $12 per hour",
+      "statement": "Outsource2india prices take-off/estimating services at $12 per hour.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "45cf48a9-de6b-4d45-a011-b9479a8768a4"
+      ],
+      "company_name": "Outsource2india"
+    },
+    {
+      "ref": "ev-04",
+      "url": "https://www.flatworldsolutions.com/construction/construction-quantity-takeoff.php",
+      "title": "Outsource Construction Quantity Takeoff Services - FWS",
+      "source_type": "company_site",
+      "quote": "Avail best-in-class services at affordable rates Starts @ $12 /hour",
+      "statement": "Flatworld Solutions advertises quantity take-off services starting at $12 per hour.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "45cf48a9-de6b-4d45-a011-b9479a8768a4"
+      ],
+      "company_name": "Flatworld Solutions"
+    },
+    {
+      "ref": "ev-05",
+      "url": "https://www.virtualemployee.com/services/engineers-architects/hire-structural-civil-engineering",
+      "title": "Hire Civil Engineers in India from $8/hr",
+      "source_type": "company_site",
+      "quote": "VE’s seasoned quantity surveyors and engineers extract disciplined measurements from drawings and BIM models, compiling clear quantity schedules",
+      "statement": "Virtual Employee (India) offers dedicated quantity surveyors on a hire-by-the-hour model (page title: 'Hire Civil Engineers in India from $8/hr').",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "45cf48a9-de6b-4d45-a011-b9479a8768a4"
+      ],
+      "company_name": "Virtual Employee"
+    },
+    {
+      "ref": "ev-06",
+      "url": "https://www.takeofix.com/concrete-estimating-services",
+      "title": "Concrete Takeoff Services | Takeofix",
+      "source_type": "company_site",
+      "quote": "Pay-As-You-Go Fixed Quote per Project $18 / hr base rate 100% Upfront Fixed Quote · Zero billable clock",
+      "statement": "Takeofix (Kochi/Bengaluru) sells take-offs as a fixed quote per project derived from an $18/hr base rate.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "45cf48a9-de6b-4d45-a011-b9479a8768a4"
+      ],
+      "company_name": "Takeofix Solutions"
+    },
+    {
+      "ref": "ev-07",
+      "url": "https://www.takeofix.com/concrete-estimating-services",
+      "title": "Concrete Takeoff Services | Takeofix",
+      "source_type": "company_site",
+      "quote": "PlanSwift & OST + Bluebeam Suite Included ($0 license fees) Direct Daily Communication (Slack, Teams, Email, Phone) 2-Tier Senior QC Review on every drawing package",
+      "statement": "Takeofix's dedicated-estimator retainer bundles PlanSwift, OST and Bluebeam licences and a 2-tier senior QC review on every drawing package.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "3376600f-4dea-42d1-9872-c29436940ec5",
+        "9c005baa-6d40-4d17-abe1-62cb3ec8d4f9",
+        "45cf48a9-de6b-4d45-a011-b9479a8768a4"
+      ],
+      "company_name": "Takeofix Solutions"
+    },
+    {
+      "ref": "ev-08",
+      "url": "https://optimarprecon.com/best-companies-to-outsource-construction-cost-estimating-to-in-the-us/",
+      "title": "How to Choose a Construction Estimating Partner (2027 Guide) | Optimar Precon",
+      "source_type": "industry_publication",
+      "quote": "Per-project estimates usually cost $300 to $1,200 from an offshore service, hourly support runs $15 to $45 an hour, and a dedicated full-time offshore estimator costs about $2,800 to $4,500 a month.",
+      "statement": "An Indian estimating provider's buyer guide states offshore per-project estimates cost $300-$1,200, hourly support $15-$45/hr and a dedicated offshore estimator $2,800-$4,500/month.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "45cf48a9-de6b-4d45-a011-b9479a8768a4"
+      ],
+      "company_name": "Optimar Precon"
+    },
+    {
+      "ref": "ev-09",
+      "url": "https://massbidestimation.com/guides/construction-estimate-cost/",
+      "title": "How Much Does a Construction Estimate Cost? 2026 Prices",
+      "source_type": "industry_publication",
+      "quote": "An outsourced construction estimate for a single trade typically costs $100 to $250, and a larger or multi-trade project typically costs $200 to $500. At MassBid Estimation a single project starts at $199, and a monthly plan for 10 to 15 projects starts at $1,499.",
+      "statement": "An estimating service states single-trade outsourced estimates typically cost $100-$250 and offers a monthly plan for 10-15 projects from $1,499.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "45cf48a9-de6b-4d45-a011-b9479a8768a4"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-10",
+      "url": "https://f5hiringsolutions.com/blog/construction-estimator-remote-hiring-guide-2026",
+      "title": "Remote Construction Estimator From India: 2026 Cost, Software, Takeoffs and Vetting Guide",
+      "source_type": "industry_publication",
+      "quote": "A remote construction estimator through F5 Hiring Solutions costs $450–$800 per week, all-inclusive of salary, HR, payroll, equipment, and management.",
+      "statement": "A staffing firm places full-time remote estimators from India at $450-$800 per week all-inclusive (dedicated-FTE billing model).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "45cf48a9-de6b-4d45-a011-b9479a8768a4"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-11",
+      "url": "https://f5hiringsolutions.com/blog/construction-estimator-remote-hiring-guide-2026",
+      "title": "Remote Construction Estimator From India: 2026 Cost, Software, Takeoffs and Vetting Guide",
+      "source_type": "industry_publication",
+      "quote": "U.S. loaded cost: $78,740 × 1.4286 = $112,488 per year",
+      "statement": "The same guide puts the US loaded cost of an in-house estimator at $112,488 per year, the arbitrage offshore firms sell against.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "45cf48a9-de6b-4d45-a011-b9479a8768a4"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-12",
+      "url": "https://unicalibreestimating.com/compare/per-project-vs-dedicated-fte/",
+      "title": "Per-Project vs. Dedicated FTE Estimating: When to Switch | Unicalibre",
+      "source_type": "industry_publication",
+      "quote": "A full FTE month is approximately 160 productive hours. A dedicated FTE becomes cheaper on a per-bid basis once your monthly estimator hours exceed roughly 75% of a full FTE — roughly 120 hours per month.",
+      "statement": "An estimating provider frames the choice between per-project and dedicated-FTE billing; an FTE month is about 160 productive hours.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "45cf48a9-de6b-4d45-a011-b9479a8768a4"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-13",
+      "url": "https://in.indeed.com/career/quantity-surveyor/salaries",
+      "title": "Quantity surveyor salary in India | Indeed",
+      "source_type": "job_posting",
+      "quote": "The average salary for a Quantity Surveyor is ₹31,163 per month in India. This figure is based on 54 salaries taken from job postings on Indeed in the past 36 months, last updated on 14 February 2026.",
+      "statement": "Indeed India reports an average Quantity Surveyor salary of ₹31,163 per month (54 postings, updated Feb 2026).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [],
+      "company_name": null
+    },
+    {
+      "ref": "ev-14",
+      "url": "https://in.indeed.com/career/quantity-surveyor/salaries/Chennai--Tamil-Nadu",
+      "title": "Quantity surveyor salary in Chennai, Tamil Nadu | Indeed",
+      "source_type": "job_posting",
+      "quote": "The average salary for a Quantity Surveyor is ₹27,802 per month in Chennai, Tamil Nadu. This figure is based on 29 salaries taken from job postings on Indeed in the past 36 months, last updated on 3 March 2024.",
+      "statement": "Indeed reports an average Quantity Surveyor salary of ₹27,802 per month in Chennai (29 postings, last updated March 2024).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": null
+    },
+    {
+      "ref": "ev-15",
+      "url": "https://advanceestimating.com/pages/biggest-construction-takeoff-service-company-for-us-contractors",
+      "title": "Biggest construction takeoff service company for US contractors",
+      "source_type": "company_site",
+      "quote": "We use Bluebeam, Planswift, On Screen takeoff, Stack, RFMS Measure and many other software.",
+      "statement": "Advance Estimating uses Bluebeam, PlanSwift, On-Screen Takeoff, STACK and RFMS Measure.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "3376600f-4dea-42d1-9872-c29436940ec5"
+      ],
+      "company_name": "Advance Estimating"
+    },
+    {
+      "ref": "ev-16",
+      "url": "https://www.optimarconsulting.com/blog/offshore-construction-estimating-team/",
+      "title": "How to Build an Offshore Construction Estimating Team | Optimar",
+      "source_type": "industry_publication",
+      "quote": "They operate on your schedule, in your software, and to your standards.",
+      "statement": "Dedicated offshore estimating teams work in the client's software and to the client's standards.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "3376600f-4dea-42d1-9872-c29436940ec5"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-17",
+      "url": "https://www.optimarconsulting.com/blog/offshore-construction-estimating-team/",
+      "title": "How to Build an Offshore Construction Estimating Team | Optimar",
+      "source_type": "industry_publication",
+      "quote": "Data is handled through your own project platforms, Procore, Bluebeam, and Autodesk, not through third-party systems.",
+      "statement": "In the dedicated-team model, client data stays on the client's own platforms rather than third-party systems, a barrier for an outsourcer-bought AI tool.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "3376600f-4dea-42d1-9872-c29436940ec5"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-18",
+      "url": "https://help.constructconnect.com/05-a-detailed-look-at-the-planswift-tools-tab-178/planswift-05-04-tools-tab-zip-exporting-and-importing-swiftjobs-to-share-with-another-planswift-user-1780",
+      "title": "PlanSwift - 05.04 Tools Tab: Zip (Exporting and Importing SwiftJobs)",
+      "source_type": "company_site",
+      "quote": "PlanSwift 12 *.swiftjob files do not support backwards compatibility, so they can only be opened in PlanSwift 12.",
+      "statement": "PlanSwift's native .swiftjob files are version-locked, which complicates producing 'PlanSwift-compatible' output from a third-party tool.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "3376600f-4dea-42d1-9872-c29436940ec5"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-19",
+      "url": "https://www.takeofix.com/about",
+      "title": "About Takeofix Solutions",
+      "source_type": "company_site",
+      "quote": "you send us your drawings, and we deliver structured Excel files and color-coded markups that show exactly what was counted.",
+      "statement": "Takeofix delivers take-offs as structured Excel files plus colour-coded markups.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "3376600f-4dea-42d1-9872-c29436940ec5"
+      ],
+      "company_name": "Takeofix Solutions"
+    },
+    {
+      "ref": "ev-20",
+      "url": "https://www.globalintegra.com/integra-quant-ai",
+      "title": "AI Construction Takeoff Software | Integra Quant AI",
+      "source_type": "company_site",
+      "quote": "Integra Quant AI runs on our side. The engine does the takeoff, our team verifies every output before it reaches you",
+      "statement": "Integra Global Solutions, an outsourcer with India offices, built its own AI take-off engine and sells AI-plus-human-QC take-offs.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "103777ea-f74c-4331-bff2-b4df5ce18975",
+        "9c005baa-6d40-4d17-abe1-62cb3ec8d4f9"
+      ],
+      "company_name": "Integra Global Solutions"
+    },
+    {
+      "ref": "ev-21",
+      "url": "https://www.globalintegra.com/integra-quant-ai",
+      "title": "AI Construction Takeoff Software | Integra Quant AI",
+      "source_type": "company_site",
+      "quote": "Our team checks the full Excel file before it leaves us. No takeoff is released unchecked not on a rush, not on a small scope.",
+      "statement": "Integra keeps a full human QC check on every AI take-off before release.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "9c005baa-6d40-4d17-abe1-62cb3ec8d4f9"
+      ],
+      "company_name": "Integra Global Solutions"
+    },
+    {
+      "ref": "ev-22",
+      "url": "https://www.flatworldsolutions.com/construction/construction-quantity-takeoff.php",
+      "title": "Outsource Construction Quantity Takeoff Services - FWS",
+      "source_type": "company_site",
+      "quote": "The agent-in-the-loop setup supports first-pass tasks, while specialists finalize outputs and ensure validation.",
+      "statement": "Flatworld Solutions already markets an AI-assisted first-pass take-off with specialists finalising outputs.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "103777ea-f74c-4331-bff2-b4df5ce18975",
+        "9c005baa-6d40-4d17-abe1-62cb3ec8d4f9"
+      ],
+      "company_name": "Flatworld Solutions"
+    },
+    {
+      "ref": "ev-23",
+      "url": "https://attentive.ai/about-us",
+      "title": "About Attentive.ai",
+      "source_type": "company_site",
+      "quote": "Attentive.ai is building the future of Outcomes as a Service for construction. The company combines AI software with human expertise",
+      "statement": "Attentive.ai (Beam AI) combines AI software with human expertise, i.e. it sells outcomes in competition with outsourcers.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "103777ea-f74c-4331-bff2-b4df5ce18975"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-24",
+      "url": "https://www.ibeam.ai/pricing",
+      "title": "Beam AI Pricing",
+      "source_type": "company_site",
+      "quote": "Done For You - Construction plans Starts at $25K annual license Based on trade and volume",
+      "statement": "Beam AI sells a 'Done For You' AI take-off service from $25K per year.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "103777ea-f74c-4331-bff2-b4df5ce18975"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-25",
+      "url": "https://www.ibeam.ai/pricing",
+      "title": "Beam AI Pricing",
+      "source_type": "company_site",
+      "quote": "Do It Yourself - Construction plans Starts at $8K annual license per trade",
+      "statement": "Beam AI's self-serve AI take-off starts at $8K per year per trade.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": null
+    },
+    {
+      "ref": "ev-26",
+      "url": "https://optimarprecon.com/best-companies-to-outsource-construction-cost-estimating-to-in-the-us/",
+      "title": "How to Choose a Construction Estimating Partner (2027 Guide) | Optimar Precon",
+      "source_type": "industry_publication",
+      "quote": "AI-assisted takeoff: automated counts and area measurement speed up the measuring, which shifts the value of a provider toward scope review, pricing judgment and query handling.",
+      "statement": "An Indian estimating provider says AI take-off shifts provider value from measuring to scope review and pricing judgment.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "9c005baa-6d40-4d17-abe1-62cb3ec8d4f9",
+        "981efc8d-540f-4a89-bcfd-dc0624b950f7"
+      ],
+      "company_name": "Optimar Precon"
+    },
+    {
+      "ref": "ev-27",
+      "url": "https://optimarprecon.com/best-companies-to-outsource-construction-cost-estimating-to-in-the-us/",
+      "title": "How to Choose a Construction Estimating Partner (2027 Guide) | Optimar Precon",
+      "source_type": "industry_publication",
+      "quote": "Security expectations: owners and GCs increasingly ask for certified information security from anyone handling their drawings and pricing.",
+      "statement": "Western owners and GCs increasingly require certified information security from drawing handlers, raising the bar for a third-party AI tool.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [
+        "981efc8d-540f-4a89-bcfd-dc0624b950f7"
+      ],
+      "company_name": "Optimar Precon"
+    },
+    {
+      "ref": "ev-28",
+      "url": "https://tristiks.com/blog/ai-tools-for-freelancers",
+      "title": "AI Tools for Freelancers in 2026: A Guide by Job",
+      "source_type": "industry_publication",
+      "quote": "Many client contracts and NDAs restrict sharing confidential information with third parties, and an AI service is a third party.",
+      "statement": "General guidance: client NDAs often restrict sharing confidential material with third-party AI services.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": null
+    },
+    {
+      "ref": "ev-29",
+      "url": "https://tristiks.com/blog/ai-tools-for-freelancers",
+      "title": "AI Tools for Freelancers in 2026: A Guide by Job",
+      "source_type": "industry_publication",
+      "quote": "Price more work by the result. Fixed fees and value-based pricing let you keep the gain from working faster.",
+      "statement": "Speed gains accrue to the service provider only under fixed-fee pricing, not hourly billing.",
+      "kind": "inference",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "45cf48a9-de6b-4d45-a011-b9479a8768a4"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-30",
+      "url": "https://www.bluebeam.com/resources/ebooks/aec-technology-outlook-report-2027/",
+      "title": "AEC Technology Outlook Report 2027 | Bluebeam",
+      "source_type": "report",
+      "quote": "About 28% of U.S. firms are running AI in production, while 60% have AI in play in some form.",
+      "statement": "Bluebeam's 2027 outlook survey: about 28% of US AEC firms run AI in production; 60% have AI in play in some form.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "981efc8d-540f-4a89-bcfd-dc0624b950f7"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-31",
+      "url": "https://www.bluebeam.com/resources/ebooks/aec-technology-outlook-report-2027/",
+      "title": "AEC Technology Outlook Report 2027 | Bluebeam",
+      "source_type": "report",
+      "quote": "Cost estimation leads at 69%.",
+      "statement": "Among AI-using AEC firms, cost estimation is the leading use (69%), so Western clients are adopting AI for exactly the work outsourcers sell.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "981efc8d-540f-4a89-bcfd-dc0624b950f7"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-32",
+      "url": "https://www.bluebeam.com/resources/ebooks/aec-technology-outlook-report-2027/",
+      "title": "AEC Technology Outlook Report 2027 | Bluebeam",
+      "source_type": "report",
+      "quote": "High implementation costs were named by 50% of firms still piloting and 50% of firms that scaled.",
+      "statement": "Half of AEC firms cite high implementation costs as an AI barrier.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "981efc8d-540f-4a89-bcfd-dc0624b950f7"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-33",
+      "url": "https://www.constructionindustry.ai/analysis/bluebeam-2027-outlook-28-percent-ai-production-flat/",
+      "title": "28% of US AEC Firms Run AI in Production",
+      "source_type": "news",
+      "quote": "Bluebeam, part of the Nemetschek Group, says the survey behind it covers 750 US AEC technology decision-makers at manager level or above, fielded online in July 2026 by Hanover Research.",
+      "statement": "The Bluebeam survey covers 750 US AEC technology decision-makers, fielded July 2026 by Hanover Research.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "981efc8d-540f-4a89-bcfd-dc0624b950f7"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-34",
+      "url": "https://www.constructionindustry.ai/analysis/bluebeam-2027-outlook-28-percent-ai-production-flat/",
+      "title": "28% of US AEC Firms Run AI in Production",
+      "source_type": "news",
+      "quote": "ServiceTitan’s 2026 Commercial State of the Trades, published 24 September from a July survey of 1,020 commercial contractors, found 62% had tried AI and 15% of users could show clear ROI.",
+      "statement": "A July 2026 survey of 1,020 commercial contractors found 62% had tried AI but only 15% of users could show clear ROI.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "981efc8d-540f-4a89-bcfd-dc0624b950f7"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-35",
+      "url": "https://www.klevere.ai/blog/ai-construction-estimating-and-takeoffs",
+      "title": "AI for Construction Estimating: Takeoffs Guide 2026",
+      "source_type": "industry_publication",
+      "quote": "An estimator still needs to confirm the scale, classify items and review the output, and weaker results are common on scanned, MEP or civil drawings.",
+      "statement": "AI take-off still needs estimator review and performs worse on scanned, MEP and civil drawings.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "9c005baa-6d40-4d17-abe1-62cb3ec8d4f9",
+        "103777ea-f74c-4331-bff2-b4df5ce18975"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-36",
+      "url": "https://www.klevere.ai/blog/ai-construction-estimating-and-takeoffs",
+      "title": "AI for Construction Estimating: Takeoffs Guide 2026",
+      "source_type": "industry_publication",
+      "quote": "Vendors publish their own figures, such as Togal.AI's claim of 98 percent accuracy on its FAQ, but we found no independent test across drawing types.",
+      "statement": "No independent test of AI take-off accuracy across drawing types was found; vendor accuracy figures are self-reported.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "103777ea-f74c-4331-bff2-b4df5ce18975"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-37",
+      "url": "https://www.klevere.ai/blog/ai-construction-estimating-and-takeoffs",
+      "title": "AI for Construction Estimating: Takeoffs Guide 2026",
+      "source_type": "industry_publication",
+      "quote": "On-Screen Takeoff offers a suite called Takeoff Boost with Auto Takeoff, Auto Count and Auto Link, and PlanSwift offers Auto Takeoff, Auto Count and Auto Scale.",
+      "statement": "The incumbent desk tools outsourcers already use (On-Screen Takeoff, PlanSwift) now ship AI auto take-off features.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "103777ea-f74c-4331-bff2-b4df5ce18975",
+        "3376600f-4dea-42d1-9872-c29436940ec5"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-38",
+      "url": "https://www.thetakeoff.ai/handbook/quantity-takeoff-service",
+      "title": "Quantity Takeoff Service vs AI Takeoff | The Takeoff AI",
+      "source_type": "company_site",
+      "quote": "Contractors outsource takeoff services when the bid board is fuller than the team can count. AI takeoff does the same count in hours",
+      "statement": "AI take-off vendors pitch directly against outsourced take-off services for contractor overflow work.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "981efc8d-540f-4a89-bcfd-dc0624b950f7"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-39",
+      "url": "https://heygaudi.ai/compare/planswift",
+      "title": "Gaudi AI vs. PlanSwift",
+      "source_type": "company_site",
+      "quote": "Gaudi does the takeoff for you, for $30 a project, back in minutes.",
+      "statement": "Gaudi AI sells automated take-offs at $30 a project, far below offshore per-project fees.",
+      "kind": "fact",
+      "stance": "supports",
+      "relevance": "high",
+      "unknown_ids": [
+        "981efc8d-540f-4a89-bcfd-dc0624b950f7",
+        "45cf48a9-de6b-4d45-a011-b9479a8768a4"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-40",
+      "url": "https://www.togal.ai/vs/beam-ai",
+      "title": "Compare Togal.AI vs Beam AI",
+      "source_type": "company_site",
+      "quote": "no amount of speed in a self-service tool substitutes for having nobody to run it.",
+      "statement": "Togal concedes self-serve AI does not solve a lack of estimators, which is the gap outsourcers fill.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "981efc8d-540f-4a89-bcfd-dc0624b950f7"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-41",
+      "url": "https://www.kreo.net/pricing",
+      "title": "Pricing Plans — Kreo Software",
+      "source_type": "company_site",
+      "quote": "Pro AI-powered takeoff for estimators who need to move faster $ 175 per user per month billed annually",
+      "statement": "Kreo Pro (AI take-off) costs $175 per user per month billed annually.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [],
+      "company_name": null
+    },
+    {
+      "ref": "ev-42",
+      "url": "https://www.togal.ai/pricing",
+      "title": "Pricing - Togal",
+      "source_type": "company_site",
+      "quote": "Growth $ 299 / mo per user, billed yearly",
+      "statement": "Togal.AI Growth costs $299 per user per month billed yearly.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [],
+      "company_name": null
+    },
+    {
+      "ref": "ev-43",
+      "url": "https://bildrix.com/pricing",
+      "title": "Bildrix Pricing | AI Takeoff",
+      "source_type": "company_site",
+      "quote": "Pay as you go, or $397 a seat a month, billed annually.",
+      "statement": "Bildrix AI take-off costs $397 a seat a month billed annually, or pay as you go.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": null
+    },
+    {
+      "ref": "ev-44",
+      "url": "https://www.planswift.com/pricing/",
+      "title": "PlanSwift Pricing",
+      "source_type": "company_site",
+      "quote": "PlanSwift Core $3,000 / year · 1 seat $2,500 / year per seat for 2+ seats Everything in Essential, plus the full Takeoff BOOST™ suite.",
+      "statement": "PlanSwift Core, which includes the AI Takeoff BOOST suite, costs $3,000/year for one seat ($2,500/seat for 2+).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "high",
+      "unknown_ids": [
+        "3376600f-4dea-42d1-9872-c29436940ec5"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-45",
+      "url": "https://www.planswift.com/pricing/",
+      "title": "PlanSwift Pricing",
+      "source_type": "company_site",
+      "quote": "- The full Takeoff BOOST™ suite: adds Auto Takeoff, the AI tool that builds a first-pass takeoff for areas, lengths, and counts in minutes.",
+      "statement": "PlanSwift's Auto Takeoff builds an AI first-pass take-off, the core of the proposed product, inside a tool outsourcers already use.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [
+        "103777ea-f74c-4331-bff2-b4df5ce18975"
+      ],
+      "company_name": null
+    },
+    {
+      "ref": "ev-46",
+      "url": "https://www.takeoffmate.com/",
+      "title": "Takeoffmate",
+      "source_type": "company_site",
+      "quote": "Takeoffmate LLP is a remote estimating team for residential and commercial contractors — accurate takeoffs, fast turnarounds, and none of the overhead of an in-house estimator.",
+      "statement": "TakeoffMate is a remote take-off team for contractors.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "TakeoffMate LLP"
+    },
+    {
+      "ref": "ev-47",
+      "url": "https://www.takeoffmate.com/",
+      "title": "Takeoffmate",
+      "source_type": "company_site",
+      "quote": "ADDRESS Plot no. 37, 1st Floor, Pote Patil Road, Amravati",
+      "statement": "TakeoffMate's address is in Amravati (Maharashtra, India).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "TakeoffMate LLP"
+    },
+    {
+      "ref": "ev-48",
+      "url": "https://www.takeoffmate.com/",
+      "title": "Takeoffmate",
+      "source_type": "company_site",
+      "quote": "Over 12 years working with contractors across Canada and the USA.",
+      "statement": "TakeoffMate serves contractors in Canada and the USA.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "TakeoffMate LLP"
+    },
+    {
+      "ref": "ev-49",
+      "url": "https://www.visionestimators.com/about",
+      "title": "About Us | Vision Estimators",
+      "source_type": "company_site",
+      "quote": "We start with the drawings and scope, measure and structure quantities to your market’s standard — ASMM, NRM2, CIQS, NZS 4202 or CSI MasterFormat",
+      "statement": "Vision Estimators measures to each export market's standard (ASMM, NRM2, CIQS, NZS 4202, CSI MasterFormat).",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "3376600f-4dea-42d1-9872-c29436940ec5"
+      ],
+      "company_name": "Vision Estimators"
+    },
+    {
+      "ref": "ev-50",
+      "url": "https://www.visionestimators.com/about",
+      "title": "About Us | Vision Estimators",
+      "source_type": "company_site",
+      "quote": "Hyderabad, India Serving clients worldwide",
+      "statement": "Vision Estimators is based in Hyderabad, India.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Vision Estimators"
+    },
+    {
+      "ref": "ev-51",
+      "url": "https://preconindia.com/",
+      "title": "Home - Precon India",
+      "source_type": "company_site",
+      "quote": "With a core focus on the United States, we tap into India’s vast pool of diligent, hardworking, and cost-effective construction professionals.",
+      "statement": "Precon India builds India-based virtual estimating teams for US construction companies.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Precon India"
+    },
+    {
+      "ref": "ev-52",
+      "url": "https://thetakeoffcompany.com/",
+      "title": "The Takeoff Company",
+      "source_type": "company_site",
+      "quote": "The Takeoff Company , based in India, offers comprehensive remote staffing solutions and precise construction estimatin",
+      "statement": "The Takeoff Company is an India-based remote staffing and estimating provider.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "The Takeoff Company"
+    },
+    {
+      "ref": "ev-53",
+      "url": "https://thetakeoffcompany.com/",
+      "title": "The Takeoff Company",
+      "source_type": "company_site",
+      "quote": "Our Address New Delhi, India",
+      "statement": "The Takeoff Company's address is New Delhi, India.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "The Takeoff Company"
+    },
+    {
+      "ref": "ev-54",
+      "url": "https://www.advenser.com/architectural-quantity-takeoff-services/",
+      "title": "Architectural Quantity takeoff services | Advenser",
+      "source_type": "company_site",
+      "quote": "We have a team strength of 54 estimators, with experience in providing takeoff services to Engineers, Architects, General Contractors, and Developers.",
+      "statement": "Advenser has 54 estimators providing take-off services.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Advenser"
+    },
+    {
+      "ref": "ev-55",
+      "url": "https://www.advenser.com/contact-us/",
+      "title": "Contact Us | Advenser",
+      "source_type": "company_site",
+      "quote": "Advenser Engineering Services Pvt. Ltd (CSEZ Campus) 43 A, E Block, 4F, CSEZ, Kakkanad, Kochi Kerala, India.",
+      "statement": "Advenser has a delivery campus in Kochi, Kerala, India.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Advenser"
+    },
+    {
+      "ref": "ev-56",
+      "url": "https://www.mokshcad.com/estimation-and-take-offs/",
+      "title": "Estimation & Takeoffs | MokshCAD",
+      "source_type": "company_site",
+      "quote": "Ahmedabad - 380015, Gujarat, India",
+      "statement": "MokshCAD/Moksh Estimating has an office in Ahmedabad, Gujarat, India.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "MokshCAD"
+    },
+    {
+      "ref": "ev-57",
+      "url": "https://www.mokshcad.com/estimation-and-take-offs/",
+      "title": "Estimation & Takeoffs | MokshCAD",
+      "source_type": "company_site",
+      "quote": "- PlanSwift: Infuse agility and accuracy into every estimation, elevating your project planning and execution.",
+      "statement": "MokshCAD lists PlanSwift among the software used for its estimation and take-off service.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [
+        "3376600f-4dea-42d1-9872-c29436940ec5"
+      ],
+      "company_name": "MokshCAD"
+    },
+    {
+      "ref": "ev-58",
+      "url": "https://www.mokshcad.com/estimation-and-take-offs/",
+      "title": "Estimation & Takeoffs | MokshCAD",
+      "source_type": "company_site",
+      "quote": "Visit us: Moksh AI | Moksh Tech | Moksh Signs",
+      "statement": "The Moksh group lists a 'Moksh AI' unit alongside its estimating business.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "MokshCAD"
+    },
+    {
+      "ref": "ev-59",
+      "url": "https://buildnovatecorp.com/",
+      "title": "Buildnovate",
+      "source_type": "company_site",
+      "quote": "Buildnovate is a Construction service based company that provides construction takeoff and construction estimating solutions",
+      "statement": "Buildnovate provides construction take-off and estimating services.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Buildnovate Corporation"
+    },
+    {
+      "ref": "ev-60",
+      "url": "https://buildnovatecorp.com/",
+      "title": "Buildnovate",
+      "source_type": "company_site",
+      "quote": "Ganapathy, Coimbatore - 641006.",
+      "statement": "Buildnovate's office is in Coimbatore.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Buildnovate Corporation"
+    },
+    {
+      "ref": "ev-61",
+      "url": "https://www.ibntech.com/construction-takeoff-estimation-services/",
+      "title": "Construction Takeoff and Estimation Services in USA | IBN Technologies",
+      "source_type": "company_site",
+      "quote": "We utilize industry-leading software like Procore ERP, Bluebeam, CostX, Trimble Estimation and STACK to deliver fast, accurate, and scalable estimates.",
+      "statement": "IBN Technologies delivers take-off/estimation using Bluebeam, CostX, Trimble Estimation and STACK.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [
+        "3376600f-4dea-42d1-9872-c29436940ec5"
+      ],
+      "company_name": "IBN Technologies"
+    },
+    {
+      "ref": "ev-62",
+      "url": "https://www.ibntech.com/construction-takeoff-estimation-services/",
+      "title": "Construction Takeoff and Estimation Services in USA | IBN Technologies",
+      "source_type": "company_site",
+      "quote": "Bibwewadi Road, Pune-411037, Maharashtra, India",
+      "statement": "IBN Technologies has an office in Pune, India.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "IBN Technologies"
+    },
+    {
+      "ref": "ev-63",
+      "url": "https://www.takeofix.com/about",
+      "title": "About Takeofix Solutions",
+      "source_type": "company_site",
+      "quote": "we serve contractors in the USA, Canada, the UK, and Australia with high-accuracy quantity counts.",
+      "statement": "Takeofix serves contractors in the USA, Canada, the UK and Australia.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "medium",
+      "unknown_ids": [],
+      "company_name": "Takeofix Solutions"
+    },
+    {
+      "ref": "ev-64",
+      "url": "https://www.takeofix.com/about",
+      "title": "About Takeofix Solutions",
+      "source_type": "company_site",
+      "quote": "OUR OFFICES Kochi: 2nd Floor, Muscat Tower, Chalikkavattom, Vennala, Ernakulam-682028",
+      "statement": "Takeofix has an office in Kochi (Ernakulam), India.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Takeofix Solutions"
+    },
+    {
+      "ref": "ev-65",
+      "url": "https://www.flatworldsolutions.com/construction/construction-quantity-takeoff.php",
+      "title": "Outsource Construction Quantity Takeoff Services - FWS",
+      "source_type": "company_site",
+      "quote": "Kothanur, Bengaluru, Karnataka 560077",
+      "statement": "Flatworld Solutions has an office in Bengaluru, India.",
+      "kind": "fact",
+      "stance": "neutral",
+      "relevance": "low",
+      "unknown_ids": [],
+      "company_name": "Flatworld Solutions"
+    },
+    {
+      "ref": "ev-66",
+      "url": "https://revenuebase.ai/companies/construction-estimating-services/india",
+      "title": "Construction estimating services based in India | RevenueBase",
+      "source_type": "directory",
+      "quote": "RevenueBase identified 136 company matches for construction estimating services associated with India as of November 2026 and tracks 949 professional contacts across them, including 153 with verified work emails. Pune is the largest hub.",
+      "statement": "A B2B company directory lists 136 construction-estimating-service firms associated with India (Nov 2026), so the identifiable buyer pool is small.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [],
+      "company_name": null
+    },
+    {
+      "ref": "ev-67",
+      "url": "https://revenuebase.ai/companies/construction-estimating-services/india",
+      "title": "Construction estimating services based in India | RevenueBase",
+      "source_type": "directory",
+      "quote": "1-10 Median size (employees)",
+      "statement": "The median such Indian firm has 1-10 employees, which implies small seat counts per buyer.",
+      "kind": "fact",
+      "stance": "contradicts",
+      "relevance": "high",
+      "unknown_ids": [],
+      "company_name": null
+    }
+  ],
+  "unknown_findings": [
+    {
+      "unknown_id": "45cf48a9-de6b-4d45-a011-b9479a8768a4",
+      "status": "answered",
+      "summary": [
+        {
+          "statement": "Indian outsourcers publicly advertise hourly rates of about $8-$18/hr (Virtual Employee, Advance Estimating, Outsource2india, Flatworld, Takeofix).",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-05",
+            "ev-01",
+            "ev-03",
+            "ev-04",
+            "ev-06"
+          ]
+        },
+        {
+          "statement": "Per-project fixed quotes ($100-$250 single trade; $300-$1,200 per offshore estimate) and dedicated-FTE retainers ($450-$800/week; $2,800-$4,500/month) are also common.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-09",
+            "ev-08",
+            "ev-10",
+            "ev-06"
+          ]
+        },
+        {
+          "statement": "Under hourly or FTE billing, faster take-off does not raise the outsourcer's revenue; only fixed-fee work captures the speed gain.",
+          "kind": "inference",
+          "evidence_ids": [
+            "ev-29",
+            "ev-06"
+          ]
+        }
+      ]
+    },
+    {
+      "unknown_id": "9c005baa-6d40-4d17-abe1-62cb3ec8d4f9",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "Outsourcers already split work into an AI or junior first pass followed by specialist validation, with 2-tier QC on every package.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-22",
+            "ev-21",
+            "ev-07"
+          ]
+        },
+        {
+          "statement": "AI output still needs estimator review and is weaker on scanned, MEP and civil drawings.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-35"
+          ]
+        },
+        {
+          "statement": "No source quantified the share of estimator hours spent on first-pass measurement versus checking and pricing.",
+          "kind": "assumption",
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "unknown_id": "3376600f-4dea-42d1-9872-c29436940ec5",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "Indian outsourcers use Bluebeam, PlanSwift, On-Screen Takeoff, STACK, CostX and RFMS, and deliver Excel files with marked-up plans.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-15",
+            "ev-61",
+            "ev-19",
+            "ev-21"
+          ]
+        },
+        {
+          "statement": "Dedicated offshore teams often work in the client's own software and platforms.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-16",
+            "ev-17"
+          ]
+        },
+        {
+          "statement": "PlanSwift's .swiftjob files are version-locked, so 'PlanSwift-compatible' output is harder than Excel.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-18"
+          ]
+        }
+      ]
+    },
+    {
+      "unknown_id": "103777ea-f74c-4331-bff2-b4df5ce18975",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "Larger outsourcers (Integra, Flatworld) have built or adopted AI-assisted take-off in-house rather than publicly naming a third-party tool.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-20",
+            "ev-22"
+          ]
+        },
+        {
+          "statement": "The incumbent tools outsourcers already pay for (PlanSwift Core, On-Screen Takeoff) now include AI auto take-off.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-45",
+            "ev-37"
+          ]
+        },
+        {
+          "statement": "No evidence was found on which tools smaller shops tried and abandoned, or why.",
+          "kind": "assumption",
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "unknown_id": "2e0c6c78-8911-4b2d-a024-83f87db0fb12",
+      "status": "no_evidence_found",
+      "summary": []
+    },
+    {
+      "unknown_id": "981efc8d-540f-4a89-bcfd-dc0624b950f7",
+      "status": "partially_answered",
+      "summary": [
+        {
+          "statement": "Western AEC firms are adopting AI themselves: about 28% run it in production and cost estimation is the top use among AI users (69%).",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-30",
+            "ev-31"
+          ]
+        },
+        {
+          "statement": "AI vendors pitch directly as a replacement for outsourced take-off (e.g. $30 per project).",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-38",
+            "ev-39"
+          ]
+        },
+        {
+          "statement": "Clients increasingly require certified information security from drawing handlers.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-27"
+          ]
+        },
+        {
+          "statement": "No source showed Western clients asking their offshore providers to use AI take-off tools.",
+          "kind": "assumption",
+          "evidence_ids": []
+        }
+      ]
+    }
+  ],
+  "hypothesis_update": null,
+  "new_unknowns": [],
+  "competitors": [
+    {
+      "ref": "comp-01",
+      "name": "Integra Quant AI (Integra Global Solutions)",
+      "url": "https://www.globalintegra.com/integra-quant-ai",
+      "kind": "service",
+      "description": "Outsourcer's in-house AI take-off engine plus human QC, delivering Excel take-offs in 24-48h.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-20",
+        "ev-21"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-02",
+      "name": "Beam AI (Attentive.ai)",
+      "url": "https://www.ibeam.ai",
+      "kind": "direct",
+      "description": "AI take-off software (DIY) and AI-plus-human 'Done For You' take-offs sold to contractors.",
+      "pricing_note": "DIY from $8K/yr per trade; Done For You from $25K/yr.",
+      "evidence_refs": [
+        "ev-24",
+        "ev-25",
+        "ev-23"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-03",
+      "name": "PlanSwift (Takeoff BOOST)",
+      "url": "https://www.planswift.com",
+      "kind": "indirect",
+      "description": "Incumbent take-off tool used by outsourcers; Core tier adds AI Auto Takeoff first pass.",
+      "pricing_note": "Essential $2,000/yr, Core $3,000/yr for 1 seat ($2,500/seat for 2+).",
+      "evidence_refs": [
+        "ev-44",
+        "ev-45",
+        "ev-37",
+        "ev-15"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-04",
+      "name": "On-Screen Takeoff (Takeoff Boost)",
+      "url": "https://www.constructconnect.com",
+      "kind": "indirect",
+      "description": "Incumbent take-off tool with Auto Takeoff, Auto Count and Auto Link AI suite.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-37",
+        "ev-15"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-05",
+      "name": "Togal.AI",
+      "url": "https://www.togal.ai",
+      "kind": "direct",
+      "description": "Self-serve AI take-off for contractors.",
+      "pricing_note": "Growth $299/user/month billed yearly.",
+      "evidence_refs": [
+        "ev-42",
+        "ev-40"
+      ],
+      "sentiment": [
+        {
+          "statement": "An independent guide notes Togal's 98% accuracy claim is vendor-published with no independent test found.",
+          "kind": "fact",
+          "evidence_ids": [
+            "ev-36"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "comp-06",
+      "name": "Kreo",
+      "url": "https://www.kreo.net",
+      "kind": "direct",
+      "description": "Cloud AI take-off and estimating.",
+      "pricing_note": "Pro $175/user/month billed annually.",
+      "evidence_refs": [
+        "ev-41"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-07",
+      "name": "Bildrix",
+      "url": "https://bildrix.com",
+      "kind": "direct",
+      "description": "AI take-off, pay-as-you-go or per seat.",
+      "pricing_note": "$397/seat/month billed annually, or pay as you go.",
+      "evidence_refs": [
+        "ev-43"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-08",
+      "name": "Gaudi AI",
+      "url": "https://heygaudi.ai",
+      "kind": "direct",
+      "description": "Pay-per-project automated take-off service.",
+      "pricing_note": "$30 a project.",
+      "evidence_refs": [
+        "ev-39"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-09",
+      "name": "The Takeoff AI",
+      "url": "https://www.thetakeoff.ai",
+      "kind": "direct",
+      "description": "AI take-off pitched as a replacement for outsourced take-off services.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-38"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-10",
+      "name": "Flatworld Solutions (AI-assisted take-off)",
+      "url": "https://www.flatworldsolutions.com",
+      "kind": "service",
+      "description": "Indian outsourcer offering AI-assisted first-pass take-off with specialist validation from $12/hr.",
+      "pricing_note": "Starts at $12/hour.",
+      "evidence_refs": [
+        "ev-22",
+        "ev-04"
+      ],
+      "sentiment": []
+    },
+    {
+      "ref": "comp-11",
+      "name": "Manual digital take-off by offshore estimators",
+      "kind": "manual",
+      "description": "Estimators measuring in PlanSwift/OST/Bluebeam, with 2-tier human QC, billed hourly, per project or per FTE.",
+      "pricing_note": null,
+      "evidence_refs": [
+        "ev-15",
+        "ev-07",
+        "ev-01",
+        "ev-08"
+      ],
+      "sentiment": []
+    }
+  ],
+  "current_solutions": [
+    {
+      "statement": "Most offshore take-off is done by estimators measuring manually in PlanSwift, On-Screen Takeoff, Bluebeam or STACK, with human QC, delivered as Excel.",
+      "kind": "fact",
+      "evidence_ids": [
+        "ev-15",
+        "ev-07",
+        "ev-19"
+      ]
+    },
+    {
+      "statement": "Larger Indian outsourcers have built their own AI-plus-human-QC take-off pipelines (Integra Quant AI, Flatworld's agent-in-the-loop).",
+      "kind": "fact",
+      "evidence_ids": [
+        "ev-20",
+        "ev-22"
+      ]
+    },
+    {
+      "statement": "Incumbent take-off tools now bundle AI auto take-off (PlanSwift Core, On-Screen Takeoff Boost).",
+      "kind": "fact",
+      "evidence_ids": [
+        "ev-45",
+        "ev-37"
+      ]
+    },
+    {
+      "statement": "Western AI vendors (Togal, Kreo, Beam, Gaudi) price in USD for contractors, from $30/project to $25K/yr, and position against outsourced take-off.",
+      "kind": "fact",
+      "evidence_ids": [
+        "ev-42",
+        "ev-41",
+        "ev-24",
+        "ev-39",
+        "ev-38"
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "ref": "co-01",
+      "name": "TakeoffMate LLP",
+      "website": "https://www.takeoffmate.com",
+      "icp_id": null,
+      "location": "Amravati, Maharashtra, India",
+      "industry": "Construction take-off outsourcing",
+      "description": "Remote take-off team in India serving US and Canadian contractors; a pure-play estimating outsourcer.",
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-47"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-46",
+        "ev-47",
+        "ev-48"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Pure-play remote take-off provider for North American contractors.",
+          "evidence_refs": [
+            "ev-46",
+            "ev-48"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No evidence.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-02",
+      "name": "Vision Estimators",
+      "website": "https://www.visionestimators.com",
+      "icp_id": null,
+      "location": "Hyderabad, India",
+      "industry": "Construction estimating outsourcing",
+      "description": "Hyderabad estimating firm measuring to AU/UK/CA/NZ/US standards for contractors worldwide.",
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-50"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-49",
+        "ev-50"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Exports trade estimates and take-offs to the target Western markets.",
+          "evidence_refs": [
+            "ev-49"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No evidence.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-03",
+      "name": "Precon India",
+      "website": "https://preconindia.com",
+      "icp_id": null,
+      "location": "India",
+      "industry": "Preconstruction remote staffing",
+      "description": "Builds India-based virtual estimating teams for US construction companies (dedicated-FTE model).",
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-51"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-51"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Staffing model; estimators may work in client tools, which limits seat purchase.",
+          "evidence_refs": [
+            "ev-51"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No evidence.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-04",
+      "name": "The Takeoff Company",
+      "website": "https://thetakeoffcompany.com",
+      "icp_id": null,
+      "location": "New Delhi, India",
+      "industry": "Construction take-off outsourcing",
+      "description": "India-based remote staffing and take-off provider for contractors and architects.",
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-53"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-52",
+        "ev-53"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "India-based take-off and estimating provider.",
+          "evidence_refs": [
+            "ev-52"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No evidence.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-05",
+      "name": "Advenser",
+      "website": "https://www.advenser.com",
+      "icp_id": null,
+      "location": "Kochi and Bengaluru, India",
+      "industry": "Engineering / BIM and take-off outsourcing",
+      "description": "Engineering services firm with a 54-estimator take-off team, delivery campuses in Kochi.",
+      "size_estimate": {
+        "min": 54,
+        "max": null,
+        "signal": "Own site: team strength of 54 estimators",
+        "evidence_ref": "ev-54"
+      },
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-55"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-54",
+        "ev-55"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Sizeable dedicated estimator team, matches mid-sized ICP.",
+          "evidence_refs": [
+            "ev-54"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No evidence.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-06",
+      "name": "MokshCAD (Moksh Estimating)",
+      "website": "https://www.mokshcad.com",
+      "icp_id": null,
+      "location": "Ahmedabad, Gujarat, India",
+      "industry": "Construction estimating and take-off outsourcing",
+      "description": "Ahmedabad estimating/take-off provider using PlanSwift; group also runs a 'Moksh AI' unit.",
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-56"
+      },
+      "technologies": [
+        "PlanSwift"
+      ],
+      "evidence_refs": [
+        "ev-56",
+        "ev-57",
+        "ev-58"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Estimating and take-off service with Indian delivery.",
+          "evidence_refs": [
+            "ev-56",
+            "ev-57"
+          ]
+        },
+        "technology_fit": {
+          "rating": 2,
+          "rationale": "Uses PlanSwift; a group 'Moksh AI' unit may mean it builds its own.",
+          "evidence_refs": [
+            "ev-57",
+            "ev-58"
+          ]
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No evidence.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-07",
+      "name": "Buildnovate Corporation",
+      "website": "https://buildnovatecorp.com",
+      "icp_id": null,
+      "location": "Coimbatore, India",
+      "industry": "Construction take-off and estimating outsourcing",
+      "description": "Coimbatore firm providing take-off and estimating to contractors worldwide.",
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-60"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-59",
+        "ev-60"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Take-off/estimating service provider.",
+          "evidence_refs": [
+            "ev-59"
+          ]
+        },
+        "technology_fit": {
+          "rating": 0,
+          "rationale": "No evidence.",
+          "evidence_refs": []
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No evidence.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-08",
+      "name": "IBN Technologies",
+      "website": "https://www.ibntech.com",
+      "icp_id": null,
+      "location": "Pune, India",
+      "industry": "Multi-service outsourcing (incl. construction take-off)",
+      "description": "Pune outsourcer offering construction take-off/estimation with Bluebeam, CostX, Trimble and STACK.",
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-62"
+      },
+      "technologies": [
+        "Bluebeam",
+        "CostX",
+        "Trimble Estimation",
+        "STACK"
+      ],
+      "evidence_refs": [
+        "ev-61",
+        "ev-62"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Take-off is one vertical of a broad outsourcer.",
+          "evidence_refs": [
+            "ev-61"
+          ]
+        },
+        "technology_fit": {
+          "rating": 3,
+          "rationale": "Already pays for or uses multiple take-off tools.",
+          "evidence_refs": [
+            "ev-61"
+          ]
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No evidence.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-09",
+      "name": "Takeofix Solutions",
+      "website": "https://www.takeofix.com",
+      "icp_id": null,
+      "location": "Kochi and Bengaluru, India",
+      "industry": "Construction take-off outsourcing",
+      "description": "Kochi/Bengaluru take-off firm serving US/CA/UK/AU contractors, selling fixed quotes and dedicated estimators.",
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-64"
+      },
+      "technologies": [
+        "PlanSwift",
+        "On-Screen Takeoff",
+        "Bluebeam"
+      ],
+      "evidence_refs": [
+        "ev-63",
+        "ev-64",
+        "ev-06",
+        "ev-07",
+        "ev-19"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 4,
+          "rationale": "Pure-play exporter of take-offs to the target markets.",
+          "evidence_refs": [
+            "ev-63"
+          ]
+        },
+        "technology_fit": {
+          "rating": 3,
+          "rationale": "Bundles PlanSwift, OST and Bluebeam licences into its retainer.",
+          "evidence_refs": [
+            "ev-07"
+          ]
+        },
+        "other_signals": {
+          "rating": 2,
+          "rationale": "Fixed-quote pricing means faster take-offs would raise its margin.",
+          "evidence_refs": [
+            "ev-06"
+          ]
+        }
+      },
+      "contacts": []
+    },
+    {
+      "ref": "co-10",
+      "name": "Flatworld Solutions",
+      "website": "https://www.flatworldsolutions.com",
+      "icp_id": null,
+      "location": "Bengaluru, India",
+      "industry": "Multi-service outsourcing (incl. construction take-off)",
+      "description": "Bengaluru outsourcer selling take-offs from $12/hr; already markets an AI-assisted first pass (possible competitor as much as buyer).",
+      "in_target_geography": {
+        "value": true,
+        "evidence_ref": "ev-65"
+      },
+      "technologies": [],
+      "evidence_refs": [
+        "ev-65",
+        "ev-04",
+        "ev-22"
+      ],
+      "assessments": {
+        "company_fit": {
+          "rating": 3,
+          "rationale": "Large outsourcer with a take-off line.",
+          "evidence_refs": [
+            "ev-04"
+          ]
+        },
+        "technology_fit": {
+          "rating": 2,
+          "rationale": "Already uses AI-assisted first-pass take-off, so it may build rather than buy.",
+          "evidence_refs": [
+            "ev-22"
+          ]
+        },
+        "other_signals": {
+          "rating": 0,
+          "rationale": "No evidence.",
+          "evidence_refs": []
+        }
+      },
+      "contacts": []
+    }
+  ]
+}
